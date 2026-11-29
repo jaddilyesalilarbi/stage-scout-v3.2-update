@@ -1,32 +1,30 @@
 {
-  "date": "2026-11-28",
-  "observed": 5015,
-  "matches": 797,
-  "new": 92,
-  "excluded_by_language": 314,
-  "excluded_by_summer": 1046,
-  "excluded_outside_europe": 1723,
-  "location_unknown_or_mixed": 158,
+  "date": "2026-11-29",
+  "observed": 3077,
+  "matches": 151,
+  "new": 5,
+  "excluded_by_language": 1326,
+  "excluded_by_summer": 85,
+  "excluded_outside_europe": 664,
+  "location_unknown_or_mixed": 109,
   "history_removed": {
     "language": 0,
     "summer": 0,
     "geography": 0
   },
   "source_counts": {
-    "ATS company discovery": 14,
-    "ATS company watchlist": 3,
-    "ATS dataset / icims": 1200,
-    "ATS dataset / oracle": 1200,
-    "ATS dataset / smartrecruiters": 1200,
-    "ATS dataset / successfactors": 1200,
-    "ATS direct": 102,
-    "JobSpy / indeed": 96
+    "ATS company watchlist": 125,
+    "ATS dataset / personio": 1200,
+    "ATS dataset / softgarden": 349,
+    "ATS dataset / workable": 1200,
+    "ATS direct": 99,
+    "JobSpy / indeed": 104
   },
   "source_health": {
     "attempted": 29,
-    "completed": 29,
-    "timed_out": 0,
-    "failed_or_error": 0,
+    "completed": 26,
+    "timed_out": 1,
+    "failed_or_error": 2,
     "skipped_budget": 0,
     "total_sources_planned": 29,
     "sources": [
@@ -34,15 +32,15 @@
         "stage": "direct",
         "name": "Planet Labs",
         "status": "completed",
-        "count": 102,
-        "duration_seconds": 0.9
+        "count": 99,
+        "duration_seconds": 1.0
       },
       {
         "stage": "watchlist",
-        "name": "Swiss International Air Lines Engineering",
+        "name": "TBF + Partner AG",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.4,
+        "duration_seconds": 1.8,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -54,10 +52,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "Swiss Solar Boat",
+        "name": "Tecan",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1,
+        "duration_seconds": 1.3,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -69,27 +67,76 @@
       },
       {
         "stage": "watchlist",
-        "name": "SwissDrones",
+        "name": "Technip Energies",
         "status": "completed",
-        "count": 3,
-        "duration_seconds": 2.0,
+        "count": 0,
+        "duration_seconds": 1.2,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Tethys Robotics",
+        "status": "error",
+        "count": 0,
+        "duration_seconds": 1.7,
+        "scan_info": {
+          "outcome": "error",
+          "method": "directory",
+          "resolved_url": "https://join.com/companies/tethys-roboticsch",
+          "raw_postings": 0,
+          "candidate_urls": [
+            "https://join.com/companies/tethys-roboticsch"
+          ],
+          "message": "ATS fetch error: CompanyNotFoundError: JoinComScraper('tethys-roboticsch') not found"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Thales",
+        "status": "error",
+        "count": 0,
+        "duration_seconds": 6.8,
+        "scan_info": {
+          "outcome": "error",
+          "method": "user_url",
+          "resolved_url": "https://thales.wd3.myworkdayjobs.com/careers",
+          "raw_postings": 0,
+          "candidate_urls": [
+            "https://thales.wd3.myworkdayjobs.com/careers"
+          ],
+          "message": "ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=0: None"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "The Exploration Company",
+        "status": "completed",
+        "count": 125,
+        "duration_seconds": 0.9,
         "scan_info": {
           "outcome": "scanned",
           "method": "user_url",
-          "resolved_url": "https://swissdrones.jobs.personio.com",
-          "raw_postings": 3,
+          "resolved_url": "https://jobs.ashbyhq.com/the-exploration-company",
+          "raw_postings": 125,
           "candidate_urls": [
-            "https://swissdrones.jobs.personio.com"
+            "https://jobs.ashbyhq.com/the-exploration-company"
           ],
           "message": "Page ATS publique parcourue"
         }
       },
       {
         "stage": "watchlist",
-        "name": "swissnuclear",
+        "name": "The Swatch Group Ltd",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3,
+        "duration_seconds": 1.2,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -101,10 +148,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "Swisspod Technologies",
+        "name": "ThrustMe",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3,
+        "duration_seconds": 1.2,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -116,10 +163,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "SWISSto12",
+        "name": "Tornos",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1,
+        "duration_seconds": 1.2,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -131,58 +178,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "Sy&Se",
+        "name": "TotalEnergies OneTech",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Symbio",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.5,
-        "scan_info": {
-          "outcome": "scanned",
-          "method": "directory",
-          "resolved_url": "https://symbio.bamboohr.com/careers",
-          "raw_postings": 0,
-          "candidate_urls": [
-            "https://symbio.bamboohr.com/careers",
-            "https://symbio.teamtailor.com"
-          ],
-          "message": "Page ATS publique parcourue"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Synhelion",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.1,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "TAG Heuer / LVMH Watches",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.1,
+        "duration_seconds": 1.6,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -194,132 +193,136 @@
       },
       {
         "stage": "jobspy",
-        "name": "engineering master thesis @ Switzerland",
-        "status": "completed",
-        "count": 27,
-        "duration_seconds": 0.9
-      },
-      {
-        "stage": "jobspy",
-        "name": "mechanical internship @ Bern",
-        "status": "completed",
-        "count": 1,
-        "duration_seconds": 0.7
-      },
-      {
-        "stage": "jobspy",
-        "name": "mechanical design internship @ Eindhoven",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 0.7
-      },
-      {
-        "stage": "jobspy",
-        "name": "mechanical engineering internship @ Delft",
+        "name": "mechanical intern @ Leuven",
         "status": "completed",
         "count": 35,
+        "duration_seconds": 1.2
+      },
+      {
+        "stage": "jobspy",
+        "name": "mechanical engineering internship @ Brussels",
+        "status": "completed",
+        "count": 19,
         "duration_seconds": 1.0
       },
       {
         "stage": "jobspy",
-        "name": "master thesis engineering @ Netherlands",
+        "name": "industrial engineering intern @ Luxembourg",
         "status": "completed",
         "count": 1,
-        "duration_seconds": 0.7
-      },
-      {
-        "stage": "jobspy",
-        "name": "mechatronics internship @ Netherlands",
-        "status": "completed",
-        "count": 32,
         "duration_seconds": 0.9
       },
       {
-        "stage": "discovery",
-        "name": "ClearSpace",
+        "stage": "jobspy",
+        "name": "mechanical engineering intern @ London",
         "status": "completed",
-        "count": 1,
-        "duration_seconds": 2.0
+        "count": 22,
+        "duration_seconds": 1.0
       },
       {
-        "stage": "discovery",
-        "name": "Hydromea",
+        "stage": "jobspy",
+        "name": "aerospace engineering intern @ Bristol",
         "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.3
+        "count": 10,
+        "duration_seconds": 1.0
       },
       {
-        "stage": "discovery",
-        "name": "Ecorobotix",
+        "stage": "jobspy",
+        "name": "mechanical engineering internship @ Oxford",
         "status": "completed",
-        "count": 0,
+        "count": 17,
         "duration_seconds": 1.1
       },
       {
         "stage": "discovery",
-        "name": "Bobst",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.1
-      },
-      {
-        "stage": "discovery",
-        "name": "Navier",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.3
-      },
-      {
-        "stage": "discovery",
-        "name": "Aerospec",
-        "status": "completed",
-        "count": 13,
-        "duration_seconds": 3.6
-      },
-      {
-        "stage": "discovery",
-        "name": "Alpion CryoSolutions",
+        "name": "Axpo",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.2
       },
       {
         "stage": "discovery",
-        "name": "Anaconda Biomed",
+        "name": "B&R",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.2
+      },
+      {
+        "stage": "discovery",
+        "name": "Buhler",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.2
+      },
+      {
+        "stage": "discovery",
+        "name": "CaptuREE",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.1
       },
       {
-        "stage": "ats",
-        "name": "ATS provider: smartrecruiters",
+        "stage": "discovery",
+        "name": "Clean Horizon",
         "status": "completed",
-        "count": 1200,
-        "duration_seconds": 52.3
+        "count": 0,
+        "duration_seconds": 1.2
+      },
+      {
+        "stage": "discovery",
+        "name": "EMS Electro Medical Systems",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.2
+      },
+      {
+        "stage": "discovery",
+        "name": "GraphEnergyTech",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.2
+      },
+      {
+        "stage": "discovery",
+        "name": "Hexagon",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.2
       },
       {
         "stage": "ats",
-        "name": "ATS provider: successfactors",
+        "name": "ATS provider: workable",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 59.6
+        "duration_seconds": 12.6
       },
       {
         "stage": "ats",
-        "name": "ATS provider: oracle",
+        "name": "ATS provider: personio",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 31.4
+        "duration_seconds": 8.0
       },
       {
         "stage": "ats",
-        "name": "ATS provider: icims",
+        "name": "ATS provider: softgarden",
         "status": "completed",
-        "count": 1200,
-        "duration_seconds": 10.8
+        "count": 349,
+        "duration_seconds": 6.5
+      },
+      {
+        "stage": "ats",
+        "name": "ATS provider: eures",
+        "status": "timeout",
+        "count": 0,
+        "duration_seconds": 80.4
       }
     ]
   },
-  "errors": [],
+  "errors": [
+    "Watchlist Tethys Robotics: ATS fetch error: CompanyNotFoundError: JoinComScraper('tethys-roboticsch') not found",
+    "Watchlist Thales: ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=0: None",
+    "TIMEOUT ats / ATS provider: eures: exceeded 80s; other sources will continue"
+  ],
   "notes": "Third-party jobs must be rechecked on the official employer page."
 }

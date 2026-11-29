@@ -195235,9 +195235,9 @@
         },
         "eligibility": {
           "status": "unknown",
-          "value": "Relocation assistance is provided for those willing to relocate including visa sponsorship where applicable.*",
+          "value": "Relocation assistance is provided for those willing to relocate including visa sponsorship where applicable.",
           "evidence": [
-            "Relocation assistance is provided for those willing to relocate including visa sponsorship where applicable.*"
+            "Relocation assistance is provided for those willing to relocate including visa sponsorship where applicable."
           ],
           "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
         }
@@ -195245,8 +195245,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "386cf22ba91917ad08",
-      "input_hash": "7474bddca66891b73bbb688019540eacab41491f7f570cb9996d8cbcb7d889ea",
-      "assessed_at": "2026-11-12T16:06:54.363228+00:00"
+      "input_hash": "e897943134c5a5b92851de422e8f2ac1f6305868e5c22de0614556a8f000985a",
+      "assessed_at": "2026-11-29T16:26:17.346305+00:00"
     },
     "56026415dfadfc2e32": {
       "rules_version": "missions-v1",
@@ -299473,6 +299473,435 @@
       "id": "c3322e060adb98c822",
       "input_hash": "2981955eec5b441980ec088a1a4d61f706681eaa91f3901d11a8432b4140729e",
       "assessed_at": "2026-11-28T16:20:49.349972+00:00"
+    },
+    "c6b03fedf56ae6169b": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Automation / Control"
+      ],
+      "technical_score": 98,
+      "technical_reasons": [
+        "Mission technique mécanique : If you want to see your circuits leave the screen and turn into real boards on the lab bench, from first schematic to soldered prototype to validated hardware, this internship takes you through the full electronics development cycle on products that go to customers.",
+        "Mission technique mécanique : Take part in hardware prototyping and validation for development projects, and help make sure each design revision is solid before it moves on.",
+        "Mission technique mécanique : Work with our engineers on embedded systems integration, where hardware and firmware meet."
+      ],
+      "mission_evidence": [
+        "If you want to see your circuits leave the screen and turn into real boards on the lab bench, from first schematic to soldered prototype to validated hardware, this internship takes you through the full electronics development cycle on products that go to customers.",
+        "Support the design, assembly and testing of electronic circuits and PCBs.",
+        "Take part in hardware prototyping and validation for development projects, and help make sure each design revision is solid before it moves on.",
+        "Work with microcontrollers, sensors, communication modules and power electronics, the building blocks of our motion control systems.",
+        "Troubleshoot and debug electronic components and systems, tracking down the root cause rather than just the symptom.",
+        "Carry out measurements and write test protocols and documentation, so that results are reproducible and useful to the whole team.",
+        "Work with our engineers on embedded systems integration, where hardware and firmware meet."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "We’re looking for a motivated Electronics Hardware Intern (ideally 6 months) to join our Hardware team in Schönaich (close to Stuttgart)."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Schönaich",
+          "evidence": [
+            "Schönaich"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Enrolled BSc/MSc student in Electronics, Electrical Engineering, Mechatronics or a related engineering program"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "c6b03fedf56ae6169b",
+      "input_hash": "5520046bc8f7937ba8eef61547f7819c035e2e8ace6f83a34ab32a408f0d4f23",
+      "assessed_at": "2026-11-29T16:26:17.244018+00:00"
+    },
+    "6744b4b44183a8f1f6": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Discipline exigée à vérifier avec le master mécanique EPFL.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Project Management"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Suivre et mettre à jour le planning éditorial",
+        "Mission à pertinence mécanique limitée : Suivre les performances de nos publications",
+        "Mission à pertinence mécanique limitée : Réaliser une veille concurrentielle et identifier les bonnes pratiques du secteur"
+      ],
+      "mission_evidence": [
+        "Suivre et mettre à jour le planning éditorial",
+        "Suivre les performances de nos publications",
+        "Réaliser une veille concurrentielle et identifier les bonnes pratiques du secteur",
+        "Création de supports de communication et marketing",
+        "Contribuer à la création de présentations, plaquettes, infographies…",
+        "Participer à la création de vidéos (script, tournage, montage, ou brief et coordination avec une agence, relectures)",
+        "Contribuer à la cohérence et à la valorisation de l’image de marque sur tous les supports",
+        "Les missions peuvent être amenées à évoluer en fonction des nouveaux projets qui seront développés sur la période du stage."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 mois",
+          "evidence": [
+            "Stage de 6 mois à débuter dès que possible."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris, Île-de-France, FR",
+          "evidence": [
+            "Paris, Île-de-France, FR"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Etudiant(e) en école de communication, marketing ou équivalent (niveau Bac +4 à Bac +5) à la recherche d'un stage de 6 mois de janvier à juin 2027"
+          ],
+          "reason": "Discipline exigée à vérifier avec le master mécanique EPFL."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "6744b4b44183a8f1f6",
+      "input_hash": "28f0ddacad467fefa55ded220a05ae29938cda85e5374b3d678fd66c9d9eee2d",
+      "assessed_at": "2026-11-29T16:26:17.281964+00:00"
+    },
+    "906bcb3ea33ebdb017": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Robotics / Mechatronics",
+        "Automation / Control",
+        "Quality"
+      ],
+      "technical_score": 66,
+      "technical_reasons": [
+        "Mission technique mécanique : Developing an understanding of mechatronics, industrial robotics and PLC systems.",
+        "Mission technique mécanique : Assisting with the manufacture, assembly and installation of water treatment and cooling systems.",
+        "Mission à pertinence mécanique limitée : There may also be opportunities to progress to degree-level programmes."
+      ],
+      "mission_evidence": [
+        "There may also be opportunities to progress to degree-level programmes.",
+        "This is an excellent opportunity to start a career in engineering, gain practical experience and develop technical skills within a growing international business.",
+        "Throughout the programme, apprentices will gain experience and develop skills across a range of engineering disciplines, including:",
+        "Assisting with the manufacture, assembly and installation of water treatment and cooling systems.",
+        "Reading and interpreting engineering drawings and technical documentation.",
+        "Supporting electrical and electronic engineering activities.",
+        "Assisting with testing, measurement and quality control activities.",
+        "Developing an understanding of mechatronics, industrial robotics and PLC systems."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Ireland",
+          "evidence": [
+            "Ireland"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "906bcb3ea33ebdb017",
+      "input_hash": "ddea49d693511b18c57084b95b1f93b6015a2fe120540144933797978354f2eb",
+      "assessed_at": "2026-11-29T16:26:17.357162+00:00"
+    },
+    "bc8ecd87fca9de6b18": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Quality"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : Take direction on designs through conception, CAD execution, prototyping and verification, whilst consistently working at pace.",
+        "Mission technique mécanique : Evaluate and improve designs for cost effectiveness, manufacturing improvements, increased quality and value to consumers.",
+        "Mission technique mécanique : Undertaking a degree in Product Design, Product Design Engineering, Industrial Design, Mechanical Engineering or similar."
+      ],
+      "mission_evidence": [
+        "SharkNinja is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively impact people’s lives in homes around the world. **Powered by two trusted, global brands, Shark and Ninja**, the company has a proven track record of bringing disruptive innovation to market and developing one consumer product after another has allowed SharkNinja to enter multiple product categories, driving significant growth and market share gains.",
+        "At SharkNinja, we’re building an AI-native culture.",
+        "Design Sharks: Product Design Engineer - Early Careers**",
+        "At SharkNinja, we've built one of the best design teams in the world, creating products that inspire fans, spark conversations and challenge expectations.",
+        "The rules of design have changed.",
+        "Our answer is **Viral by Design**, creating products that solve real problems in remarkable, weird and wonderful ways.",
+        "Now we're searching for ambitious Product Design Engineering **students** and **recent graduates** to join our **London Design Office** and become the next generation of global design leaders.",
+        "A Product Design Engineer is both a designer and an engineer."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "bc8ecd87fca9de6b18",
+      "input_hash": "a8db445e0451df0ee97338534d1868c550c686d0b71558b4203099774eaa5405",
+      "assessed_at": "2026-11-29T16:26:17.600224+00:00"
+    },
+    "338359394122328491": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Robotics / Mechatronics",
+        "Automation / Control",
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 78,
+      "technical_reasons": [
+        "Mission technique mécanique : Manage, design, and implement small to medium scope integrated automation projects with system elements such as high-speed sortation, multiple conveyors, package lines, and/or robotic work cells.",
+        "Mission technique mécanique : Currently in your final or penultimate year and working towards a university bachelors’ or masters’ degree in Engineering (Mechanical, Chemical, Electrical, Automation, Industrial or Software), or a STEM subject.",
+        "Mission à pertinence mécanique limitée : moment you join, you’re part of something big: building products or"
+      ],
+      "mission_evidence": [
+        "moment you join, you’re part of something big: building products or",
+        "With endless opportunities to explore",
+        "designed for builders who want to see the impact of their work in the",
+        "build, test, and learn alongside people who want to see you succeed,",
+        "As an Operations Engineer Intern, you could have the opportunity to join one of the following teams: Project Management, Change Management, People Management, Planning, Contracting Management, Infrastructure, Reliability Maintenance Engineering and more.",
+        "Design, build, improve, and innovate order fulfilment infrastructure throughout the large-scale supply chain network.",
+        "Manage, design, and implement small to medium scope integrated automation projects with system elements such as high-speed sortation, multiple conveyors, package lines, and/or robotic work cells.",
+        "Develop alongside global teams to support the planning, installation and commission of new equipment, including project managing implementation of new processes."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "incompatible",
+          "value": "12 months",
+          "evidence": [
+            "We are hiring interns to start in Q2 2027 with 12 months availability."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently in your final or penultimate year and working towards a university bachelors’ or masters’ degree in Engineering (Mechanical, Chemical, Electrical, Automation, Industrial or Software), or a STEM subject."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "incompatible",
+      "needs_human_review": true,
+      "id": "338359394122328491",
+      "input_hash": "efb0120b8db4cd7074253df3fb2000d7430178f32d99e0eddc8eb26821ea2956",
+      "assessed_at": "2026-11-29T16:26:17.670608+00:00"
     }
   },
   "rules_version": "missions-v1",
