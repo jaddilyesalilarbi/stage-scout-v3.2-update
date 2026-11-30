@@ -1,24 +1,24 @@
 {
-  "date": "2026-11-29",
-  "observed": 3077,
-  "matches": 151,
-  "new": 5,
-  "excluded_by_language": 1326,
-  "excluded_by_summer": 85,
-  "excluded_outside_europe": 664,
-  "location_unknown_or_mixed": 109,
+  "date": "2026-11-30",
+  "observed": 3765,
+  "matches": 290,
+  "new": 14,
+  "excluded_by_language": 72,
+  "excluded_by_summer": 906,
+  "excluded_outside_europe": 1585,
+  "location_unknown_or_mixed": 277,
   "history_removed": {
     "language": 0,
     "summer": 0,
     "geography": 0
   },
   "source_counts": {
-    "ATS company watchlist": 125,
-    "ATS dataset / personio": 1200,
-    "ATS dataset / softgarden": 349,
-    "ATS dataset / workable": 1200,
-    "ATS direct": 99,
-    "JobSpy / indeed": 104
+    "ATS company watchlist": 17,
+    "ATS dataset / ashby": 1200,
+    "ATS dataset / greenhouse": 1200,
+    "ATS dataset / lever": 1146,
+    "ATS direct": 103,
+    "JobSpy / indeed": 99
   },
   "source_health": {
     "attempted": 29,
@@ -32,12 +32,12 @@
         "stage": "direct",
         "name": "Planet Labs",
         "status": "completed",
-        "count": 99,
-        "duration_seconds": 1.0
+        "count": 103,
+        "duration_seconds": 0.8
       },
       {
         "stage": "watchlist",
-        "name": "TBF + Partner AG",
+        "name": "TOTSA TotalEnergies Trading SA",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.8,
@@ -52,7 +52,22 @@
       },
       {
         "stage": "watchlist",
-        "name": "Tecan",
+        "name": "Transitec",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.4,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Transports publics fribourgeois Holding (TPF) SA",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.3,
@@ -67,10 +82,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "Technip Energies",
+        "name": "TWIICE SA",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2,
+        "duration_seconds": 1.3,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -82,205 +97,169 @@
       },
       {
         "stage": "watchlist",
-        "name": "Tethys Robotics",
+        "name": "U-Space",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.3,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Unseenlabs",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.4,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Valeo",
         "status": "error",
         "count": 0,
-        "duration_seconds": 1.7,
+        "duration_seconds": 9.2,
         "scan_info": {
           "outcome": "error",
           "method": "directory",
-          "resolved_url": "https://join.com/companies/tethys-roboticsch",
+          "resolved_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs",
           "raw_postings": 0,
           "candidate_urls": [
-            "https://join.com/companies/tethys-roboticsch"
+            "https://valeo.wd3.myworkdayjobs.com/valeo_jobs"
           ],
-          "message": "ATS fetch error: CompanyNotFoundError: JoinComScraper('tethys-roboticsch') not found"
+          "message": "ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=160: None"
         }
       },
       {
         "stage": "watchlist",
-        "name": "Thales",
-        "status": "error",
-        "count": 0,
-        "duration_seconds": 6.8,
-        "scan_info": {
-          "outcome": "error",
-          "method": "user_url",
-          "resolved_url": "https://thales.wd3.myworkdayjobs.com/careers",
-          "raw_postings": 0,
-          "candidate_urls": [
-            "https://thales.wd3.myworkdayjobs.com/careers"
-          ],
-          "message": "ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=0: None"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "The Exploration Company",
+        "name": "Valeo Thermal Systems",
         "status": "completed",
-        "count": 125,
-        "duration_seconds": 0.9,
+        "count": 0,
+        "duration_seconds": 1.0,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "VAT Group",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.3,
+        "scan_info": {
+          "outcome": "unsupported_url",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [
+            "https://careers.vatvalve.com"
+          ],
+          "message": "Connecteur ATS indisponible pour cette URL: Could not recognize an ATS from 'https://careers.vatvalve.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you kn"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Verity",
+        "status": "completed",
+        "count": 17,
+        "duration_seconds": 1.0,
         "scan_info": {
           "outcome": "scanned",
           "method": "user_url",
-          "resolved_url": "https://jobs.ashbyhq.com/the-exploration-company",
-          "raw_postings": 125,
+          "resolved_url": "https://verity.gupy.io",
+          "raw_postings": 17,
           "candidate_urls": [
-            "https://jobs.ashbyhq.com/the-exploration-company"
+            "https://verity.gupy.io"
           ],
           "message": "Page ATS publique parcourue"
         }
       },
       {
-        "stage": "watchlist",
-        "name": "The Swatch Group Ltd",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.2,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "ThrustMe",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.2,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Tornos",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.2,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "TotalEnergies OneTech",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.6,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
         "stage": "jobspy",
-        "name": "mechanical intern @ Leuven",
+        "name": "engineering internship @ Dublin",
         "status": "completed",
         "count": 35,
-        "duration_seconds": 1.2
-      },
-      {
-        "stage": "jobspy",
-        "name": "mechanical engineering internship @ Brussels",
-        "status": "completed",
-        "count": 19,
-        "duration_seconds": 1.0
-      },
-      {
-        "stage": "jobspy",
-        "name": "industrial engineering intern @ Luxembourg",
-        "status": "completed",
-        "count": 1,
         "duration_seconds": 0.9
       },
       {
         "stage": "jobspy",
-        "name": "mechanical engineering intern @ London",
+        "name": "mechanical design intern @ Munich",
         "status": "completed",
-        "count": 22,
-        "duration_seconds": 1.0
+        "count": 18,
+        "duration_seconds": 0.7
       },
       {
         "stage": "jobspy",
-        "name": "aerospace engineering intern @ Bristol",
+        "name": "mechanical engineering internship english @ Berlin",
         "status": "completed",
-        "count": 10,
-        "duration_seconds": 1.0
+        "count": 12,
+        "duration_seconds": 0.6
       },
       {
         "stage": "jobspy",
-        "name": "mechanical engineering internship @ Oxford",
+        "name": "master thesis mechanical english @ Germany",
         "status": "completed",
-        "count": 17,
-        "duration_seconds": 1.1
+        "count": 29,
+        "duration_seconds": 0.7
       },
       {
-        "stage": "discovery",
-        "name": "Axpo",
+        "stage": "jobspy",
+        "name": "mechanical engineering intern @ Vienna",
         "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.2
+        "count": 3,
+        "duration_seconds": 0.7
       },
       {
-        "stage": "discovery",
-        "name": "B&R",
+        "stage": "jobspy",
+        "name": "mechanical engineering internship @ Milan",
         "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.2
-      },
-      {
-        "stage": "discovery",
-        "name": "Buhler",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.2
+        "count": 2,
+        "duration_seconds": 0.7
       },
       {
         "stage": "discovery",
         "name": "CaptuREE",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 1.0
       },
       {
         "stage": "discovery",
         "name": "Clean Horizon",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2
+        "duration_seconds": 1.3
       },
       {
         "stage": "discovery",
         "name": "EMS Electro Medical Systems",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2
+        "duration_seconds": 1.3
       },
       {
         "stage": "discovery",
         "name": "GraphEnergyTech",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2
+        "duration_seconds": 1.3
       },
       {
         "stage": "discovery",
@@ -290,39 +269,60 @@
         "duration_seconds": 1.2
       },
       {
+        "stage": "discovery",
+        "name": "Liebherr",
+        "status": "error",
+        "count": 0,
+        "duration_seconds": 1.4
+      },
+      {
+        "stage": "discovery",
+        "name": "Parker Meggitt",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.3
+      },
+      {
+        "stage": "discovery",
+        "name": "Pilatus",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.2
+      },
+      {
         "stage": "ats",
-        "name": "ATS provider: workable",
+        "name": "ATS provider: greenhouse",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 12.6
+        "duration_seconds": 51.0
       },
       {
         "stage": "ats",
-        "name": "ATS provider: personio",
-        "status": "completed",
-        "count": 1200,
-        "duration_seconds": 8.0
-      },
-      {
-        "stage": "ats",
-        "name": "ATS provider: softgarden",
-        "status": "completed",
-        "count": 349,
-        "duration_seconds": 6.5
-      },
-      {
-        "stage": "ats",
-        "name": "ATS provider: eures",
+        "name": "ATS provider: workday",
         "status": "timeout",
         "count": 0,
         "duration_seconds": 80.4
+      },
+      {
+        "stage": "ats",
+        "name": "ATS provider: lever",
+        "status": "completed",
+        "count": 1146,
+        "duration_seconds": 17.4
+      },
+      {
+        "stage": "ats",
+        "name": "ATS provider: ashby",
+        "status": "completed",
+        "count": 1200,
+        "duration_seconds": 12.9
       }
     ]
   },
   "errors": [
-    "Watchlist Tethys Robotics: ATS fetch error: CompanyNotFoundError: JoinComScraper('tethys-roboticsch') not found",
-    "Watchlist Thales: ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=0: None",
-    "TIMEOUT ats / ATS provider: eures: exceeded 80s; other sources will continue"
+    "Watchlist Valeo: ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=160: None",
+    "Company discovery Liebherr: ScraperError: Could not recognize an ATS from 'https://careers.liebherr.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
+    "TIMEOUT ats / ATS provider: workday: exceeded 80s; other sources will continue"
   ],
   "notes": "Third-party jobs must be rechecked on the official employer page."
 }
