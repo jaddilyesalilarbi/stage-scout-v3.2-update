@@ -1,30 +1,31 @@
 {
-  "date": "2026-12-03",
-  "observed": 4345,
-  "matches": 365,
-  "new": 36,
-  "excluded_by_language": 77,
-  "excluded_by_summer": 851,
-  "excluded_outside_europe": 1638,
-  "location_unknown_or_mixed": 357,
+  "date": "2026-12-04",
+  "observed": 4129,
+  "matches": 526,
+  "new": 129,
+  "excluded_by_language": 179,
+  "excluded_by_summer": 955,
+  "excluded_outside_europe": 1330,
+  "location_unknown_or_mixed": 286,
   "history_removed": {
     "language": 0,
     "summer": 0,
     "geography": 0
   },
   "source_counts": {
-    "ATS company watchlist": 534,
-    "ATS dataset / ashby": 1200,
-    "ATS dataset / greenhouse": 1200,
-    "ATS dataset / lever": 1148,
-    "ATS direct": 117,
-    "JobSpy / indeed": 146
+    "ATS company discovery": 14,
+    "ATS company watchlist": 197,
+    "ATS dataset / icims": 1200,
+    "ATS dataset / oracle": 1200,
+    "ATS dataset / successfactors": 1200,
+    "ATS direct": 116,
+    "JobSpy / indeed": 202
   },
   "source_health": {
     "attempted": 29,
-    "completed": 26,
+    "completed": 28,
     "timed_out": 1,
-    "failed_or_error": 2,
+    "failed_or_error": 0,
     "skipped_budget": 0,
     "total_sources_planned": 29,
     "sources": [
@@ -32,32 +33,15 @@
         "stage": "direct",
         "name": "Planet Labs",
         "status": "completed",
-        "count": 117,
-        "duration_seconds": 0.8
+        "count": 116,
+        "duration_seconds": 1.0
       },
       {
         "stage": "watchlist",
-        "name": "Bosch",
-        "status": "completed",
-        "count": 4,
-        "duration_seconds": 1.6,
-        "scan_info": {
-          "outcome": "scanned",
-          "method": "directory",
-          "resolved_url": "https://bosch.pinpointhq.com",
-          "raw_postings": 4,
-          "candidate_urls": [
-            "https://bosch.pinpointhq.com"
-          ],
-          "message": "Page ATS publique parcourue"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Candela",
+        "name": "ESA ESTEC",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 0.9,
+        "duration_seconds": 1.4,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -69,24 +53,7 @@
       },
       {
         "stage": "watchlist",
-        "name": "Continental",
-        "status": "completed",
-        "count": 529,
-        "duration_seconds": 16.6,
-        "scan_info": {
-          "outcome": "scanned",
-          "method": "directory",
-          "resolved_url": "https://careers.smartrecruiters.com/continental",
-          "raw_postings": 529,
-          "candidate_urls": [
-            "https://careers.smartrecruiters.com/continental"
-          ],
-          "message": "Page ATS publique parcourue"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "coprod Inc.",
+        "name": "Festo",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.1,
@@ -101,10 +68,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "Corvus Energy",
+        "name": "Fokker / GKN Aerospace",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 0.9,
+        "duration_seconds": 1.6,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -116,10 +83,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "Damen Shipyards",
+        "name": "Goodyear Innovation Center",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.0,
+        "duration_seconds": 1.2,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -131,10 +98,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "DEMCON",
+        "name": "Groupe Tavon",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 0.9,
+        "duration_seconds": 1.1,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -146,10 +113,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "Deploya",
+        "name": "Healium",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 0.9,
+        "duration_seconds": 1.2,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -161,24 +128,55 @@
       },
       {
         "stage": "watchlist",
-        "name": "Divea",
+        "name": "ICEYE",
         "status": "completed",
-        "count": 1,
-        "duration_seconds": 1.0,
+        "count": 197,
+        "duration_seconds": 1.5,
         "scan_info": {
           "outcome": "scanned",
           "method": "directory",
-          "resolved_url": "https://job-boards.greenhouse.io/divea",
-          "raw_postings": 1,
+          "resolved_url": "https://jobs.ashbyhq.com/iceye",
+          "raw_postings": 197,
           "candidate_urls": [
-            "https://job-boards.greenhouse.io/divea"
+            "https://jobs.ashbyhq.com/iceye",
+            "https://apply.workable.com/iceye"
           ],
           "message": "Page ATS publique parcourue"
         }
       },
       {
         "stage": "watchlist",
-        "name": "DMG Mori",
+        "name": "Isar Aerospace",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.2,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "John Cockerill",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.0,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Koenigsegg",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.0,
@@ -193,136 +191,134 @@
       },
       {
         "stage": "jobspy",
-        "name": "stage simulation \u00e9l\u00e9ments finis @ Grenoble",
+        "name": "stage thermique CFD @ France",
         "status": "completed",
-        "count": 5,
-        "duration_seconds": 0.7
+        "count": 30,
+        "duration_seconds": 0.9
       },
       {
         "stage": "jobspy",
-        "name": "stage ing\u00e9nieur essais @ Nantes",
+        "name": "stage ing\u00e9nieur a\u00e9ronautique @ Toulouse",
         "status": "completed",
-        "count": 19,
-        "duration_seconds": 0.7
+        "count": 35,
+        "duration_seconds": 1.0
       },
       {
         "stage": "jobspy",
-        "name": "stage R&D m\u00e9canique @ Bordeaux",
+        "name": "stage conception m\u00e9canique @ Marseille",
         "status": "completed",
-        "count": 17,
-        "duration_seconds": 0.7
+        "count": 35,
+        "duration_seconds": 1.0
       },
       {
         "stage": "jobspy",
-        "name": "stage mat\u00e9riaux composites @ France",
+        "name": "stage ing\u00e9nieur industrialisation @ France",
+        "status": "completed",
+        "count": 35,
+        "duration_seconds": 1.1
+      },
+      {
+        "stage": "jobspy",
+        "name": "PFE ing\u00e9nieur m\u00e9canique @ France",
         "status": "completed",
         "count": 35,
         "duration_seconds": 0.8
       },
       {
         "stage": "jobspy",
-        "name": "stage ing\u00e9nieur production @ Lille",
+        "name": "mechanical engineering intern @ Switzerland",
         "status": "completed",
-        "count": 35,
+        "count": 32,
         "duration_seconds": 0.8
       },
       {
-        "stage": "jobspy",
-        "name": "stage m\u00e9canique robotique @ France",
-        "status": "completed",
-        "count": 35,
-        "duration_seconds": 0.9
-      },
-      {
         "stage": "discovery",
-        "name": "Alstom",
-        "status": "error",
-        "count": 0,
-        "duration_seconds": 1.1
-      },
-      {
-        "stage": "discovery",
-        "name": "Siemens Energy",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 0.9
-      },
-      {
-        "stage": "discovery",
-        "name": "GE Vernova",
+        "name": "Hydromea",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.0
       },
       {
         "stage": "discovery",
-        "name": "Northvolt",
+        "name": "Ecorobotix",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.0
+      },
+      {
+        "stage": "discovery",
+        "name": "Bobst",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.1
       },
       {
         "stage": "discovery",
-        "name": "Airbus Defence and Space",
+        "name": "Swiss Solar Boat",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.0
       },
       {
         "stage": "discovery",
-        "name": "Safran",
+        "name": "Navier",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.7
+        "duration_seconds": 1.1
       },
       {
         "stage": "discovery",
-        "name": "Safran Landing Systems",
+        "name": "Aerospec",
+        "status": "completed",
+        "count": 14,
+        "duration_seconds": 5.8
+      },
+      {
+        "stage": "discovery",
+        "name": "Alpion CryoSolutions",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.0
       },
       {
         "stage": "discovery",
-        "name": "CEA",
-        "status": "error",
-        "count": 0,
-        "duration_seconds": 0.9
-      },
-      {
-        "stage": "ats",
-        "name": "ATS provider: greenhouse",
+        "name": "Anaconda Biomed",
         "status": "completed",
-        "count": 1200,
-        "duration_seconds": 27.5
+        "count": 0,
+        "duration_seconds": 1.3
       },
       {
         "stage": "ats",
-        "name": "ATS provider: workday",
+        "name": "ATS provider: smartrecruiters",
         "status": "timeout",
         "count": 0,
         "duration_seconds": 80.0
       },
       {
         "stage": "ats",
-        "name": "ATS provider: lever",
+        "name": "ATS provider: successfactors",
         "status": "completed",
-        "count": 1148,
-        "duration_seconds": 7.4
+        "count": 1200,
+        "duration_seconds": 44.3
       },
       {
         "stage": "ats",
-        "name": "ATS provider: ashby",
+        "name": "ATS provider: oracle",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 4.8
+        "duration_seconds": 30.8
+      },
+      {
+        "stage": "ats",
+        "name": "ATS provider: icims",
+        "status": "completed",
+        "count": 1200,
+        "duration_seconds": 26.9
       }
     ]
   },
   "errors": [
-    "Company discovery Alstom: ScraperError: Could not recognize an ATS from 'https://jobsearch.alstom.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
-    "Company discovery CEA: ScraperError: Could not recognize an ATS from 'https://cea-recrute.talent-soft.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
-    "TIMEOUT ats / ATS provider: workday: exceeded 80s; other sources will continue"
+    "TIMEOUT ats / ATS provider: smartrecruiters: exceeded 80s; other sources will continue"
   ],
   "notes": "Third-party jobs must be rechecked on the official employer page."
 }
