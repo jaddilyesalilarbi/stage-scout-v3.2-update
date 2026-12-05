@@ -275279,9 +275279,9 @@
         },
         "start_date": {
           "status": "unknown",
-          "value": "The successful candidate IS expected to commence at the end of July;",
+          "value": "The successful candidate IS expected to commence at the end of February;",
           "evidence": [
-            "The successful candidate IS expected to commence at the end of July;"
+            "The successful candidate IS expected to commence at the end of February;"
           ],
           "reason": "Début publié ; disponibilité du candidat à confirmer."
         },
@@ -275317,8 +275317,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "5543e43c0dc58639a3",
-      "input_hash": "87ca27f1626680abcf9f52a7a73e6675ed73307b03c51a95d545d436b9890f7b",
-      "assessed_at": "2026-11-23T19:24:21.152103+00:00"
+      "input_hash": "3868cc5e89c10c90088c0ac89a107b385079a184b5a2522612c6ff81f7c978e0",
+      "assessed_at": "2026-12-05T16:30:18.174782+00:00"
     },
     "b7e9ab3e92b400e847": {
       "rules_version": "missions-v1",
@@ -317798,6 +317798,848 @@
       "id": "6425cd8b2ffdc3ddf4",
       "input_hash": "470e358fe194cb335fde9445329f4032fa0095f3e8c387b6cd7febea5a722f2d",
       "assessed_at": "2026-12-04T16:10:40.213666+00:00"
+    },
+    "09a4beb78241842480": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Éligibilité : Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+      ],
+      "technical_categories": [
+        "Testing / Validation",
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 24,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Learn, grow, and develop people.",
+        "Mission à pertinence mécanique limitée : Support impact.**",
+        "Mission à pertinence mécanique limitée : Do you want to contribute to designing and delivering talent initiatives that support teams on consulting and sustainability skills?"
+      ],
+      "mission_evidence": [
+        "Learn, grow, and develop people.",
+        "Support impact.**",
+        "Do you want to contribute to designing and delivering talent initiatives that support teams on consulting and sustainability skills?",
+        "Are you excited to collaborate across teams and explore how different initiatives drive individual and business growth?",
+        "Change management and adoption (core focus)**",
+        "Support the roll-out of talent initiatives and tools, from pilot to launch and after",
+        "Build and run communication and engagement plans: announcements, demos, quick guides, FAQs and champion networks",
+        "Track participation, usage in Excel or dashboards, and suggest improvements"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "Duration: 6 months"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "Start date: February/March 2027",
+          "evidence": [
+            "Start date: February/March 2027"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "You communicate effectively in fluent English (both oral and written communication)."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris, Île-de-France, FR",
+          "evidence": [
+            "Paris, Île-de-France, FR"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "**You must be enrolled in a master's program in management, business or a related field and have a valid “convention de stage”.** Priority will be given to students seeking an “end of studies internship / stage de fin d’études”."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "**You must be enrolled in a master's program in management, business or a related field and have a valid “convention de stage”.** Priority will be given to students seeking an “end of studies internship / stage de fin d’études”.",
+          "evidence": [
+            "**You must be enrolled in a master's program in management, business or a related field and have a valid “convention de stage”.** Priority will be given to students seeking an “end of studies internship / stage de fin d’études”."
+          ],
+          "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "09a4beb78241842480",
+      "input_hash": "1124f5bcde318d875f6d6b79bcc374ea7b616dab50c110b278a0bb4b42160033",
+      "assessed_at": "2026-12-05T16:30:18.269479+00:00"
+    },
+    "b4bbb3aab9796e80f5": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Systems Integration",
+        "Supply Chain / Logistics"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Colombus Consulting est un cabinet de conseil indépendant spécialisé dans la transformation des organisations confrontées à des changements majeurs.",
+        "Mission à pertinence mécanique limitée : En tant que société à mission, notre raison d’être est claire : aider les individus, les collectifs et les écosystèmes à révéler ce qu’ils ont à apporter au monde.",
+        "Mission à pertinence mécanique limitée : Nous plaçons cet impact durable, responsable et mesurable au cœur de nos engagements, tant pour nos clients que pour la société."
+      ],
+      "mission_evidence": [
+        "Colombus Consulting est un cabinet de conseil indépendant spécialisé dans la transformation des organisations confrontées à des changements majeurs.",
+        "En tant que société à mission, notre raison d’être est claire : aider les individus, les collectifs et les écosystèmes à révéler ce qu’ils ont à apporter au monde.",
+        "Nous plaçons cet impact durable, responsable et mesurable au cœur de nos engagements, tant pour nos clients que pour la société.",
+        "🤝**Une aventure où le collectif prime**",
+        "Rejoindre Colombus Consulting, c’est intégrer une communauté de 300 consultant.e.s où chacun.e a un rôle clé.",
+        "Chaque consultant.e est reconnu.e pour sa singularité : pas de parcours standardisés, mais un accompagnement sur-mesure, des défis à relever et des réussites à partager.",
+        "Pilotage de bout en bout des sessions (planification, logistique, relations avec les organismes) selon les besoins recueillis",
+        "Suivi administratif (dossiers, conventions, émargement, OPCO ATLAS, CPF) et actualisation des tableaux de bord de suivi"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 mois",
+          "evidence": [
+            "Vous préparez un master RH (bac+4/bac+5) et vous êtes à la recherche d’un stage de césure ou de fin d'études d'une durée de 6 mois à compter de janvier 2027."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "-, - Paris, Île-de-France, France",
+          "evidence": [
+            "-, - Paris, Île-de-France, France"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Vous préparez un master RH (bac+4/bac+5) et vous êtes à la recherche d’un stage de césure ou de fin d'études d'une durée de 6 mois à compter de janvier 2027."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "b4bbb3aab9796e80f5",
+      "input_hash": "c3a8c6b819e36e94c57be9461a9fe4c6a525b15be85061168d3fe0eb8559d975",
+      "assessed_at": "2026-12-05T16:30:18.307882+00:00"
+    },
+    "f55a4851acb800fc07": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Mention de doctorat sans obligation exclusive établie.",
+        "Éligibilité : Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Quality"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Projects can involve developing simple costing tools to substantially more complicated models that aim to demonstrate the value of products and therapies to reimbursement agencies.",
+        "Mission à pertinence mécanique limitée : Health Economists at Costello Medical create economic models to guide resource allocation for healthcare providers and share insights with industry stakeholders through cost-effectiveness analyses or separate cost and benefit evaluations.",
+        "Mission à pertinence mécanique limitée : These models are typically built in Microsoft Excel (and occasionally R, or C++,) employing universal mathematical and statistical modelling techniques."
+      ],
+      "mission_evidence": [
+        "Benefits**: Statutory holiday allowance, flexible working hours and the chance to work from home 1 day per week, numerous internal training and mentoring opportunities and employer pension contributions",
+        "Projects can involve developing simple costing tools to substantially more complicated models that aim to demonstrate the value of products and therapies to reimbursement agencies.",
+        "Health Economists at Costello Medical create economic models to guide resource allocation for healthcare providers and share insights with industry stakeholders through cost-effectiveness analyses or separate cost and benefit evaluations.",
+        "These models are typically built in Microsoft Excel (and occasionally R, or C++,) employing universal mathematical and statistical modelling techniques.",
+        "The models developed by our Health Economists have real-world implications, aiming to improve the efficiency of healthcare systems by using robust methodological frameworks to inform decision-making that brings treatments to people who need them.",
+        "Conduct research and critically appraise medical and economic literature to inform project objectives",
+        "Develop high-quality, technically robust, and clinically valid models using Microsoft Excel or other relevant software",
+        "Interpret and analyse model results, producing accurate and comprehensive reports detailing methodologies and outcomes"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "This internship will last for 6 months"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "Start Date**: We are currently recruiting for start dates inFebruary and March 2027 , and you will be asked to state your availability on your application form.",
+          "evidence": [
+            "Start Date**: We are currently recruiting for start dates inFebruary and March 2027 , and you will be asked to state your availability on your application form."
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "London, England, GB | Cambridge, England, GB | Manchester, England, GB | Bristol, England, GB",
+          "evidence": [
+            "London, England, GB | Cambridge, England, GB | Manchester, England, GB | Bristol, England, GB"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Doctorat mentionné",
+          "evidence": [
+            "Please note that we do not recommend completing the Health Economist Internship programme at the same time as studying, completing a dissertation or writing a PhD thesis due to the competing demands of your course and the role."
+          ],
+          "reason": "Mention de doctorat sans obligation exclusive établie."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "### Visa Sponsorship ; Please note that this role does not meet the eligibility criteria for visa sponsorship, and you will therefore need the right to work in the UK independently from the company. ; ### Student to Graduate Visa ; For current Student visa holders, in most cases you will be unable to join us in a permanent full-time position until you have submitted your graduate visa application. ; Please refer to [Immigration Rules - Immigration Rules: Appendix Student - Guidance - ](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student) and [Graduate visa: Overview - ](https://www.gov.uk/graduate-visa) for more details.",
+          "evidence": [
+            "### Visa Sponsorship",
+            "Please note that this role does not meet the eligibility criteria for visa sponsorship, and you will therefore need the right to work in the UK independently from the company.",
+            "### Student to Graduate Visa",
+            "For current Student visa holders, in most cases you will be unable to join us in a permanent full-time position until you have submitted your graduate visa application.",
+            "Please refer to [Immigration Rules - Immigration Rules: Appendix Student - Guidance - ](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student) and [Graduate visa: Overview - ](https://www.gov.uk/graduate-visa) for more details."
+          ],
+          "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "f55a4851acb800fc07",
+      "input_hash": "7de0dd5106b7d8e40d6dc07bc2230fca80ebb0a95ec95ad684710ed9406ff4aa",
+      "assessed_at": "2026-12-05T16:30:18.324125+00:00"
+    },
+    "a34339ca4baa94622d": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Discipline exigée à vérifier avec le master mécanique EPFL.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Automation / Control",
+        "Materials / Processes",
+        "Project Management"
+      ],
+      "technical_score": 98,
+      "technical_reasons": [
+        "Mission technique mécanique : Support the creation of concrete, actionable S&I roadmaps for each portfolio company with targets and milestones consistent with the materiality analysis conducted on the company and ensuring all products align and contribute to the overarching S&I strategy of ARCHIMED, partnering with third-party technical experts when necessary.",
+        "Mission technique mécanique : Establish a ‘centre of excellence’ for S&I for all Funds and portfolio companies, developing tools, reports and training materials to continuously share guidance and best practices.",
+        "Mission à pertinence mécanique limitée : helping ARCHIMED to evaluate potential investment products from a S&I perspective;"
+      ],
+      "mission_evidence": [
+        "ARCHIMED manages €15 billion across its various funds.",
+        "ARCHIMED investments goals’ remain to improve health outcomes for patients, populations, care providers, hospitals and the medical industries by building resilient sustainable healthcare industries.",
+        "Support the creation and development and optimize ARCHIMED's over-arching sustainability and impact (**S&I**) strategy and tools to: support the mission, vision and theory of change;",
+        "helping ARCHIMED to evaluate potential investment products from a S&I perspective;",
+        "and enable reporting to the firm’s investors on the S&I performance of the Funds.",
+        "Help inform the Investment Committee: review the S&I analysis and thesis conducted by the investment teams pre-investment, evaluating whether a targeted investment is consistent with ARCHIMED's S&I strategy and SFDR obligations.",
+        "Manage responses to firm’s investor questionnaires and other requests in close collaboration with the investor relations team, leveraging the S&I internal knowledge database and tools to streamline the development of responses, maintaining a history log of all requests and responses.",
+        "Monitor regulatory updates in ARCHIMED's locations and sectors of focus and contribute to ensure compliance with all sustainability-related requirements."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Madrid, Community of Madrid, ES | Lyon, Auvergne-Rhône-Alpes, FR | Milan, Metropolitan City of Milan, IT | Frankfurt am Main, HE, DE | Munich, BY, DE",
+          "evidence": [
+            "Madrid, Community of Madrid, ES | Lyon, Auvergne-Rhône-Alpes, FR | Milan, Metropolitan City of Milan, IT | Frankfurt am Main, HE, DE | Munich, BY, DE"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently pursuing a Masters Degree in Finance, Business / Economics or related field with first class academic records"
+          ],
+          "reason": "Discipline exigée à vérifier avec le master mécanique EPFL."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "a34339ca4baa94622d",
+      "input_hash": "8e052452a7109b2fc31cbb18333ac3df3818c1eae5e7a72982df16d58e02e6a8",
+      "assessed_at": "2026-12-05T16:30:18.354111+00:00"
+    },
+    "24f410b34a88fef874": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Project Management"
+      ],
+      "technical_score": 64,
+      "technical_reasons": [
+        "Mission technique mécanique : The internship is a research prototype evaluated on retrospective data and in simulation;",
+        "Mission à pertinence mécanique limitée : During this six-month internship, you will develop research models that use 3D brain MRI to predict tumour molecular markers region by region, estimate how reliable those predictions are, and explore how they could help identify informative biopsy sites.",
+        "Mission à pertinence mécanique limitée : Build and compare deep-learning models that predict molecular markers from 3D brain MRI, including adapting pretrained medical-imaging models where relevant and benchmarking against simple baselines."
+      ],
+      "mission_evidence": [
+        "Robeauté is a Paris-based MedTech company developing a neurosurgical microrobot designed to reach deep brain regions through minimally invasive paths.",
+        "During this six-month internship, you will develop research models that use 3D brain MRI to predict tumour molecular markers region by region, estimate how reliable those predictions are, and explore how they could help identify informative biopsy sites.",
+        "The internship is a research prototype evaluated on retrospective data and in simulation;",
+        "Build and compare deep-learning models that predict molecular markers from 3D brain MRI, including adapting pretrained medical-imaging models where relevant and benchmarking against simple baselines.",
+        "Explore AI-guided biopsy planning by using model outputs to propose informative biopsy sites and evaluating the approach in Robeauté’s simulation framework.",
+        "Contribute to preparing hospital data collaborations and help validate the models on real data if and when it becomes available during the internship.",
+        "Create a reproducible pipeline that the team can reuse, and clearly document your methods and results.",
+        "A Mission That Matters:** Join a team developing life-changing technology."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris, Île-de-France, FR",
+          "evidence": [
+            "Paris, Île-de-France, FR"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "You are currently studying machine learning, data science or applied mathematics at Master 2 level or equivalent."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "24f410b34a88fef874",
+      "input_hash": "859d32ce102127ffa2ea4d5424f5da130e9032c8dd916539b0ae2d9ecf6be74b",
+      "assessed_at": "2026-12-05T16:30:18.381843+00:00"
+    },
+    "7a5118578fe8a895be": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Automation / Control",
+        "Energy / Thermal",
+        "Project Management"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : A beautiful, centrally located, dog-friendly office with inspiring spaces, a sunny terrace, and good food - designed for moments that energise and connect",
+        "Mission à pertinence mécanique limitée : , you will directly support our People & Business Partnering team across ongoing strategic initiatives and daily operations.",
+        "Mission à pertinence mécanique limitée : From day one, you will take ownership of diverse People & Culture topics, gaining deep exposure to organisational development, stakeholder advisory, and the employee lifecycle in a high-pace, design-led environment."
+      ],
+      "mission_evidence": [
+        ", you will directly support our People & Business Partnering team across ongoing strategic initiatives and daily operations.",
+        "From day one, you will take ownership of diverse People & Culture topics, gaining deep exposure to organisational development, stakeholder advisory, and the employee lifecycle in a high-pace, design-led environment.",
+        "Support strategic People & Culture initiatives and projects with a strong focus on organisational development",
+        "Build executive-ready presentations and reports to enable strategic counsel for business leaders, and d",
+        "eliver ad-hoc analysis on core People & Culture metrics to identify actionable workforce trends",
+        "Conduct targeted research on emerging HR, talent, and people trends to continuously benchmark best practices",
+        "Coordinate meetings, leadership workshops, and targeted communication measures across central people programmes",
+        "Assist Business Partners in guiding and empowering team members across the full employee lifecycle"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "incompatible",
+          "value": "de, en",
+          "evidence": [
+            "Professional fluency in both German and English (written and spoken)"
+          ],
+          "reason": "Langue explicitement obligatoire exclue par le filtre de recherche configuré ; aucune compétence du candidat n'est supposée."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Munich Office",
+          "evidence": [
+            "Munich Office"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "incompatible",
+      "needs_human_review": true,
+      "id": "7a5118578fe8a895be",
+      "input_hash": "3580f9b347574a6b8bb538a8ecfebd287a0da8acc28c3a5a296fa00e1459b09b",
+      "assessed_at": "2026-12-05T16:30:18.416269+00:00"
+    },
+    "341f2e2d5cbbbd2feb": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "medium",
+      "missing_information": [
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Other"
+      ],
+      "technical_score": 4,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Nous accompagnons chaque stagiaire dans le développement de ses compétences et de son employabilité future en lui confiant des projets ou des missions professionnels dans un environnement technique très exigeant."
+      ],
+      "mission_evidence": [
+        "Nous accompagnons chaque stagiaire dans le développement de ses compétences et de son employabilité future en lui confiant des projets ou des missions professionnels dans un environnement technique très exigeant."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 mois",
+          "evidence": [
+            "Nous recherchons des stagiaires de tous niveaux (CAP à BAC + 5) et avec des durées de stages variables (max. 6 mois)"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Hambach, Grand Est, FR",
+          "evidence": [
+            "Hambach, Grand Est, FR"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Nous recherchons des stagiaires de tous niveaux (CAP à BAC + 5) et avec des durées de stages variables (max. 6 mois)"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "341f2e2d5cbbbd2feb",
+      "input_hash": "7f753fadc52dd172781f4e5cfab5e8e6ab44ba670404509a00582a000502342d",
+      "assessed_at": "2026-12-05T16:30:18.451256+00:00"
+    },
+    "fcfe16f352a254930e": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Materials / Processes"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : As a Food Scientist Intern, you'll contribute to enhancing the overall sensory including aroma and flavor in our ChoViva and a new innovative ingredient under development, while assisting with ingredient preparation and prototype development.",
+        "Mission technique mécanique : Document new recipes and create product prototypes in collaboration with the Sales team",
+        "Mission technique mécanique : Assist with daily operational tasks, including packing and shipping prototypes to clients"
+      ],
+      "mission_evidence": [
+        "Planet A Foods is for those who want to build something extraordinary with tangible purpose.",
+        "You’ll join an entrepreneurial, international team of scientists, engineers, operators, and industry experts who are deeply committed to creating real planetary impact.",
+        "As a Food Scientist Intern, you'll contribute to enhancing the overall sensory including aroma and flavor in our ChoViva and a new innovative ingredient under development, while assisting with ingredient preparation and prototype development.",
+        "You will support in recipe, product and/or flavor development of the current ChoViva products or a new ingredient currently under development",
+        "Plan and carry our test productions, including raw material preparation",
+        "Conduct food science analyses using tools such as rheometers, texture analyzers, refractometers and sensory evaluation methods",
+        "Assist in flavor analytics using GC-MS where applicable",
+        "Document new recipes and create product prototypes in collaboration with the Sales team"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "This internship opportunity must be linked to a mandatory internship through a university and should last 6 months."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Munich",
+          "evidence": [
+            "Munich"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently pursuing a Bachelor's degree or Master's degree in Food Science, Food Technology, Nutrition or similar field"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "fcfe16f352a254930e",
+      "input_hash": "780a6847fedc79ab6fb84b02612478699eb3d40fcc1fe3433e0fc3b4cfa593c2",
+      "assessed_at": "2026-12-05T16:30:18.462092+00:00"
+    },
+    "018f00b87785a0f9bd": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Systems Integration",
+        "Automation / Control"
+      ],
+      "technical_score": 18,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : As a Visiting Investment Analyst, you will be integral to our investment process.",
+        "Mission à pertinence mécanique limitée : Identify promising deep tech startups, talk with their founders, and evaluate them for pre-seed investment.",
+        "Mission à pertinence mécanique limitée : Investment Analysis:"
+      ],
+      "mission_evidence": [
+        "As a Visiting Investment Analyst, you will be integral to our investment process.",
+        "Identify promising deep tech startups, talk with their founders, and evaluate them for pre-seed investment.",
+        "Investment Analysis:",
+        "Prepare investment presentations based on your due diligence.",
+        "Process Automation:",
+        "Implement AI-workflows and maintain our IT systems (Salesforce, Notion, Make, Claude) throughout our operations.",
+        "Program Management:",
+        "Assist in conducting our Prototyping Grants program for early-stage founders."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "A genuine passion for cutting-edge technologies, a proactive mindset with strong decision-making skills, and excellent communication abilities in English."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "München Kreativquartier",
+          "evidence": [
+            "München Kreativquartier"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "018f00b87785a0f9bd",
+      "input_hash": "4ad67430279af3f0666e60052d8e22d9a30ec88bf353e922f573ea6fb3b2584f",
+      "assessed_at": "2026-12-05T16:30:18.487149+00:00"
+    },
+    "fd72fbc2716332eb4e": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Systems Integration"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Sous la responsabilité des Directeur.rice.s de Création et intégré.e au pôle créatif, vous participerez aux différentes étapes de création de contenus social media et digitaux, de la prise de brief à la réalisation, en passant par la réflexion créative :",
+        "Mission à pertinence mécanique limitée : Conception graphique de contenus social media et digitaux (Instagram, Tiktok, Facebook, Twitter, etc.) en étroite collaboration avec les concepteurs-rédacteurs et dans le respect de la stratégie éditoriale et de la stratégie de marque des clients",
+        "Mission à pertinence mécanique limitée : Assister les Directeurs Artistiques et le Directeur de Création lors de shootings et dans la création de contenus photos et vidéos"
+      ],
+      "mission_evidence": [
+        "Sous la responsabilité des Directeur.rice.s de Création et intégré.e au pôle créatif, vous participerez aux différentes étapes de création de contenus social media et digitaux, de la prise de brief à la réalisation, en passant par la réflexion créative :",
+        "Conception graphique de contenus social media et digitaux (Instagram, Tiktok, Facebook, Twitter, etc.) en étroite collaboration avec les concepteurs-rédacteurs et dans le respect de la stratégie éditoriale et de la stratégie de marque des clients",
+        "Assister les Directeurs Artistiques et le Directeur de Création lors de shootings et dans la création de contenus photos et vidéos",
+        "Participation active aux briefs créatifs et aux réponses aux appels d’offres",
+        "Veille artistique et suivi des tendances du métier et du secteur."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris, Île-de-France, FR",
+          "evidence": [
+            "Paris, Île-de-France, FR"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "En cours de formation bac +3 à bac +5 (en école de création/webdesign, de graphisme, école multimedia)"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "fd72fbc2716332eb4e",
+      "input_hash": "75ef7bd86acc7df06fcf83e997fb658f39b6471f67a60693a896dc13b2d3b3af",
+      "assessed_at": "2026-12-05T16:30:18.518568+00:00"
     }
   },
   "rules_version": "missions-v1",
