@@ -79101,8 +79101,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "179595c0c07f6ce3fb",
-      "input_hash": "57f2cd8eb8571956a33da03717f8d9fe69e62a25c76deb397a49901a22de9b5d",
-      "assessed_at": "2026-10-22T07:17:28.336436+00:00"
+      "input_hash": "862746e6d13a96e3ba16f5d9b38382f7f72cd279e1da32744bc81fae981853d8",
+      "assessed_at": "2026-12-09T22:40:07.308953+00:00"
     },
     "7e4db85770d7840ba3": {
       "rules_version": "missions-v1",
@@ -173785,8 +173785,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "d0808ed8e91ef36135",
-      "input_hash": "c6cad91c0a89963e5449b0cce12d45d7b08be0e08f115d0da8a7328082fe7533",
-      "assessed_at": "2026-11-12T16:06:54.589661+00:00"
+      "input_hash": "de85c0c679f432cde21e8e9c13a859c9643ba52c324b3c0eab33fbb9a24e74a6",
+      "assessed_at": "2026-12-09T22:40:07.372853+00:00"
     },
     "f9c8802831caff19e7": {
       "rules_version": "missions-v1",
@@ -173872,8 +173872,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "f9c8802831caff19e7",
-      "input_hash": "3b5aeb08408f963aebdfd321fc203ae1173137979f9be88df5c7e9f889b1a76e",
-      "assessed_at": "2026-11-12T16:06:54.599782+00:00"
+      "input_hash": "4c268f9d8a1dadb198ae80dcfc815df141717a67c8fb869b68e7f9f5dc0b18c1",
+      "assessed_at": "2026-12-09T22:40:07.438191+00:00"
     },
     "877050f2050d7b8515": {
       "rules_version": "missions-v1",
@@ -173961,8 +173961,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "877050f2050d7b8515",
-      "input_hash": "76f02088a8a23a89f92e71a990126533d1f06b1d8c259446ce4fbd7b50d8d92b",
-      "assessed_at": "2026-11-12T16:06:54.612906+00:00"
+      "input_hash": "102f6a20a781a5568ae6261c4ac038a508e4322c4790a56f96f6e153d350f068",
+      "assessed_at": "2026-12-09T22:40:07.481838+00:00"
     },
     "8bf20c339a0a831068": {
       "rules_version": "missions-v1",
@@ -252820,8 +252820,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "e6c70c41012e9eab27",
-      "input_hash": "33bd2b43934932a18e8874dab350f5005757aacfdf4d63b874b2942d5151a112",
-      "assessed_at": "2026-11-18T16:39:15.301317+00:00"
+      "input_hash": "093b4a089ce8360bef192d1099354b60c3d016efbe13c54073742527afad5af4",
+      "assessed_at": "2026-12-09T22:40:08.129113+00:00"
     },
     "a13fbe63410b2f20d1": {
       "rules_version": "missions-v1",
@@ -262371,23 +262371,25 @@
         "Éligibilité : Information non précisée dans l'offre."
       ],
       "technical_categories": [
-        "Automation / Control"
+        "Testing / Validation",
+        "Automation / Control",
+        "Quality"
       ],
       "technical_score": 12,
       "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Vous souhaitez contribuer à la mission de Doctolib, qui consiste à faciliter l’accès aux soins et à améliorer la santé de tous ?",
         "Mission à pertinence mécanique limitée : Vous jouerez un rôle clé dans la transformation et l'optimisation de nos contenus destinés à des millions de patients en France.",
-        "Mission à pertinence mécanique limitée : : analyser et challenger nos contenus, et trouver des solutions innovantes en t'appuyant sur nos outils d'IA.",
-        "Mission à pertinence mécanique limitée : Content SEO** : aider à développer des stratégies de contenu lues par des millions de patients chaque mois, en lien avec l'équipe Marketing France."
+        "Mission à pertinence mécanique limitée : Vous contribuerez à améliorer les contenus proposés aux millions de patients qui utilisent Doctolib chaque mois."
       ],
       "mission_evidence": [
+        "Vous souhaitez contribuer à la mission de Doctolib, qui consiste à faciliter l’accès aux soins et à améliorer la santé de tous ?",
         "Vous jouerez un rôle clé dans la transformation et l'optimisation de nos contenus destinés à des millions de patients en France.",
-        ": analyser et challenger nos contenus, et trouver des solutions innovantes en t'appuyant sur nos outils d'IA.",
-        "Content SEO** : aider à développer des stratégies de contenu lues par des millions de patients chaque mois, en lien avec l'équipe Marketing France.",
-        "Gestion éditoriale et publication** : relire et optimiser du contenu médical selon les exigences SEO, gérer des briefs pour les freelances externes, et assurer la mise en ligne/maintenance sur notre CMS (WordPress).",
-        "Recherche de mots-clés et analyse concurrentielle** : mener des recherches de mots-clés et analyser la concurrence sur le marché santé en France.",
-        "Analyse de données et reporting** : suivre la performance SEO (Google Search Console, Semrush) et contribuer aux reportings sur le trafic organique.",
-        "IA, agents et veille continue** : monter en compétences sur les outils d'IA générative et contribuer au développement de solutions/agents IA pour automatiser et accélérer les activités SEO.",
-        "êtes étudiant(e) en marketing, médias, communication, journalisme, gestion ou domaine équivalent, et disponible pour un stage à temps plein"
+        "Vous contribuerez à améliorer les contenus proposés aux millions de patients qui utilisent Doctolib chaque mois.",
+        "Vous participerez à différents projets liés à la visibilité de notre site, à la qualité des informations publiées et à l’évolution de nos méthodes de travail grâce à l’intelligence artificielle.",
+        "Contribuer à améliorer la visibilité de Doctolib auprès des patients, en identifiant les sujets et les informations qui peuvent leur être utiles.",
+        "Participer à la préparation, à la relecture et à l’amélioration des contenus publiés sur notre site, en lien avec l’équipe Marketing France et des rédacteurs externes.",
+        "Suivre la publication et la mise à jour des contenus afin de garantir leur qualité et leur pertinence.",
+        "Suivre les résultats des contenus publiés et partager les principaux enseignements avec l’équipe."
       ],
       "constraints": {
         "duration": {
@@ -262436,8 +262438,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "6757b9ba9d944358d8",
-      "input_hash": "d1a25ab1f7401cebe8fec934e040514593a3b345a144a025cfd463a980a812a7",
-      "assessed_at": "2026-11-21T15:30:52.422765+00:00"
+      "input_hash": "94772aa9d431868389a34112b77563ad678fedab966371958239dc008a69dcb0",
+      "assessed_at": "2026-12-09T22:40:07.099687+00:00"
     },
     "186980d32c267368ed": {
       "rules_version": "missions-v1",
@@ -263319,8 +263321,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "bda0f882884fb6b8b4",
-      "input_hash": "32b3793a9fad3a8854b011a0e8098a87dd8c8a2f9aab60c92e0f2a7e7e631c9c",
-      "assessed_at": "2026-11-21T15:30:52.652000+00:00"
+      "input_hash": "849e07f29c6577bef3814ddfd4c2bc994ce3dfa7e8a96668f55b970d35283682",
+      "assessed_at": "2026-12-09T22:40:07.604485+00:00"
     },
     "854f72d466a57f6c05": {
       "rules_version": "missions-v1",
@@ -291215,8 +291217,8 @@
         "Mission à pertinence mécanique limitée : Risk Management: Evaluate the effectiveness of internal control systems and risk management processes."
       ],
       "mission_evidence": [
-        "At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related banking services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.",
-        "Tide is transforming the small business banking market and now supports over 2 million members globally across the UK, Germany and France.",
+        "At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.",
+        "Tide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.",
         "Using advanced technology, all solutions are designed with SMEs in mind.",
         "We have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg",
         "The Internal Audit team at our organization plays a crucial role in supporting the Board’s oversight of Tide’s financial integrity, operational effectiveness and regulatory compliance.",
@@ -291269,8 +291271,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "6da159e1bcdc3b2922",
-      "input_hash": "a0e76349da84b8dce772b4503a0e3de2557704160c7f21e3a4d6199fc798020c",
-      "assessed_at": "2026-11-27T17:36:28.807782+00:00"
+      "input_hash": "6d007b983b8826c440debea599d8038ff6a355ad02e7b1b994527008302b670a",
+      "assessed_at": "2026-12-09T22:40:08.099105+00:00"
     },
     "ad929304868a0532c5": {
       "rules_version": "missions-v1",
@@ -319576,9 +319578,9 @@
       "constraints": {
         "duration": {
           "status": "unknown",
-          "value": "Not specified",
+          "value": "5-7 months mentioned",
           "evidence": [
-            "Not specified"
+            "5-7 months mentioned"
           ],
           "reason": "Durée structurée publiée ; comparaison à confirmer."
         },
@@ -319620,8 +319622,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "5504849f25c937c20b",
-      "input_hash": "6b066b7a553477b4c4fd4bc5dd9cb1a15f54f89c21d670190a725b1866f354bd",
-      "assessed_at": "2026-12-06T16:32:14.630615+00:00"
+      "input_hash": "5bb61dadf9f2ab18548b4db61dca88e3a359682a2a3c7f4419db9dbb5b5d53dd",
+      "assessed_at": "2026-12-09T22:40:06.921365+00:00"
     },
     "26da40c55cf6b69113": {
       "rules_version": "missions-v1",
@@ -321739,8 +321741,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "d2216ca03aabca21e6",
-      "input_hash": "75304a0d2c2e62a46644643c11a2e578ec05f4a5fa68c27baba1a4b493fdcd68",
-      "assessed_at": "2026-12-06T16:32:14.938261+00:00"
+      "input_hash": "4e700f39a76e84d02f5aab2a5fc99a729312c7902438376f620128828ac8ee96",
+      "assessed_at": "2026-12-09T22:40:07.395894+00:00"
     },
     "44df6f852d4e78223b": {
       "rules_version": "missions-v1",
@@ -321826,8 +321828,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "44df6f852d4e78223b",
-      "input_hash": "7a31173e7c07ea8a5ea5f6fee27c034e746f8314b26cc3c50c4e4ac3c7cc92a1",
-      "assessed_at": "2026-12-06T16:32:14.947723+00:00"
+      "input_hash": "8902eb42685562f211c991b075dfb56a59c0fa5cdde37f6f474cc7ce7e2cf0f4",
+      "assessed_at": "2026-12-09T22:40:07.457164+00:00"
     },
     "3833c0693c8b7cd47e": {
       "rules_version": "missions-v1",
@@ -322635,10 +322637,10 @@
       "technical_reasons": [
         "Mission technique mécanique : In this role, you’ll collaborate on the design, development, prototyping, and testing of robotics systems and components.",
         "Mission technique mécanique : 0-2 years of experience building vehicles, robotics, or drones",
-        "Mission à pertinence mécanique limitée : We embrace today’s most exciting machine learning challenges with technologies including uncrewed autonomous systems, large language models, realistic simulation environments, computer vision, and reinforcement learning."
+        "Mission à pertinence mécanique limitée : We work at the forefront of machine learning, tackling ambitious challenges across uncrewed autonomous systems, large language models, realistic simulation environments, computer vision, and reinforcement learning."
       ],
       "mission_evidence": [
-        "We embrace today’s most exciting machine learning challenges with technologies including uncrewed autonomous systems, large language models, realistic simulation environments, computer vision, and reinforcement learning.",
+        "We work at the forefront of machine learning, tackling ambitious challenges across uncrewed autonomous systems, large language models, realistic simulation environments, computer vision, and reinforcement learning.",
         "In this role, you’ll collaborate on the design, development, prototyping, and testing of robotics systems and components.",
         "You’ll work directly under the mentorship of our Director of Autonomy on hands-on R&D projects that push you to explore, create, play, problem-solve, and learn by doing.",
         "You’ll also have access to our broader engineering community through cross-functional presentations and workshops to begin building lasting industry relationships.",
@@ -322692,8 +322694,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "81bfe03aaef9250f93",
-      "input_hash": "af03db0825fb2624bf78eaad6f350f1ca649f363b8dbcf3e0a5db295bdd4cd5e",
-      "assessed_at": "2026-12-06T16:32:15.053168+00:00"
+      "input_hash": "d12119c26fc926d46b6cae35026012f39611bf69ef9ad4a8cad64c9ac8b72ea4",
+      "assessed_at": "2026-12-09T22:40:07.716699+00:00"
     },
     "ab92b5f91aea09d364": {
       "rules_version": "missions-v1",
@@ -323114,8 +323116,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "3ebd55956359af0530",
-      "input_hash": "f579cf95f4b85857eaf0398d3c48b01ff4ac6ff744512886069180b371984c63",
-      "assessed_at": "2026-12-06T16:32:15.128684+00:00"
+      "input_hash": "08a2446a44e836b42929370c8a42507cb484a8a04456292d8a038a67db2cf74c",
+      "assessed_at": "2026-12-09T22:40:07.866666+00:00"
     },
     "0afafe19975a8f8ae4": {
       "rules_version": "missions-v1",
@@ -331050,6 +331052,2605 @@
       "id": "54875e754739b35d94",
       "input_hash": "fef7541b28204fbe35a1fda544ad01e2fc3dbea4b1dae5331044a6cb5b2f4661",
       "assessed_at": "2026-12-08T19:41:15.826704+00:00"
+    },
+    "fa55eb1807db1f54ca": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Testing / Validation",
+        "Systems Integration",
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 24,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Chez Karl Lagerfeld, nous suivons le mantra suivant : « Profiter du présent et inventer le futur ».",
+        "Mission à pertinence mécanique limitée : Le prêt à porter pour femme, les sacs, la petite maroquinerie et les sous-vêtements sont gérés directement depuis notre siège d’Amsterdam, tandis que d’autres catégories, incluant le prêt à porter pour homme, les parfums, la lunetterie et autres, sont développés avec les meilleurs partenaires de licence de leur catégorie.",
+        "Mission à pertinence mécanique limitée : Nous nous efforçons d’optimiser l’engagement de nos clients avec plus de 200 magasins KL dans le monde, nos partenaires grossistes premium, et notre couverture numérique, avec à sa position le flagship store , qui est disponible dans 96 pays."
+      ],
+      "mission_evidence": [
+        "Chez Karl Lagerfeld, nous suivons le mantra suivant : « Profiter du présent et inventer le futur ».",
+        "Le prêt à porter pour femme, les sacs, la petite maroquinerie et les sous-vêtements sont gérés directement depuis notre siège d’Amsterdam, tandis que d’autres catégories, incluant le prêt à porter pour homme, les parfums, la lunetterie et autres, sont développés avec les meilleurs partenaires de licence de leur catégorie.",
+        "Nous nous efforçons d’optimiser l’engagement de nos clients avec plus de 200 magasins KL dans le monde, nos partenaires grossistes premium, et notre couverture numérique, avec à sa position le flagship store , qui est disponible dans 96 pays.",
+        "Chez KARL KAGERFELD, nous nous engageons à travailler avec les plus hautes normes en matière de durabilité et d’intégrité dans tous nos domaines d’activité.",
+        "Sample & Collection Management**",
+        "Support the PR Coordinator in managing KL & KLJ collections.",
+        "Ensure the showroom is always tidy and organized (clothes on hangers, zipped/buttoned properly).",
+        "Produce bi-monthly and monthly press reviews, and special “project” reports – under the supervision and final validation of the PR Manager."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 mois",
+          "evidence": [
+            "La maison KARL LAGERFELD recherche un(e) stagiaire en tant qu’assistant(e) Presse/Communication dès le 1 Mars, pour une durée de 6 mois »."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Maîtrise de l’anglais indispensable"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris (HQ), Île-de-France",
+          "evidence": [
+            "Paris (HQ), Île-de-France"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "fa55eb1807db1f54ca",
+      "input_hash": "6c26a2eaf669e4aa3a83c6c28709301b3c8a982878ac5f16c00005cbabb7e516",
+      "assessed_at": "2026-12-09T22:40:07.005430+00:00"
+    },
+    "a8537a5e9519fdbf7a": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Manufacturing / Production",
+        "Automation / Control",
+        "Materials / Processes",
+        "Quality",
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 98,
+      "technical_reasons": [
+        "Mission technique mécanique : You will own manufacturing processes and data quality from the shop floor to the ERP, and build the AI automations and internal tools that remove manual work along the way.",
+        "Mission technique mécanique : Design manufacturing processes with the production teams, roll them out and make them stick, iterating on feedback from the floor.",
+        "Mission technique mécanique : Ensure smooth data flows between the software tools used by Manufacturing and those used by other teams."
+      ],
+      "mission_evidence": [
+        "Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems.",
+        "Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges.",
+        "We operate in a demanding environment where rigor, ownership, and execution are expected.",
+        "You will own manufacturing processes and data quality from the shop floor to the ERP, and build the AI automations and internal tools that remove manual work along the way.",
+        "Design manufacturing processes with the production teams, roll them out and make them stick, iterating on feedback from the floor.",
+        "Drive ERP adoption across the company so it reflects what actually happens on the ground, from planning and inventory to quality and traceability.",
+        "Ensure smooth data flows between the software tools used by Manufacturing and those used by other teams.",
+        "Critically evaluate existing workflows and operational habits to drive continuous process improvement."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris",
+          "evidence": [
+            "Paris"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "a8537a5e9519fdbf7a",
+      "input_hash": "6bb6040fb48e0a918848d70501baf86287c8130b4b6fc2eb8428e352490d53a5",
+      "assessed_at": "2026-12-09T22:40:07.043505+00:00"
+    },
+    "f7d76db1db5765259b": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Formation : Mention de doctorat sans obligation exclusive établie.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Quality",
+        "Project Management"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems.",
+        "Mission à pertinence mécanique limitée : Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges.",
+        "Mission à pertinence mécanique limitée : We operate in a demanding environment where rigor, ownership, and execution are expected."
+      ],
+      "mission_evidence": [
+        "Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems.",
+        "Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges.",
+        "We operate in a demanding environment where rigor, ownership, and execution are expected.",
+        "About the Role**As a Geospatial Mapping Engineer Intern, you will work on the data behind our mission planning.",
+        "You will work with terrain, elevation and obstacle data from different sources, and help improve how it is combined, validated and used to plan safe trajectories.",
+        "Working alongside our engineers, you will take ownership of a well defined part of this work and see it through from analysis to a working result.",
+        "Data sources:** work with terrain, elevation and obstacle data from different sources, and handle differences in format, resolution, coordinate systems and freshness.",
+        "Integration:** improve how these sources are combined into consistent maps, including how conflicts between them are resolved."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "incompatible",
+          "value": "de, en, fr",
+          "evidence": [
+            "English required, [French / German] a plus."
+          ],
+          "reason": "Langue explicitement obligatoire exclue par le filtre de recherche configuré ; aucune compétence du candidat n'est supposée."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Lausanne",
+          "evidence": [
+            "Lausanne"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Doctorat mentionné",
+          "evidence": [
+            "or Ph.D."
+          ],
+          "reason": "Mention de doctorat sans obligation exclusive établie."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "incompatible",
+      "needs_human_review": true,
+      "id": "f7d76db1db5765259b",
+      "input_hash": "4ddb1f707ebb7d93c1467cdc22bd9ccaa34006604d8f24ff7fd72a2b806fb7fc",
+      "assessed_at": "2026-12-09T22:40:07.164443+00:00"
+    },
+    "2b19bdc4491b461568": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Manufacturing / Production"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : Kickmaker accompagne les entreprises innovantes dans la conception, le développement et l’industrialisation de leurs produits hardware et software, avec le plus haut niveau d’exigence.**",
+        "Mission technique mécanique : Nous réunissons ingénierie, design et fabrication pour maîtriser chaque étape du développement produit, quelle que soit la complexité ou l’environnement industriel.",
+        "Mission technique mécanique : Notre ligne d’assemblage propriétaire, la Kickmaker Assembly Line (KAL), **sécurise le passage du prototype à la production en série** en anticipant les enjeux du changement d’échelle et en accélérant la mise sur le marché."
+      ],
+      "mission_evidence": [
+        "Kickmaker accompagne les entreprises innovantes dans la conception, le développement et l’industrialisation de leurs produits hardware et software, avec le plus haut niveau d’exigence.**",
+        "Nous réunissons ingénierie, design et fabrication pour maîtriser chaque étape du développement produit, quelle que soit la complexité ou l’environnement industriel.",
+        "Notre ligne d’assemblage propriétaire, la Kickmaker Assembly Line (KAL), **sécurise le passage du prototype à la production en série** en anticipant les enjeux du changement d’échelle et en accélérant la mise sur le marché.",
+        "Ces valeurs guident notre façon de concevoir, de collaborer et de casser les codes.",
+        "Analyser les besoins et les fiches de poste pour définir la bonne stratégie de recherche",
+        "Construire et animer des viviers de talents par métier ou par région, pour anticiper les futurs besoins"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris",
+          "evidence": [
+            "Paris"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "2b19bdc4491b461568",
+      "input_hash": "21c174522fb77e30a2f8167363940c52de2e14d08d61eb93feb08451ad939daa",
+      "assessed_at": "2026-12-09T22:40:07.233794+00:00"
+    },
+    "c720a86d812fb5121e": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Manufacturing / Production",
+        "Automation / Control",
+        "Quality"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : The internship focuses on understanding and optimizing the impact of premix preparation conditions on final product characteristics, particularly viscosity, to improve process robustness and product consistency.",
+        "Mission à pertinence mécanique limitée : The student will collect and analyse production data from the Kleve factory, conduct controlled pilot plant trials, and identify critical processing parameters influencing variability in key product characteristics.",
+        "Mission à pertinence mécanique limitée : The main objective is to develop data-driven recommendations to support R&D scale-up activities from pilot plant to industrial production, while establishing preventive process controls for Quality and Operations at the Kleve factory."
+      ],
+      "mission_evidence": [
+        "The internship focuses on understanding and optimizing the impact of premix preparation conditions on final product characteristics, particularly viscosity, to improve process robustness and product consistency.",
+        "The student will collect and analyse production data from the Kleve factory, conduct controlled pilot plant trials, and identify critical processing parameters influencing variability in key product characteristics.",
+        "The main objective is to develop data-driven recommendations to support R&D scale-up activities from pilot plant to industrial production, while establishing preventive process controls for Quality and Operations at the Kleve factory.",
+        "Flora Food Group is dedicated to building an inclusive and diverse workplace, we understand that you might not meet all the requirements stated in the description, but we encourage you to apply anyway.",
+        "We recruit based only on values, qualifications, performance, skills, behaviours, experience, and knowledge.",
+        "We ensure job advertisements are free from unintentional bias.*",
+        "No personal characteristics should be a barrier to joining Flora Food Group.",
+        "We prohibit discrimination and harassment based on race, color, sex, religion, sexual orientation, national origin, disability, genetic information, pregnancy, or other personal characteristics.*"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "Duration**: 6 months"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "Start date**: March 2027",
+          "evidence": [
+            "Start date**: March 2027"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Wageningen, Netherlands",
+          "evidence": [
+            "Wageningen, Netherlands"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "c720a86d812fb5121e",
+      "input_hash": "85144ee947345b0abbcbbff08c2cb9d1ede23adbb779a8c6b7288b6cd56cb10c",
+      "assessed_at": "2026-12-09T22:40:07.273905+00:00"
+    },
+    "8c2f5b9408ab464491": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Automation / Control"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : We'll help you sharpen your practical skills and build a successful career in Engineering in an international environment, as part of our global product team.",
+        "Mission à pertinence mécanique limitée : Hybrid work model (partial office attendance).",
+        "Mission à pertinence mécanique limitée : At least 6 months of hands-on experience building applications with Node.js. (personal, academic or freelance projects count.)."
+      ],
+      "mission_evidence": [
+        "We'll help you sharpen your practical skills and build a successful career in Engineering in an international environment, as part of our global product team.",
+        "At least 6 months of hands-on experience building applications with Node.js. (personal, academic or freelance projects count.).",
+        "The basics of automation testing (e.g., unit tests with Jest).",
+        "6 months of paid internship with a performance-based job opportunity.",
+        "Hybrid work model (partial office attendance)."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months of paid internship with a performance-based job opportunity."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "The internship program will **start in February 2027.**",
+          "evidence": [
+            "The internship program will **start in February 2027.**"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Minsk",
+          "evidence": [
+            "Minsk"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "8c2f5b9408ab464491",
+      "input_hash": "fae0b4a793e15fdd8bbce8274c5af09deeda8e7be701f30aed97bc8491bcf09b",
+      "assessed_at": "2026-12-09T22:40:07.284786+00:00"
+    },
+    "269f073c74d3c88ebd": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration"
+      ],
+      "technical_score": 82,
+      "technical_reasons": [
+        "Mission technique mécanique : Take part in the development of a point-of-sale (POS) tablet app built with Kotlin Multiplatform and Jetpack Compose, which handles sales, payments, receipt printing and integration with hardware such as payment terminals, scanners and scales.",
+        "Mission à pertinence mécanique limitée : We'll help you sharpen your practical skills and build a successful career in Engineering in an international environment, as part of our global product team.",
+        "Mission à pertinence mécanique limitée : Work on real tasks from our backlog, go through code reviews with senior developers, and see how a production app is designed, tested and released."
+      ],
+      "mission_evidence": [
+        "IDT Technologies** is offering a paid internship for an Intern Android Developer!",
+        "We'll help you sharpen your practical skills and build a successful career in Engineering in an international environment, as part of our global product team.",
+        "Take part in the development of a point-of-sale (POS) tablet app built with Kotlin Multiplatform and Jetpack Compose, which handles sales, payments, receipt printing and integration with hardware such as payment terminals, scanners and scales.",
+        "Work on real tasks from our backlog, go through code reviews with senior developers, and see how a production app is designed, tested and released.",
+        "It's a great opportunity to turn your knowledge into hands-on experience and grow as an Android developer in a supportive, professional team.",
+        "Learn Android development hands-on, with a personal mentor and regular code reviews from experienced engineers.",
+        "Solid basics of Kotlin: null safety, data classes, collections, lambdas, extension functions.",
+        "Building UI with Jetpack Compose or XML layouts."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months of paid internship with a performance-based job opportunity."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "The internship program will start in February 2027.",
+          "evidence": [
+            "The internship program will start in February 2027."
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Minsk",
+          "evidence": [
+            "Minsk"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "269f073c74d3c88ebd",
+      "input_hash": "e4f9f3f5a86b13b278f2f6d7e8b5089484904261960a6d3cc1068c9a8a6974d0",
+      "assessed_at": "2026-12-09T22:40:07.340164+00:00"
+    },
+    "dd56a7051a6406378e": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Build and maintain features in our Flutter app as part of the product team.",
+        "Mission à pertinence mécanique limitée : Hybrid work model (partial office attendance required).",
+        "Mission à pertinence mécanique limitée : Turn designs into UI and connect screens to backend APIs."
+      ],
+      "mission_evidence": [
+        "Build and maintain features in our Flutter app as part of the product team.",
+        "Turn designs into UI and connect screens to backend APIs.",
+        "Fix bugs, write tests, and go through code review.",
+        "Willingness to learn and develop professionally.",
+        "State management approaches (Bloc, Provider, Riverpod)",
+        "Asynchronous programming in Dart (Future, Stream, async/await)",
+        "Unit and widget testing",
+        "Hybrid work model (partial office attendance required)."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "Ability to work full-time for 6 months."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "The internship program will start in February 2027**.",
+          "evidence": [
+            "The internship program will start in February 2027**."
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Minsk",
+          "evidence": [
+            "Minsk"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "dd56a7051a6406378e",
+      "input_hash": "62044c79a27b55908c6e1f0f4942c7a145884110ab4bb907aef72b2052cc6cc8",
+      "assessed_at": "2026-12-09T22:40:07.347537+00:00"
+    },
+    "adf822fce48d7cc1bd": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Quality"
+      ],
+      "technical_score": 82,
+      "technical_reasons": [
+        "Mission technique mécanique : Within the DeFi track, we focus on how blockchain mechanics, protocol design and on-chain market structure shape liquidity, execution and risk.",
+        "Mission technique mécanique : Study how protocol mechanics, transaction ordering, gas, slippage, latency and MEV affect execution quality and strategy performance.",
+        "Mission à pertinence mécanique limitée : Our Strategic Proprietary Market Making team researches and deploys systematic trading strategies across digital asset markets."
+      ],
+      "mission_evidence": [
+        "DeFi Quant Research Intern - Digital Assets Market Making**",
+        "Today we run a full spectrum of capital markets businesses across centralized and on-chain venues: market making, high-frequency trading, options, OTC, DeFi trading desks, advisory, and asset management.",
+        "We're building toward the agentic investment banking capabilities for the era of digital finance.",
+        "We're not just envisioning the future of finance - we're building it.",
+        "Our internship programme gives early-career talent the opportunity to build practical skills, contribute to meaningful projects and learn alongside experienced colleagues in digital finance.",
+        "Where performance, business needs and available opportunities align, an internship may lead to a permanent role, though this is not guaranteed.",
+        "Interview with Hiring Manager",
+        "Our Strategic Proprietary Market Making team researches and deploys systematic trading strategies across digital asset markets."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "5-7 months mentioned",
+          "evidence": [
+            "5-7 months mentioned"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "Start date: 1 March 2027",
+          "evidence": [
+            "Start date: 1 March 2027"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "London",
+          "evidence": [
+            "London"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "adf822fce48d7cc1bd",
+      "input_hash": "be6c2b98c8fd210a09067152871f96b68f4dea1675dd8b0ea7069d5338df0f77",
+      "assessed_at": "2026-12-09T22:40:07.419198+00:00"
+    },
+    "f22aba5cd67531bb6e": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Systems Integration",
+        "Robotics / Mechatronics",
+        "Automation / Control",
+        "Project Management"
+      ],
+      "technical_score": 98,
+      "technical_reasons": [
+        "Mission technique mécanique : You're currently pursuing a PhD or research Master's in Computer Science, Machine Learning, Robotics, Electrical Engineering or a related field, with a focus on machine learning or computer vision.",
+        "Mission technique mécanique : Wayve’s mapless and hardware agnostic AI platform integrates with global OEM partners, enabling continuous software evolution and unlocking advanced levels of automation from L2 plus through to L4 as our core AI model scales.",
+        "Mission à pertinence mécanique limitée : We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future."
+      ],
+      "mission_evidence": [
+        "We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future.",
+        "🛠️ About our Simulation Team**",
+        "Generative Simulation builds GAIA, Wayve's family of generative world models.",
+        "GAIA simulates diverse, temporally consistent multi-camera driving scenes, so we can train and test our AI Driver in places and situations we have never driven, and move testing from the road into simulation.",
+        "The next generation of GAIA has to be good enough to train and evaluate in, controllable enough to generate targeted edge cases, and fast enough for a driving policy to interact with it in real time.",
+        "As a Research Scientist Intern you'll join the GAIA pre-training team and own a well-scoped research project from idea to result, working day to day with a researcher who trains our large-scale world models.",
+        "Strong results go straight into the models our simulation, evaluation and training pipelines run on and, where it makes sense, into a publication.",
+        "Real-time, interactive world models:** distilling large video diffusion models into fast, streaming generators that a driving policy can step through in real time, so GAIA can serve as an environment for reinforcement learning and interactive evaluation."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "London, United Kingdom",
+          "evidence": [
+            "London, United Kingdom"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "You're currently pursuing a PhD or research Master's in Computer Science, Machine Learning, Robotics, Electrical Engineering or a related field, with a focus on machine learning or computer vision."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "✈️ Relocation support and visa sponsorship where applicable",
+          "evidence": [
+            "✈️ Relocation support and visa sponsorship where applicable"
+          ],
+          "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "f22aba5cd67531bb6e",
+      "input_hash": "41ba65ad6dafa8be15b44b37a37f9a02f72e0b893af45e645ffcbcf7f55672b2",
+      "assessed_at": "2026-12-09T22:40:07.540798+00:00"
+    },
+    "96ffde8ac9fd9a71c8": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Robotics / Mechatronics",
+        "Automation / Control",
+        "Quality",
+        "Project Management"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : Currently pursuing a PhD or research Master's in Computer Science, Machine Learning, Robotics, Electrical Engineering or a related field.",
+        "Mission technique mécanique : Hands-on experience training reward models or using policy and preference optimisation (for example PPO, DPO or GRPO) for LLMs, VLMs, generative models or robot policies.",
+        "Mission technique mécanique : Wayve’s mapless and hardware agnostic AI platform integrates with global OEM partners, enabling continuous software evolution and unlocking advanced levels of automation from L2 plus through to L4 as our core AI model scales."
+      ],
+      "mission_evidence": [
+        "We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future.",
+        "🛠️ About our Simulation Team**",
+        "Good driving is hard to define and impossible to capture in hand-written rules, yet every part of how Wayve trains and evaluates its driving models depends on measuring it.",
+        "That is what reward models do.",
+        "They are learned critics that judge driving quality from real-world and simulated data.",
+        "They provide the reward for reinforcement learning of our driving policy, act as the judge in offline and closed-loop evaluation.",
+        "As a Research Scientist Intern you will join the Reward Models team, which builds Wayve's reference reward models and the platform other teams train on.",
+        "You will own a well-scoped research project end to end: forming hypotheses, building validation sets that reflect what matters downstream, training models at scale on fleet and simulation data, and testing whether your ideas improve both the reward model and the driving policies trained with it."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "London, United Kingdom",
+          "evidence": [
+            "London, United Kingdom"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently pursuing a PhD or research Master's in Computer Science, Machine Learning, Robotics, Electrical Engineering or a related field."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "✈️ Relocation support and visa sponsorship where applicable",
+          "evidence": [
+            "✈️ Relocation support and visa sponsorship where applicable"
+          ],
+          "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "96ffde8ac9fd9a71c8",
+      "input_hash": "28a02b990e1eb71d378ce00e3bb4349a02a6c869b3c8c51151ecfdfe61f1ac13",
+      "assessed_at": "2026-12-09T22:40:07.573616+00:00"
+    },
+    "489c5b4644e0e1795a": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Other"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Tu es en fin d'études dans l'audiovisuel, tu maîtrises le montage, tu as un bon œil pour le rythme et la narration, et tu veux plonger dans un univers sport / bien-être ?",
+        "Mission à pertinence mécanique limitée : Aux côtés des 3 autres membres de l’équipe, tes missions seront les suivantes :**",
+        "Mission à pertinence mécanique limitée : Montage de séances pour nos programmes de sport : structuration, habillage, cohérence rythmique"
+      ],
+      "mission_evidence": [
+        "Tu es en fin d'études dans l'audiovisuel, tu maîtrises le montage, tu as un bon œil pour le rythme et la narration, et tu veux plonger dans un univers sport / bien-être ?",
+        "Aux côtés des 3 autres membres de l’équipe, tes missions seront les suivantes :**",
+        "Montage de séances pour nos programmes de sport : structuration, habillage, cohérence rythmique",
+        "Dérushage, étalonnage et sound design",
+        "Création de formats 9:16 optimisés pour TikTok & Instagram (ajout de sous-titres stylisés)",
+        "Gestion des rushes : organisation, archivage, nommage, export optimisé",
+        "Collaboration avec l’équipe contenu et marketing pour adapter les vidéos aux différents supports",
+        "Tu es étudiant(e) en fin d’études audiovisuelles (Bac+3 à Bac+5)"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 mois",
+          "evidence": [
+            "Durée : 6 mois à temps plein"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "Date de démarrage : dès que possible",
+          "evidence": [
+            "Date de démarrage : dès que possible"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Biot",
+          "evidence": [
+            "Biot"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Tu es étudiant(e) en fin d’études audiovisuelles (Bac+3 à Bac+5)"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "489c5b4644e0e1795a",
+      "input_hash": "4874e601c85ffcb31c6132c00a3c85ce1159c65b1020564bb26745d28c45bf4b",
+      "assessed_at": "2026-12-09T22:40:07.635138+00:00"
+    },
+    "a790be9dca7cf1d4e9": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Automation / Control"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : You'll own real workstreams from day one running user research, shaping product specs, building internal automations, and turning product learnings into customer enablement initiatives.",
+        "Mission à pertinence mécanique limitée : Run product discovery.** Conduct user interviews, synthesize insights, and turn them into actionable recommendations that directly shape what we build next.",
+        "Mission à pertinence mécanique limitée : Besides product, you'll support company building – from recruiting (screening and interviewing candidates) to funding and grant processes."
+      ],
+      "mission_evidence": [
+        "At Bliro, we're building the AI assistant for field sales teams, with privacy at the core.",
+        "It handles the busywork on the go, from visit preparation to visit reports to CRM updates.",
+        "As a Founder's Associate Intern in Product, you'll work directly alongside our co-founder and product manager.",
+        "You'll own real workstreams from day one running user research, shaping product specs, building internal automations, and turning product learnings into customer enablement initiatives.",
+        "Run product discovery.** Conduct user interviews, synthesize insights, and turn them into actionable recommendations that directly shape what we build next.",
+        "Build internal automations.** Identify inefficiencies in our workflows and fix them - using low-code tools, scripts, or whatever gets the job done.",
+        "Turn data into decisions.** Analyze user behavior, retention metrics, and feature adoption.",
+        "Support our FDE team.** Help our forward deployed engineers configure and test skills and prompts for our voice agent, and learn what makes AI work in a real sales team's day – insights that flow straight back into the product."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "Duration:** 3 or 6 months, full-time."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "incompatible",
+          "value": "de, en",
+          "evidence": [
+            "Excellent written and verbal communication in both English and German"
+          ],
+          "reason": "Langue explicitement obligatoire exclue par le filtre de recherche configuré ; aucune compétence du candidat n'est supposée."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Munich Office",
+          "evidence": [
+            "Munich Office"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "incompatible",
+      "needs_human_review": true,
+      "id": "a790be9dca7cf1d4e9",
+      "input_hash": "f74565c81beb0cf921eba63d3f07dad6bfbbc74677728f83a46a7951ca752f44",
+      "assessed_at": "2026-12-09T22:40:07.662999+00:00"
+    },
+    "a6c310d1575a449b65": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Build and maintain features in C# and .NET services as part of the product team.**",
+        "Mission à pertinence mécanique limitée : Hybrid work model (partial office attendance).",
+        "Mission à pertinence mécanique limitée : IDT is offering a **full-time, paid internship** for an **Intern .NET Engineer!** We'll help you build practical skills and start a successful career in an international environment."
+      ],
+      "mission_evidence": [
+        "IDT is offering a **full-time, paid internship** for an **Intern .NET Engineer!** We'll help you build practical skills and start a successful career in an international environment.",
+        "RCS Team**: builds the Retailer Portal and backend services for international calling.",
+        "CAF Team**: builds the money transfer backend and web portal, with a focus on anti-fraud, compliance and transaction verification.",
+        "These are high-load, mission-critical microservices that run 24/7.",
+        "Build and maintain features in C# and .NET services as part of the product team.**",
+        "Develop new API endpoints and improve existing code.",
+        "Fix bugs, write tests, and go through code review.",
+        "6 months of paid internship with a performance-based job opportunity.**"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months of paid internship with a performance-based job opportunity.**"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "The internship program will start in **February 2027**.",
+          "evidence": [
+            "The internship program will start in **February 2027**."
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Minsk",
+          "evidence": [
+            "Minsk"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "a6c310d1575a449b65",
+      "input_hash": "5ec55dab755d4eeb9e7ea95ea74cff0197d96aeabc8d850909cd77609be142d4",
+      "assessed_at": "2026-12-09T22:40:07.682105+00:00"
+    },
+    "6c43dfe03dd1ec2d8b": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : We'll help you sharpen your practical skills and build a successful career in Engineering in an international environment, as part of our global product team.",
+        "Mission à pertinence mécanique limitée : Hybrid work model (partial office attendance).",
+        "Mission à pertinence mécanique limitée : IDT Technologies is offering a paid internship for an **Intern C++ Developer** with possibility to work with **Go** in the future!"
+      ],
+      "mission_evidence": [
+        "IDT Technologies is offering a paid internship for an **Intern C++ Developer** with possibility to work with **Go** in the future!",
+        "We'll help you sharpen your practical skills and build a successful career in Engineering in an international environment, as part of our global product team.",
+        "Implement features in our C++ applications and help modernize them.",
+        "Solid basics of C++: classes, references and pointers, the STL (vector, map, string), and memory management (RAII, smart pointers).",
+        "Experience building and debugging C/C++ code: compiler errors, a debugger (gdb or one in your IDE), and basic CMake or Makefiles.",
+        "Comfort working in the Linux terminal: moving around the file system, reading logs, running processes, and using “man\".",
+        "Basic SQL: SELECT, JOIN, INSERT/UPDATE, and an idea of what an index is for.",
+        "6 months of paid internship with a performance-based job opportunity."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months of paid internship with a performance-based job opportunity."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "The internship program will start in February 2027.",
+          "evidence": [
+            "The internship program will start in February 2027."
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Minsk",
+          "evidence": [
+            "Minsk"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "6c43dfe03dd1ec2d8b",
+      "input_hash": "597b441aabd0c0e0d5332fd6140c190d1a9e9d7b222d4ef7ffe87a6ba7c84b4e",
+      "assessed_at": "2026-12-09T22:40:07.689774+00:00"
+    },
+    "58ce8d5f2fc1aaa80a": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Build and maintain features in Go microservices as part of the product team.**",
+        "Mission à pertinence mécanique limitée : Hybrid work model (partial office attendance).",
+        "Mission à pertinence mécanique limitée : IDT is offering a **full-time, paid internship** for an **Intern Golang Engineer!** We'll help you build practical skills and start a successful career in an international environment."
+      ],
+      "mission_evidence": [
+        "IDT is offering a **full-time, paid internship** for an **Intern Golang Engineer!** We'll help you build practical skills and start a successful career in an international environment.",
+        "The team builds the money transfer backend and web portal, with a focus on anti-fraud, compliance and transaction verification.",
+        "These are high-load, mission-critical microservices that run 24/7.",
+        "Build and maintain features in Go microservices as part of the product team.**",
+        "Develop new API endpoints and improve existing code.",
+        "Fix bugs, write tests, and go through code review.",
+        "6 months of paid internship with a performance-based job opportunity.**",
+        "Hybrid work model (partial office attendance)."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months of paid internship with a performance-based job opportunity.**"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "The internship program will start in **February 2027**.",
+          "evidence": [
+            "The internship program will start in **February 2027**."
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Minsk",
+          "evidence": [
+            "Minsk"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "58ce8d5f2fc1aaa80a",
+      "input_hash": "1738f55949d5caeaa5e621c93c76478f51d3f0a2503c39a91d478208699753c2",
+      "assessed_at": "2026-12-09T22:40:07.696978+00:00"
+    },
+    "32936e6286c9158385": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Build and maintain backend features and REST APIs in Java as part of the product team.",
+        "Mission à pertinence mécanique limitée : Hybrid work model (partial office attendance).",
+        "Mission à pertinence mécanique limitée : IDT is offering a **full-time, paid internship for an Intern Java Engineer!** We'll help you build practical skills and start a successful career in an international environment."
+      ],
+      "mission_evidence": [
+        "IDT is offering a **full-time, paid internship for an Intern Java Engineer!** We'll help you build practical skills and start a successful career in an international environment.",
+        "You will join the **SVP Team**, which builds Awards2Go, a B2B platform that lets companies issue physical and virtual Visa prepaid cards for employee rewards, customer incentives and corporate gifting.",
+        "The platform includes web applications, APIs, payment workflows and integrations with financial partners.",
+        "Build and maintain backend features and REST APIs in Java as part of the product team.",
+        "Write tests and go through code review.",
+        "6 months of paid internship with a performance-based job opportunity.",
+        "Hybrid work model (partial office attendance)."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months of paid internship with a performance-based job opportunity."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "The internship program will start in **February 2027.**",
+          "evidence": [
+            "The internship program will start in **February 2027.**"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Minsk",
+          "evidence": [
+            "Minsk"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "You will join the **SVP Team**, which builds Awards2Go, a B2B platform that lets companies issue physical and virtual Visa prepaid cards for employee rewards, customer incentives and corporate gifting.",
+          "evidence": [
+            "You will join the **SVP Team**, which builds Awards2Go, a B2B platform that lets companies issue physical and virtual Visa prepaid cards for employee rewards, customer incentives and corporate gifting."
+          ],
+          "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "32936e6286c9158385",
+      "input_hash": "3881ff79531ab3d2bef9279c741a231e5a34a145df339e1a68b25e2b14766b75",
+      "assessed_at": "2026-12-09T22:40:07.704120+00:00"
+    },
+    "5c3c83b41c82f0a6ff": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Manufacturing / Production"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : You’ll support our RF team in developing and testing the microwave hardware behind our Quantum Diamond Microscope.",
+        "Mission technique mécanique : You work across the whole chain: you simulate RF components, help design PCBs and mechanical modules, and characterize and debug the hardware in our lab.",
+        "Mission technique mécanique : Mechanical design and prototyping: design and build modules with CAD tools and 3D printing."
+      ],
+      "mission_evidence": [
+        "You’ll support our RF team in developing and testing the microwave hardware behind our Quantum Diamond Microscope.",
+        "You work across the whole chain: you simulate RF components, help design PCBs and mechanical modules, and characterize and debug the hardware in our lab.",
+        "This is a hands-on internship for a curious, proactive and detail-oriented student who enjoys combining simulation, design and experiments in the lab.",
+        "QuantumDiamonds (QD) is a novel equipment vendor from Germany which builds novel magnetic field imaging systems based on quantum sensors.",
+        "Nine of the world’s ten largest semiconductor manufacturers work with us, and our systems run in Europe, the US and Asia.",
+        "RF characterization: use lab instruments such as spectrum analyzers, vector network analyzers (VNAs) and oscilloscopes to characterize and debug RF components.",
+        "RF simulation: simulate RF components in Ansys HFSS.",
+        "PCB design: support schematic capture and PCB layout in tools such as Altium."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Proficiency in English."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Munich HQ",
+          "evidence": [
+            "Munich HQ"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Enrolled in, or holding, a Master’s degree in Electrical Engineering, Physics or a related field."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "5c3c83b41c82f0a6ff",
+      "input_hash": "24695040a01a036366bb03502fe73c123017c055d717a997ba12a86feabc1c67",
+      "assessed_at": "2026-12-09T22:40:07.731005+00:00"
+    },
+    "35c1859c8f9fa428c3": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Robotics / Mechatronics"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : Founded by entrepreneurs with backgrounds in scaling digital products and advanced robotics, the team is bolstered by senior leadership from top-tier AI research labs and industrial tech companies.",
+        "Mission technique mécanique : This means building the trusted alternative: robots that are safe, secure, and engineered to automotive standards of scale and durability.",
+        "Mission technique mécanique : As a **Design Studio Intern**, you work directly with the design team on a humanoid robot built to live and work beside people."
+      ],
+      "mission_evidence": [
+        "Founded by entrepreneurs with backgrounds in scaling digital products and advanced robotics, the team is bolstered by senior leadership from top-tier AI research labs and industrial tech companies.",
+        "Driven by a mission to create versatile and trustworthy embodied AI for physical labor, we fuse deep engineering mastery in AI and mechatronics with a rapid-execution culture.",
+        "This means building the trusted alternative: robots that are safe, secure, and engineered to automotive standards of scale and durability.",
+        "This pan-European setup represents our core ambition of building a European technology leader, gives us a great talent base and a strong corporate structure.",
+        "As a **Design Studio Intern**, you work directly with the design team on a humanoid robot built to live and work beside people.",
+        "You contribute to every stage of the design, and you own the ideation, model making, prototyping, and research assigned to you.",
+        "Work across every discipline in the studio.** Industrial design, design engineering, soft goods, brand, and interaction.",
+        "Find the skills you want to build and the problems you want to solve."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Munich",
+          "evidence": [
+            "Munich"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Driven by a mission to create versatile and trustworthy embodied AI for physical labor, we fuse deep engineering mastery in AI and mechatronics with a rapid-execution culture."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "35c1859c8f9fa428c3",
+      "input_hash": "ed850656337f7d35740e03a930be14bdaa48ce3fe7fd507d4cd3f0ef18da3c5a",
+      "assessed_at": "2026-12-09T22:40:07.755749+00:00"
+    },
+    "30020b0ed6f984915a": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Manufacturing / Production"
+      ],
+      "technical_score": 52,
+      "technical_reasons": [
+        "Mission technique mécanique : Product design**: working with a product crew to shape a feature, from user problem to prototype, and seeing it in the hands of Alaners or members",
+        "Mission à pertinence mécanique limitée : We need to stop treating health as something we repair and start treating it as something we build, every day.",
+        "Mission à pertinence mécanique limitée : That's what we're building with our team of 1000+ people."
+      ],
+      "mission_evidence": [
+        "We need to stop treating health as something we repair and start treating it as something we build, every day.",
+        "That's what we're building with our team of 1000+ people.",
+        "CTO Founder Associates work with the **Charles Gorintin**, the CTO, and Senior Alaners on Alan's top technology and business priorities: building internal tools and AI agents, shipping features with crews, and running technical projects that cross several teams.",
+        "It is a hands-on engineering role: most of your time goes into building things that will be used every day.",
+        "Product design**: working with a product crew to shape a feature, from user problem to prototype, and seeing it in the hands of Alaners or members",
+        "AI**: building AI agents and internal tools that improve work processes in Alan's teams",
+        "Tech exploration**: exploring new technologies for Alan to adopt",
+        "Tech strategy**: running cross-team technical projects, such as tracking engineering costs or platform migrations"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Fluency in spoken and written English."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris, France",
+          "evidence": [
+            "Paris, France"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "30020b0ed6f984915a",
+      "input_hash": "cefffa74393cde6103c9c4f3288222405a6d8d5a04d8382213d079f40e140a6d",
+      "assessed_at": "2026-12-09T22:40:07.783368+00:00"
+    },
+    "189defee1991053375": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Discipline exigée à vérifier avec le master mécanique EPFL.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Manufacturing / Production",
+        "Project Management"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems.",
+        "Mission à pertinence mécanique limitée : Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges.",
+        "Mission à pertinence mécanique limitée : We operate in a demanding environment where rigor, ownership, and execution are expected."
+      ],
+      "mission_evidence": [
+        "Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems.",
+        "Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges.",
+        "We operate in a demanding environment where rigor, ownership, and execution are expected.",
+        "As an HR People Ops Intern on the HR team at Harmattan AI, you will support our production site in Wissous in a hands-on, fast-moving environment.",
+        "You will work closely with the Plant HR Specialist on site and take ownership of concrete projects such as improving our site HR documentation and organizing the arrival of new operators.",
+        "Support the onboarding of new joiners on site: administrative file, badge and equipment, safety and workplace introduction, first-day organization.",
+        "Prepare and follow contractual documentation for site employees: contracts, amendments, certificates, trial period and contract end-date tracking.",
+        "Track attendance, absences and overtime, and prepare the monthly payroll variables for the payroll team."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en, fr",
+          "evidence": [
+            "Fluent in French, good level of English (written and spoken)."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Orly",
+          "evidence": [
+            "Orly"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently enrolled in a Bachelor's or Master's program in HR, Law, Business or a related field, with a 6-month internship to complete."
+          ],
+          "reason": "Discipline exigée à vérifier avec le master mécanique EPFL."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "189defee1991053375",
+      "input_hash": "b1a9e963c3fdf4366ce8da828d53f21bf2b2ead6d3a848713b86a2e6276600f1",
+      "assessed_at": "2026-12-09T22:40:07.818312+00:00"
+    },
+    "bb8404216259d8b37d": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Automation / Control"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Hybrid work model (partial office attendance).",
+        "Mission à pertinence mécanique limitée : IDT Technologies is offering **a paid internship for Intern Full-Stack QA** (70% Manual / 30% Automation)!",
+        "Mission à pertinence mécanique limitée : Relevant education or a certificate of completion from Manual/Automation QA courses."
+      ],
+      "mission_evidence": [
+        "IDT Technologies is offering **a paid internship for Intern Full-Stack QA** (70% Manual / 30% Automation)!",
+        "Relevant education or a certificate of completion from Manual/Automation QA courses.",
+        "Basics of the Java programming language.",
+        "The types of software testing and when to apply them.",
+        "Test design and the basics of test automation.",
+        "CI/CD and how automated tests fit into it.",
+        "Test documentation.",
+        "Hybrid work model (partial office attendance)."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months of paid internship (40h/week)."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "The internship program will start on February 15, 2027.**",
+          "evidence": [
+            "The internship program will start on February 15, 2027.**"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Good command of English (B1+ or higher) - this one is a must."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Minsk",
+          "evidence": [
+            "Minsk"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "bb8404216259d8b37d",
+      "input_hash": "45a89297756e2cba1154bf72ec76027857a203df37e591936e8de1102f9a9f07",
+      "assessed_at": "2026-12-09T22:40:07.826682+00:00"
+    },
+    "b0df6d249f99503772": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Automation / Control"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Hybrid work model (partial office attendance).",
+        "Mission à pertinence mécanique limitée : IDT Technologies is offering **a paid internship for Intern Full-stack QA** (70% Manual / 30% Automation;",
+        "Mission à pertinence mécanique limitée : Have relevant education or a certificate of completion from JavaScript QA Automation/QA Manual courses."
+      ],
+      "mission_evidence": [
+        "IDT Technologies is offering **a paid internship for Intern Full-stack QA** (70% Manual / 30% Automation;",
+        "Have relevant education or a certificate of completion from JavaScript QA Automation/QA Manual courses.",
+        "Are familiar with at least one test automation framework — preferably WebdriverIO or another Selenium WebDriver–based tool.",
+        "Types of software testing and when to apply them.",
+        "Test design and the basics of test automation",
+        "CI/CD and how automated tests fit into it.",
+        "Test documentation.",
+        "Hybrid work model (partial office attendance)."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months of paid internship (40h/week)."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "The internship program will start on February 15, 2027.**",
+          "evidence": [
+            "The internship program will start on February 15, 2027.**"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Have a good command of English (B1+ or higher) — this one is a must."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Minsk",
+          "evidence": [
+            "Minsk"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "b0df6d249f99503772",
+      "input_hash": "317124b5539b3877f94ba4576d5116b74faee8df3db0802ed25913de1011b572",
+      "assessed_at": "2026-12-09T22:40:07.833015+00:00"
+    },
+    "21fea08ad74a31b958": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Discipline exigée à vérifier avec le master mécanique EPFL.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 64,
+      "technical_reasons": [
+        "Mission technique mécanique : Gestion de l’archivage des prototypes, maquettes, et tous documents de conception",
+        "Mission à pertinence mécanique limitée : Tenue à jour des tableaux de recensement / inventaire des pièces acquises, suivi de développement de produits.",
+        "Mission à pertinence mécanique limitée : Les collections femme et homme font référence à l'art de vivre à la française et aux gestes universels de beauté, intégrant des influences allant de la photographie d'art aux arts décoratifs, en passant par le cinéma, la peinture et la sculpture."
+      ],
+      "mission_evidence": [
+        "Les collections femme et homme font référence à l'art de vivre à la française et aux gestes universels de beauté, intégrant des influences allant de la photographie d'art aux arts décoratifs, en passant par le cinéma, la peinture et la sculpture.",
+        "Réputée pour sa forte présence numérique et son expansion internationale, la marque a développé des expériences de vente innovantes à travers le monde avant d'ouvrir son premier flagship permanent au 58 Avenue Montaigne à Paris en 2022.",
+        "Assistance administrative: organisation de voyages, tenu de notes de frais, coordination d’agenda.",
+        "Participation à la veille auprès des maisons de ventes aux enchères et des galeries.",
+        "Préparation des documents nécessaires et les présentations pour les réunions de validation, rédaction de compte rendu.",
+        "Tenue à jour des tableaux de recensement / inventaire des pièces acquises, suivi de développement de produits.",
+        "Coordination avec le service d’Experience Rétail pour les prêts et mise à jour des documents de localisations. -> tenue des tableaux budgétaires.",
+        "Suivi de la facturation et collaboration avec le service comptable pour garantir les paiements."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris HQ, Île de France",
+          "evidence": [
+            "Paris HQ, Île de France"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Étudiant(e) en Ecole d’Ingénieur, Commerce, Culture ou formation universitaire équivalente"
+          ],
+          "reason": "Discipline exigée à vérifier avec le master mécanique EPFL."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "21fea08ad74a31b958",
+      "input_hash": "473687a426a058c591f5065961968eed0dd78f724809beb17e7d913c5eee8a57",
+      "assessed_at": "2026-12-09T22:40:07.847766+00:00"
+    },
+    "3ed25f37bda93b8b17": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Automation / Control",
+        "Supply Chain / Logistics"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Efficient, fast and cost-effective access to data at large scale is key to tackle the hardest problems in Automated Driving, from developing the Machine Learning (ML) models for perception and prediction of human driving patterns, to increasing the sophistication of our validation and simulation by identifying rare and interesting real-world driving situations.",
+        "Mission à pertinence mécanique limitée : The data ecosystem developed by the London team is a key building block for developing and testing modern Automated Driving products that will impact millions of customers.",
+        "Mission à pertinence mécanique limitée : First, the intern intends to advance their system architecture design skills to tackle cutting-edge mobility challenges in scalable data search."
+      ],
+      "mission_evidence": [
+        "Arene, our software development platform for software-defined vehicles;",
+        "Woven City, a test course for mobility;",
+        "Business-critical functions empower these teams to execute, and together, we’re working toward one bold goal: a world with zero accidents and enhanced well-being for all.",
+        "Our Data Platform team is working on accelerating autonomous driving by providing access to petabytes of data collected by our fleet of autonomous and non-autonomous vehicles.",
+        "Efficient, fast and cost-effective access to data at large scale is key to tackle the hardest problems in Automated Driving, from developing the Machine Learning (ML) models for perception and prediction of human driving patterns, to increasing the sophistication of our validation and simulation by identifying rare and interesting real-world driving situations.",
+        "The data ecosystem developed by the London team is a key building block for developing and testing modern Automated Driving products that will impact millions of customers.",
+        "We believe strongly in automation and testing to ensure delivery of robust and correct systems.",
+        "First, the intern intends to advance their system architecture design skills to tackle cutting-edge mobility challenges in scalable data search."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "London",
+          "evidence": [
+            "London"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently pursuing a Master's Degree in Computer Science, Computer Engineering, Computer Systems, or similar."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "3ed25f37bda93b8b17",
+      "input_hash": "389d43ef8367f73b0c429e1f1abd0ee9eac6474248d084a9763421763c9d698b",
+      "assessed_at": "2026-12-09T22:40:07.902060+00:00"
+    },
+    "3f120a161da9c51a4a": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Systems Integration",
+        "Automation / Control"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Contribute to the development** of the Internal Control team.",
+        "Mission à pertinence mécanique limitée : Join our Risk & Compliance department as an **Internal Controller** to support Qonto's strategic evolution into a Credit Institution.",
+        "Mission à pertinence mécanique limitée : Regularly review and improve our processes, ensuring that Qonto offers a stellar product to its clients while becoming a bank;"
+      ],
+      "mission_evidence": [
+        "Join our Risk & Compliance department as an **Internal Controller** to support Qonto's strategic evolution into a Credit Institution.",
+        "Regularly review and improve our processes, ensuring that Qonto offers a stellar product to its clients while becoming a bank;",
+        "Ensure the right alert systems are in place;",
+        "Ensure data governance framework are consistent with key regulations;",
+        "Ensure IT security compliance.",
+        "Another European language (French, Spanish, Italian, German) is a definite plus;",
+        "Evolve** in a fast-paced, stimulating work environment and contribute to Qonto's biggest milestone—becoming a Credit Institution;",
+        "Learn to work in a lean management environment** thanks to the [Qonto Way method](https://medium.com/qonto-way/tagged/the-qonto-way);"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Languages**: You are fluent in English."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris, France",
+          "evidence": [
+            "Paris, France"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Academic Background**: You have a Master’s degree from an Engineering school or equivalent."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "3f120a161da9c51a4a",
+      "input_hash": "d69ef218ba85e21185b783852ffeda851e47947fa226c0bad77c8fc50fd8af56",
+      "assessed_at": "2026-12-09T22:40:07.973557+00:00"
+    },
+    "15ecb3dfaf14c896f2": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Manufacturing / Production",
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 50,
+      "technical_reasons": [
+        "Mission technique mécanique : Pour y parvenir, nous combinons technologie de pointe, data et expertise métier, au service d'une expérience utilisateur fluide et performante.",
+        "Mission à pertinence mécanique limitée : Construire et suivre rigoureusement les rétroplannings de production.",
+        "Mission à pertinence mécanique limitée : Envie de construire l'avenir de l'immobilier avec nous ?"
+      ],
+      "mission_evidence": [
+        "Pour y parvenir, nous combinons technologie de pointe, data et expertise métier, au service d'une expérience utilisateur fluide et performante.",
+        "Envie de construire l'avenir de l'immobilier avec nous ?",
+        "Participer à l'organisation de A à Z d'événements variés (webinars, séminaires, salons, dîners VIP, événements internes).",
+        "Construire et suivre rigoureusement les rétroplannings de production.",
+        "Rédiger les briefs créatifs et suivre la production des supports (emails, flyers, kakémonos, invitations).",
+        "Paramétrer les plateformes d'inscription et gérer les outils de diffusion en direct (*livestream*).",
+        "Suivi et analyse de la performance:**",
+        "Mesurer la satisfaction des participants et consolider les bilans post-événement."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris",
+          "evidence": [
+            "Paris"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "15ecb3dfaf14c896f2",
+      "input_hash": "47ede9eae97c7852c0daa92c4f626256488c66d15b5011e242b9c9fa10246ebb",
+      "assessed_at": "2026-12-09T22:40:07.993479+00:00"
+    },
+    "3b0687978146f4fed7": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Automation / Control"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Powered by skilled R&D, Product & Actuarial teams we’ve developed unique AI algorithms that automate the insurance pricing and reserving in an unprecedented way.**",
+        "Mission à pertinence mécanique limitée : This results in a pricing solution which not only allows insurance companies to model their risks 10 times faster, with a higher predictive power than traditional methods, but which also incorporates next generation reserving functionalities, helping to predict and legislate for future claims, therefore constituting a major game changer for the insurance industry.",
+        "Mission à pertinence mécanique limitée : Take part in the design of new AI-native products, from early ideas to working products"
+      ],
+      "mission_evidence": [
+        "Our SaaS platform leverages the power of transparent machine learning and predictive analytics to inject game-changing speed, performance and reliability into insurers’ pricing and reserving processes.",
+        "Powered by skilled R&D, Product & Actuarial teams we’ve developed unique AI algorithms that automate the insurance pricing and reserving in an unprecedented way.**",
+        "This results in a pricing solution which not only allows insurance companies to model their risks 10 times faster, with a higher predictive power than traditional methods, but which also incorporates next generation reserving functionalities, helping to predict and legislate for future claims, therefore constituting a major game changer for the insurance industry.",
+        "With 45 nationalities on our team across 8 international offices and over 320 clients on 4 continents, Akur8 is global by design and has already been recognized by:**",
+        "As **part of our Engineering team**, you will help introduce new AI capabilities into our modules, implement the design interface and user flows, and shape the architecture of our databases and cloud integrations.",
+        "Take part in the design of new AI-native products, from early ideas to working products",
+        "Ship to real clients: implement, test, and deploy your work to production on AWS",
+        "Build features across the full stack, including backend, frontend, infrastructure, and data components, using the latest AI tools such as Claude Code"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris",
+          "evidence": [
+            "Paris"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "IMPORTANT/ELIMINATORY: You are currently studying for your final year of a Masters Degree (Bac+5) in Computer Science or Applied Mathematics and are looking for a 6-month end of studies internship / \"stage de fin d'études\"**"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "3b0687978146f4fed7",
+      "input_hash": "f0783d58b5ed2a5b602c30e6d97d626b7b4d3b2cae448553e8b368ee500b4422",
+      "assessed_at": "2026-12-09T22:40:08.027597+00:00"
+    },
+    "7b24bede61e4d27589": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Systems Integration",
+        "Automation / Control",
+        "Quality",
+        "Project Management"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : We evaluate internal controls, identify risks, and provide valuable insights to support the company's mission in the fintech sector, ensuring robust governance across all operations.",
+        "Mission à pertinence mécanique limitée : As a finalist of the 2026 CIIA Audit & Risk Award, Tide’s Internal Audit function runs a highly efficient structure, with a lean in-house team and an effective co-sourced model, which combines deep business expertise with the support and specialised knowledge from external firms when necessary.",
+        "Mission à pertinence mécanique limitée : Risk Management: Evaluate the effectiveness of internal control systems and risk management processes"
+      ],
+      "mission_evidence": [
+        "At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.",
+        "Tide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.",
+        "Using advanced technology, all solutions are designed with SMEs in mind.",
+        "We have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg",
+        "The Internal Audit team at our organization plays a crucial role in supporting the Holding and Subsidiary Board’s oversight of Tide’s financial integrity, operational effectiveness and regulatory compliance.",
+        "We evaluate internal controls, identify risks, and provide valuable insights to support the company's mission in the fintech sector, ensuring robust governance across all operations.",
+        "As a finalist of the 2026 CIIA Audit & Risk Award, Tide’s Internal Audit function runs a highly efficient structure, with a lean in-house team and an effective co-sourced model, which combines deep business expertise with the support and specialised knowledge from external firms when necessary.",
+        "As the Chief Internal Auditor based in London, you will lead our Internal Audit function globally, reporting administratively to the global CEO and functionally to the iNED Chair of the Finance and Audit Committee."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "United Kingdom",
+          "evidence": [
+            "United Kingdom"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "7b24bede61e4d27589",
+      "input_hash": "7e5d2458b986f53f89885797e32ea58928d0a2a0a31fa0a6b94d6fc68f50adeb",
+      "assessed_at": "2026-12-09T22:40:08.070995+00:00"
+    },
+    "0ad71db02b797e7795": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : You'll engage with our existing clients by supporting their data-driven and research-based enquiries, reach out to prospective clients who need our product but may not yet be aware of its benefits, and contribute to improving and growing the product itself.",
+        "Mission à pertinence mécanique limitée : Develop personal relationships with clients, including on client calls, to ensure they receive the full value of our product",
+        "Mission à pertinence mécanique limitée : The chance to work in a young, dynamic team at the forefront of using AI tools across sales, product and research"
+      ],
+      "mission_evidence": [
+        "Clients include hedge funds, proprietary trading firms, index fund managers, large asset management firms, sovereign wealth funds, investment banks, and brokerage firms.",
+        "Intropic is hiring an intern within our Equity Long/Short business, with a primary focus on helping support and scale our client base.",
+        "You'll engage with our existing clients by supporting their data-driven and research-based enquiries, reach out to prospective clients who need our product but may not yet be aware of its benefits, and contribute to improving and growing the product itself.",
+        "We're a small team, so you'll take on real responsibility from the start, and work closely with our team lead to help execute our go-to-market strategy.",
+        "Find and map prospective clients, and support our go-to-market strategy to expand the Equity L/S business",
+        "Develop personal relationships with clients, including on client calls, to ensure they receive the full value of our product",
+        "Help produce research on live situations to engage our existing clients",
+        "Give feedback that helps shape our product, and implement some new features yourself"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "Start date: January 2027",
+          "evidence": [
+            "Start date: January 2027"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "London UK",
+          "evidence": [
+            "London UK"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "0ad71db02b797e7795",
+      "input_hash": "82036a915616b41b178ec097c6f72ad149003f1ee5de04775117251dcc3a4809",
+      "assessed_at": "2026-12-09T22:40:08.119523+00:00"
     }
   },
   "rules_version": "missions-v1",
