@@ -1,12 +1,12 @@
 {
   "date": "2026-12-12",
-  "observed": 3922,
-  "matches": 400,
-  "new": 34,
-  "excluded_by_language": 75,
-  "excluded_by_summer": 865,
-  "excluded_outside_europe": 1566,
-  "location_unknown_or_mixed": 396,
+  "observed": 3912,
+  "matches": 389,
+  "new": 4,
+  "excluded_by_language": 76,
+  "excluded_by_summer": 858,
+  "excluded_outside_europe": 1534,
+  "location_unknown_or_mixed": 393,
   "history_removed": {
     "language": 0,
     "summer": 0,
@@ -16,15 +16,15 @@
     "ATS company watchlist": 34,
     "ATS dataset / ashby": 1200,
     "ATS dataset / greenhouse": 1200,
-    "ATS dataset / lever": 1191,
-    "ATS direct": 121,
-    "JobSpy / indeed": 176
+    "ATS dataset / lever": 1184,
+    "ATS direct": 120,
+    "JobSpy / indeed": 174
   },
   "source_health": {
     "attempted": 29,
-    "completed": 24,
+    "completed": 23,
     "timed_out": 1,
-    "failed_or_error": 4,
+    "failed_or_error": 5,
     "skipped_budget": 0,
     "total_sources_planned": 29,
     "sources": [
@@ -32,15 +32,15 @@
         "stage": "direct",
         "name": "Planet Labs",
         "status": "completed",
-        "count": 121,
-        "duration_seconds": 1.2
+        "count": 120,
+        "duration_seconds": 0.8
       },
       {
         "stage": "watchlist",
         "name": "Ampere",
         "status": "completed",
         "count": 5,
-        "duration_seconds": 2.0,
+        "duration_seconds": 1.8,
         "scan_info": {
           "outcome": "scanned",
           "method": "user_url",
@@ -57,7 +57,7 @@
         "name": "ANAVIA AG",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.4,
+        "duration_seconds": 1.5,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -72,7 +72,7 @@
         "name": "ANYbotics",
         "status": "completed",
         "count": 29,
-        "duration_seconds": 1.4,
+        "duration_seconds": 0.5,
         "scan_info": {
           "outcome": "scanned",
           "method": "user_url",
@@ -89,7 +89,7 @@
         "name": "Anywaves",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3,
+        "duration_seconds": 1.0,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -104,7 +104,7 @@
         "name": "APCO Technologies SA",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3,
+        "duration_seconds": 1.1,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -119,7 +119,7 @@
         "name": "apheros AG",
         "status": "error",
         "count": 0,
-        "duration_seconds": 1.7,
+        "duration_seconds": 1.4,
         "scan_info": {
           "outcome": "error",
           "method": "directory",
@@ -136,7 +136,7 @@
         "name": "Apside",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3,
+        "duration_seconds": 1.0,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -168,7 +168,7 @@
         "name": "Arquus",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3,
+        "duration_seconds": 1.0,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -183,7 +183,7 @@
         "name": "Ascendance Flight Technologies",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3,
+        "duration_seconds": 1.1,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -198,126 +198,126 @@
         "name": "stage ing\u00e9nieur a\u00e9ronautique @ Toulouse",
         "status": "completed",
         "count": 35,
-        "duration_seconds": 1.3
+        "duration_seconds": 1.1
       },
       {
         "stage": "jobspy",
         "name": "stage conception m\u00e9canique @ Marseille",
         "status": "completed",
         "count": 35,
-        "duration_seconds": 1.5
+        "duration_seconds": 1.0
       },
       {
         "stage": "jobspy",
         "name": "stage ing\u00e9nieur industrialisation @ France",
         "status": "completed",
         "count": 35,
-        "duration_seconds": 1.4
+        "duration_seconds": 1.1
       },
       {
         "stage": "jobspy",
         "name": "PFE ing\u00e9nieur m\u00e9canique @ France",
         "status": "completed",
         "count": 35,
-        "duration_seconds": 1.2
+        "duration_seconds": 0.8
       },
       {
         "stage": "jobspy",
         "name": "mechanical engineering intern @ Switzerland",
         "status": "completed",
-        "count": 35,
-        "duration_seconds": 1.3
+        "count": 33,
+        "duration_seconds": 1.0
       },
       {
         "stage": "jobspy",
         "name": "master thesis mechanical engineering @ Lausanne",
         "status": "completed",
         "count": 1,
-        "duration_seconds": 0.9
+        "duration_seconds": 0.7
       },
       {
         "stage": "discovery",
         "name": "Alstom",
         "status": "error",
         "count": 0,
-        "duration_seconds": 1.4
+        "duration_seconds": 1.1
       },
       {
         "stage": "discovery",
         "name": "Siemens Energy",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2
+        "duration_seconds": 1.0
       },
       {
         "stage": "discovery",
         "name": "GE Vernova",
-        "status": "completed",
+        "status": "error",
         "count": 0,
-        "duration_seconds": 1.4
+        "duration_seconds": 6.0
       },
       {
         "stage": "discovery",
         "name": "Northvolt",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3
+        "duration_seconds": 1.0
       },
       {
         "stage": "discovery",
         "name": "Airbus Defence and Space",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3
+        "duration_seconds": 1.0
       },
       {
         "stage": "discovery",
         "name": "Safran",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 2.1
+        "duration_seconds": 1.8
       },
       {
         "stage": "discovery",
         "name": "Safran Landing Systems",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3
+        "duration_seconds": 1.1
       },
       {
         "stage": "discovery",
         "name": "CEA",
         "status": "error",
         "count": 0,
-        "duration_seconds": 1.3
+        "duration_seconds": 1.0
       },
       {
         "stage": "ats",
         "name": "ATS provider: greenhouse",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 26.7
+        "duration_seconds": 21.7
       },
       {
         "stage": "ats",
         "name": "ATS provider: workday",
         "status": "timeout",
         "count": 0,
-        "duration_seconds": 80.4
+        "duration_seconds": 80.3
       },
       {
         "stage": "ats",
         "name": "ATS provider: lever",
         "status": "completed",
-        "count": 1191,
-        "duration_seconds": 8.9
+        "count": 1184,
+        "duration_seconds": 10.0
       },
       {
         "stage": "ats",
         "name": "ATS provider: ashby",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 12.7
+        "duration_seconds": 10.7
       }
     ]
   },
@@ -325,6 +325,7 @@
     "Watchlist apheros AG: ATS fetch error: CompanyNotFoundError: JoinComScraper('apherosch') not found",
     "Watchlist ArianeGroup: ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=0: None",
     "Company discovery Alstom: ScraperError: Could not recognize an ATS from 'https://jobsearch.alstom.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
+    "Company discovery GE Vernova: ScraperError: Workday gave up after 3 retries at offset=0: None",
     "Company discovery CEA: ScraperError: Could not recognize an ATS from 'https://cea-recrute.talent-soft.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
     "TIMEOUT ats / ATS provider: workday: exceeded 80s; other sources will continue"
   ],

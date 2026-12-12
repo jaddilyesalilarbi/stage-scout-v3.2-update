@@ -86226,8 +86226,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "5b4b8a8623ac40f6a5",
-      "input_hash": "f587596e241e7016396c023b25091d06f5de6ade373a574e0ca79264bae6678f",
-      "assessed_at": "2026-11-12T16:06:55.358727+00:00"
+      "input_hash": "6de2da91dfd51d88ded018548f5cc0380c976ec11101e8e1b6eef96d3aa8113b",
+      "assessed_at": "2026-12-12T23:16:59.819463+00:00"
     },
     "81b322be37fc1f39c6": {
       "rules_version": "missions-v1",
@@ -246641,8 +246641,8 @@
       "constraint_status": "incompatible",
       "needs_human_review": false,
       "id": "af45772b960f8f8e49",
-      "input_hash": "31dd8d2ec88dd7226ee071255d5d0329d8f8adfd080a5b604e9c9472db0e589a",
-      "assessed_at": "2026-11-18T16:39:13.828617+00:00"
+      "input_hash": "17a350733f4a2e42d616d80c42f4c6ea9985c1e8cf1e212b6e7b957ffee1ae38",
+      "assessed_at": "2026-12-12T23:16:59.599195+00:00"
     },
     "24eff0db5e4e457723": {
       "rules_version": "missions-v1",
@@ -289290,8 +289290,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "d8fac33310736de8d8",
-      "input_hash": "884179f13290ea5125d2727e240aa0ac6ea42504c5d2250e5ea0df149da4d6e8",
-      "assessed_at": "2026-11-27T17:36:28.461913+00:00"
+      "input_hash": "4f722fdc34ebaf646ee6fca15bfb5c7b7f87d45975ddfc64128293b98ead9be2",
+      "assessed_at": "2026-12-12T23:16:59.685459+00:00"
     },
     "0061e322c07b793542": {
       "rules_version": "missions-v1",
@@ -310549,8 +310549,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "459e5d7469b7770b8d",
-      "input_hash": "61b7792f03ad008d9d8371dd081e1895eea90cca1d3a0d7ebcabd048445834e4",
-      "assessed_at": "2026-12-12T00:42:23.117340+00:00"
+      "input_hash": "d029364829cbf2a25767941f8786a53466bc0665f3e3a294dbe9f9564ebd3ed5",
+      "assessed_at": "2026-12-12T23:16:59.529130+00:00"
     },
     "de15781f5a8a72439f": {
       "rules_version": "missions-v1",
@@ -332464,7 +332464,7 @@
       ],
       "mission_evidence": [
         "IDT is offering a **full-time, paid internship for an Intern Java Engineer!** We'll help you build practical skills and start a successful career in an international environment.",
-        "You will join the **SVP Team**, which builds Awards2Go, a B2B platform that lets companies issue physical and virtual Visa prepaid cards for employee rewards, customer incentives and corporate gifting.",
+        "SVP Team:** builds Awards2Go, a B2B platform that lets companies issue physical and virtual Visa prepaid cards for employee rewards, customer incentives and corporate gifting.",
         "The platform includes web applications, APIs, payment workflows and integrations with financial partners.",
         "Build and maintain backend features and REST APIs in Java as part of the product team.",
         "Write tests and go through code review.",
@@ -332510,9 +332510,9 @@
         },
         "eligibility": {
           "status": "unknown",
-          "value": "You will join the **SVP Team**, which builds Awards2Go, a B2B platform that lets companies issue physical and virtual Visa prepaid cards for employee rewards, customer incentives and corporate gifting.",
+          "value": "SVP Team:** builds Awards2Go, a B2B platform that lets companies issue physical and virtual Visa prepaid cards for employee rewards, customer incentives and corporate gifting.",
           "evidence": [
-            "You will join the **SVP Team**, which builds Awards2Go, a B2B platform that lets companies issue physical and virtual Visa prepaid cards for employee rewards, customer incentives and corporate gifting."
+            "SVP Team:** builds Awards2Go, a B2B platform that lets companies issue physical and virtual Visa prepaid cards for employee rewards, customer incentives and corporate gifting."
           ],
           "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
         }
@@ -332520,8 +332520,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "32936e6286c9158385",
-      "input_hash": "3881ff79531ab3d2bef9279c741a231e5a34a145df339e1a68b25e2b14766b75",
-      "assessed_at": "2026-12-09T22:40:07.704120+00:00"
+      "input_hash": "75b72e08c8ea6bc200eb73c07f179c864316f315621f083c2e47c29b731471f2",
+      "assessed_at": "2026-12-12T23:16:59.737270+00:00"
     },
     "5c3c83b41c82f0a6ff": {
       "rules_version": "missions-v1",
@@ -338837,6 +338837,357 @@
       "id": "943fa1f0fe8e70025c",
       "input_hash": "8e1e806fa99ba83f714872675f2fe178482829caf5362c930b5b6074d562b39a",
       "assessed_at": "2026-12-12T00:42:23.993259+00:00"
+    },
+    "2d50417a71af913adf": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Robotics / Mechatronics"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : You will assess whether the approach is technically feasible and take it end-to-end, from literature review to working prototype to live field testing.",
+        "Mission technique mécanique : Prototyping & Iteration:** Implement initial prototypes and rapidly iterate on them based on benchmark and test performance.",
+        "Mission technique mécanique : Embedded Deployment:** Collaborate with embedded software teams to deploy and run your prototype directly on onboard drone hardware."
+      ],
+      "mission_evidence": [
+        "Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems.",
+        "Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges.",
+        "We operate in a demanding environment where rigor, ownership, and execution are expected.",
+        "As Computer Vision Intern for Monocular Depth Estimation, you join the visual navigation team to explore monocular depth estimation designed for obstacle avoidance on our drones.",
+        "You will assess whether the approach is technically feasible and take it end-to-end, from literature review to working prototype to live field testing.",
+        "Literature Review & Feasibility:** Survey state-of-the-art research on monocular depth estimation which could leverage additional available info such as IMU, and assess its technical feasibility for our platforms.",
+        "Prototyping & Iteration:** Implement initial prototypes and rapidly iterate on them based on benchmark and test performance.",
+        "Pipeline Architecture:** Design the architecture of an end-to-end depth estimation pipeline."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris",
+          "evidence": [
+            "Paris"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Educational Background:** Master’s degree (completed or in progress) in Computer Vision, Robotics, or a related field."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "2d50417a71af913adf",
+      "input_hash": "d1f1b04ae7ec3a17e3b9c48f5a5b9d97718bdc242c8babe4fc7ddc62bc4d85c9",
+      "assessed_at": "2026-12-12T23:16:59.470358+00:00"
+    },
+    "0a42be67451d2e8463": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Discipline exigée à vérifier avec le master mécanique EPFL.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Systems Integration",
+        "Automation / Control",
+        "Energy / Thermal"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Pour décarboniser notre système énergétique, une plus grande flexibilité du système électrique est fondamentale, dans un contexte d’électrification de la demande et de volatilité accrue due au développement des énergies renouvelables.",
+        "Mission à pertinence mécanique limitée : Chez Octopus Energy, l’équipe Flexibilité développe des solutions innovantes pour répondre à ce défi : valoriser la flexibilité des équipements de nos client",
+        "Mission à pertinence mécanique limitée : e stagiaire de fin d’études, avec un profil axé Data/Analyses et marchés de l’Énergie, pour intégrer l’équipe en France et participer aux projets actuels et à venir ."
+      ],
+      "mission_evidence": [
+        "Le plus important, ce n’est pas seulement de suivre le mouvement, mais de le créer.",
+        "Pour décarboniser notre système énergétique, une plus grande flexibilité du système électrique est fondamentale, dans un contexte d’électrification de la demande et de volatilité accrue due au développement des énergies renouvelables.",
+        "Chez Octopus Energy, l’équipe Flexibilité développe des solutions innovantes pour répondre à ce défi : valoriser la flexibilité des équipements de nos client",
+        "e stagiaire de fin d’études, avec un profil axé Data/Analyses et marchés de l’Énergie, pour intégrer l’équipe en France et participer aux projets actuels et à venir .",
+        "Analyser et modéliser la valeur de la flexibilité** : réaliser des analyses de données et développer des modèles pour évaluer la valeur économique des actifs pilotés par Octopus sur différents marchés de l'énergie (spot, ajustement, réserves, capacité, etc.).",
+        "Comparer différentes stratégies de pilotage et simuler plusieurs scénarios.",
+        "Mesurer la performance de nos offres de flexibilité** : analyser les données de consommation et de pilotage pour mesurer les économies générées pour nos client",
+        "Développer des outils de suivi et d'analyse** : concevoir, automatiser et faire évoluer des outils et tableaux de bord pour suivre la performance opérationnelle et économique de nos offres, faciliter l'analyse des résultats et améliorer le pilotage de notre activité."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 mois",
+          "evidence": [
+            "Tu recherches un **stage de fin d’études** d’une durée de **6 mois** ;"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris (FR)",
+          "evidence": [
+            "Paris (FR)"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Tu as un solide bagage académique technique (**école d’ingénieur, de commerce ou formation de niveau bac+5** ou équivalent), avec une forte composante Data / Analyse / Modélisation quantitative ;"
+          ],
+          "reason": "Discipline exigée à vérifier avec le master mécanique EPFL."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "0a42be67451d2e8463",
+      "input_hash": "ce1998a6d7105b7e349487d4ad903e5a67663c5ff3a22eae57fc753556f1f411",
+      "assessed_at": "2026-12-12T23:16:59.575820+00:00"
+    },
+    "41fd08d5ea5810f133": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Systems Integration",
+        "Automation / Control",
+        "Project Management"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Être l’interlocuteur des maîtres d’œuvre et d’ouvrage, des organismes tels que bureau de contrôle, bureau d’étude de sol et bureau d’étude technique des partenaires et principaux sous-traitants en matière de",
+        "Mission à pertinence mécanique limitée : Modélisation et simulation numérique",
+        "Mission à pertinence mécanique limitée : Acteur incontournable de la reconnaissance, l'amélioration et la dépollution des sols, Menard développe des solutions de fondation basées sur les technologies d'amélioration et de renforcement des sols."
+      ],
+      "mission_evidence": [
+        "Acteur incontournable de la reconnaissance, l'amélioration et la dépollution des sols, Menard développe des solutions de fondation basées sur les technologies d'amélioration et de renforcement des sols.",
+        "Intégré(e) dans notre agence de Marseille et avec l’aide de votre maître de stage, vos missions seront les suivantes :",
+        "Dimensionner des solutions techniques Menard et rédiger des notes de calcul d’exécution pour divers projets",
+        "Participer aux réunions de chantier avec les maîtres d’œuvre et d’ouvrage",
+        "Préparer et assurer la gestion contractuelle, documentaire, financière et le planning avec les équipes travaux, les maîtres d’ouvrage et d’œuvre, les partenaires et les sous-traitants",
+        "Être l’interlocuteur des maîtres d’œuvre et d’ouvrage, des organismes tels que bureau de contrôle, bureau d’étude de sol et bureau d’étude technique des partenaires et principaux sous-traitants en matière de",
+        "Modélisation et simulation numérique",
+        "Vous suivez actuellement une formation de Type Bac +5 dans une école d'Ingénieur ou dans une école spécialisée dans la géotechnique."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 mois",
+          "evidence": [
+            "Nous recherchons un stagiaire Ingénieur Travaux pour une période de 6 mois à partir de Mars 2027."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "Nous recherchons un stagiaire Ingénieur Travaux pour une période de 6 mois à partir de Mars 2027.",
+          "evidence": [
+            "Nous recherchons un stagiaire Ingénieur Travaux pour une période de 6 mois à partir de Mars 2027."
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Nous recherchons un stagiaire Ingénieur Travaux pour une période de 6 mois à partir de Mars 2027.",
+            "Vous suivez actuellement une formation de Type Bac +5 dans une école d'Ingénieur ou dans une école spécialisée dans la géotechnique."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "41fd08d5ea5810f133",
+      "input_hash": "334906e8a4f1c24438bbc17c729e161d9770755a131c8b77b0891054e5f2a6a0",
+      "assessed_at": "2026-12-12T23:16:59.667675+00:00"
+    },
+    "d0adf6d620303e5075": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Automation / Control",
+        "Materials / Processes",
+        "Energy / Thermal",
+        "Quality"
+      ],
+      "technical_score": 82,
+      "technical_reasons": [
+        "Mission technique mécanique : Définir et optimiser le procédé de fabrication en intégrant les aspects techniques, qualité et économiques.",
+        "Mission à pertinence mécanique limitée : Présent dans 25 pays, le Groupe Ortec déploie des solutions en ingénierie et travaux dans de nombreux secteurs : énergies, mines, chimie, défense, transports, agroalimentaire, aéronautique, spatial, environnement, collectivités… Ses 14500 collaborateurs assurent la conception, la réalisation et la maintenance de projets et d'installations industriels.",
+        "Mission à pertinence mécanique limitée : Devenez stagiaire Ingénieur Soudage (IWE) H/F et pilotez une étude d'amélioration et d'automatisation d'un procédé complet d'assemblage de tuyauterie associant le mesurage, le chanfreinage et le soudage automatique de coudes sur tubes.**"
+      ],
+      "mission_evidence": [
+        "Présent dans 25 pays, le Groupe Ortec déploie des solutions en ingénierie et travaux dans de nombreux secteurs : énergies, mines, chimie, défense, transports, agroalimentaire, aéronautique, spatial, environnement, collectivités… Ses 14500 collaborateurs assurent la conception, la réalisation et la maintenance de projets et d'installations industriels.",
+        "Devenez stagiaire Ingénieur Soudage (IWE) H/F et pilotez une étude d'amélioration et d'automatisation d'un procédé complet d'assemblage de tuyauterie associant le mesurage, le chanfreinage et le soudage automatique de coudes sur tubes.**",
+        "L'objectif de votre stage sera d'analyser le procédé existant, d'identifier les leviers d'optimisation techniques et économiques, puis de contribuer à la définition d'une solution plus robuste, performante et automatisée.",
+        "Rattaché(e) au service Soudage, Contrôle & Inspection du Groupe Ortec à Aix-en-Provence, vous évoluerez aux côtés d'experts certifiés IWE, IWT et IWS qui vous accompagneront sur l'ensemble du projet.",
+        "Conduire l'étude d'optimisation du process :**",
+        "Analyser les performances du process et identifier les axes d'amélioration.",
+        "Étudier les verrous techniques et les solutions technologiques envisageables.",
+        "Définir et optimiser le procédé de fabrication en intégrant les aspects techniques, qualité et économiques."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Devenez stagiaire Ingénieur Soudage (IWE) H/F et pilotez une étude d'amélioration et d'automatisation d'un procédé complet d'assemblage de tuyauterie associant le mesurage, le chanfreinage et le soudage automatique de coudes sur tubes.**",
+            "Issu(e) d'une formation **Bac+5**, idéalement en Génie Mécanique, Automatisme ou équivalent, avec des connaissances en usinage et automatisation, vous souhaitez vous spécialiser dans le domaine du soudage à travers une **formation IWE (International Welding Engineer)**."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "d0adf6d620303e5075",
+      "input_hash": "ea540e19dd06f516829ad4deefad27cc97b21e73d900b05c9234bc9ffa54bdd6",
+      "assessed_at": "2026-12-12T23:16:59.857214+00:00"
     }
   },
   "rules_version": "missions-v1",

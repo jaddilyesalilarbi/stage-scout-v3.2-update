@@ -5100,7 +5100,7 @@
       "origin": "directory_priority",
       "notes": "",
       "last_attempt": "2026-12-12",
-      "last_outcome": "lookup_only",
+      "last_outcome": "error",
       "last_method": "discovery",
       "last_jobs": 0,
       "last_message": "Recherche annuaire seulement ; scan non confirmé"
@@ -5237,7 +5237,7 @@
       "last_success": "2026-12-12",
       "last_outcome": "scanned",
       "last_method": "direct",
-      "last_jobs": 121,
+      "last_jobs": 120,
       "last_resolved_url": "https://job-boards.greenhouse.io/planetlabs",
       "last_message": "Site ATS interrogé directement"
     },
