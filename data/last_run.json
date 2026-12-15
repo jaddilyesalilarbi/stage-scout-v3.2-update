@@ -1,30 +1,28 @@
 {
-  "date": "2026-12-13",
-  "observed": 6114,
-  "matches": 728,
-  "new": 139,
-  "excluded_by_language": 296,
-  "excluded_by_summer": 1118,
-  "excluded_outside_europe": 1622,
-  "location_unknown_or_mixed": 170,
+  "date": "2026-12-15",
+  "observed": 3787,
+  "matches": 324,
+  "new": 29,
+  "excluded_by_language": 77,
+  "excluded_by_summer": 871,
+  "excluded_outside_europe": 1525,
+  "location_unknown_or_mixed": 298,
   "history_removed": {
     "language": 0,
     "summer": 0,
     "geography": 0
   },
   "source_counts": {
-    "ATS company watchlist": 1158,
-    "ATS dataset / icims": 1200,
-    "ATS dataset / oracle": 1200,
-    "ATS dataset / smartrecruiters": 1200,
-    "ATS dataset / successfactors": 1200,
+    "ATS dataset / ashby": 1200,
+    "ATS dataset / greenhouse": 1200,
+    "ATS dataset / lever": 1177,
     "ATS direct": 120,
-    "JobSpy / indeed": 36
+    "JobSpy / indeed": 90
   },
   "source_health": {
     "attempted": 29,
-    "completed": 28,
-    "timed_out": 0,
+    "completed": 27,
+    "timed_out": 1,
     "failed_or_error": 1,
     "skipped_budget": 0,
     "total_sources_planned": 29,
@@ -34,298 +32,291 @@
         "name": "Planet Labs",
         "status": "completed",
         "count": 120,
-        "duration_seconds": 1.0
-      },
-      {
-        "stage": "watchlist",
-        "name": "Ascento",
-        "status": "completed",
-        "count": 4,
-        "duration_seconds": 1.2,
-        "scan_info": {
-          "outcome": "scanned",
-          "method": "user_url",
-          "resolved_url": "https://ascento-ag.breezy.hr",
-          "raw_postings": 4,
-          "candidate_urls": [
-            "https://ascento-ag.breezy.hr"
-          ],
-          "message": "Page ATS publique parcourue"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Assystem",
-        "status": "completed",
-        "count": 1017,
-        "duration_seconds": 34.3,
-        "scan_info": {
-          "outcome": "scanned",
-          "method": "directory",
-          "resolved_url": "https://careers.smartrecruiters.com/assystem",
-          "raw_postings": 1017,
-          "candidate_urls": [
-            "https://careers.smartrecruiters.com/assystem"
-          ],
-          "message": "Page ATS publique parcourue"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Astek",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.2,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Astrocast",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.3,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Aubert & Duval",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.2,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Audemars Piguet",
-        "status": "completed",
-        "count": 89,
-        "duration_seconds": 4.3,
-        "scan_info": {
-          "outcome": "scanned",
-          "method": "directory",
-          "resolved_url": "https://careers.smartrecruiters.com/AudemarsPiguet",
-          "raw_postings": 89,
-          "candidate_urls": [
-            "https://careers.smartrecruiters.com/AudemarsPiguet"
-          ],
-          "message": "Page ATS publique parcourue"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Audi Revolut F1 Team",
-        "status": "completed",
-        "count": 19,
-        "duration_seconds": 3.0,
-        "scan_info": {
-          "outcome": "scanned",
-          "method": "directory",
-          "resolved_url": "https://audif1.jobs.personio.com",
-          "raw_postings": 19,
-          "candidate_urls": [
-            "https://audif1.jobs.personio.com"
-          ],
-          "message": "Page ATS publique parcourue"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Aura Aero",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.2,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Auterion",
-        "status": "completed",
-        "count": 29,
-        "duration_seconds": 0.8,
-        "scan_info": {
-          "outcome": "scanned",
-          "method": "user_url",
-          "resolved_url": "https://job-boards.greenhouse.io/auterion",
-          "raw_postings": 29,
-          "candidate_urls": [
-            "https://job-boards.greenhouse.io/auterion"
-          ],
-          "message": "Page ATS publique parcourue"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Autoneum",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.5,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "jobspy",
-        "name": "systems engineering internship @ Geneva",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 0.7
-      },
-      {
-        "stage": "jobspy",
-        "name": "mechanical design intern @ Zurich",
-        "status": "completed",
-        "count": 12,
-        "duration_seconds": 1.1
-      },
-      {
-        "stage": "jobspy",
-        "name": "structural engineering internship @ Basel",
-        "status": "completed",
-        "count": 3,
         "duration_seconds": 0.8
       },
       {
-        "stage": "jobspy",
-        "name": "mechatronics internship @ Neuchatel",
+        "stage": "watchlist",
+        "name": "Blue Capsule",
         "status": "completed",
         "count": 0,
+        "duration_seconds": 1.8,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Bobst",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.1,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Bosch France",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.1,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Bugatti",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.0,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Bugatti Rimac",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.1,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Burckhardt Compression",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.0,
+        "scan_info": {
+          "outcome": "unsupported_url",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [
+            "https://careers.burckhardtcompression.com"
+          ],
+          "message": "Connecteur ATS indisponible pour cette URL: Could not recognize an ATS from 'https://careers.burckhardtcompression.com'. Custom-domain careers sites can't be resolved from the URL alon"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Bystronic",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.1,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "B\u00fchler AG",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.1,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Capgemini Engineering",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.2,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "CaptuREE",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.0,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "jobspy",
+        "name": "industrial engineering intern @ Luxembourg",
+        "status": "completed",
+        "count": 1,
         "duration_seconds": 0.7
       },
       {
         "stage": "jobspy",
-        "name": "engineering master thesis @ Switzerland",
+        "name": "mechanical engineering intern @ London",
         "status": "completed",
-        "count": 20,
+        "count": 14,
         "duration_seconds": 0.9
       },
       {
         "stage": "jobspy",
-        "name": "mechanical internship @ Bern",
+        "name": "aerospace engineering intern @ Bristol",
         "status": "completed",
-        "count": 1,
+        "count": 7,
         "duration_seconds": 0.8
       },
       {
+        "stage": "jobspy",
+        "name": "mechanical engineering internship @ Oxford",
+        "status": "completed",
+        "count": 14,
+        "duration_seconds": 1.0
+      },
+      {
+        "stage": "jobspy",
+        "name": "engineering internship @ Dublin",
+        "status": "completed",
+        "count": 35,
+        "duration_seconds": 1.2
+      },
+      {
+        "stage": "jobspy",
+        "name": "mechanical design intern @ Munich",
+        "status": "completed",
+        "count": 19,
+        "duration_seconds": 0.9
+      },
+      {
         "stage": "discovery",
-        "name": "CaptuREE",
+        "name": "Audi F1 Team",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2
+        "duration_seconds": 1.1
+      },
+      {
+        "stage": "discovery",
+        "name": "Axpo",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.1
+      },
+      {
+        "stage": "discovery",
+        "name": "B&R",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.1
       },
       {
         "stage": "discovery",
         "name": "Clean Horizon",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 1.2
       },
       {
         "stage": "discovery",
         "name": "EMS Electro Medical Systems",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3
+        "duration_seconds": 1.1
       },
       {
         "stage": "discovery",
         "name": "GraphEnergyTech",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 1.2
       },
       {
         "stage": "discovery",
         "name": "Hexagon",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2
+        "duration_seconds": 1.0
       },
       {
         "stage": "discovery",
         "name": "Liebherr",
         "status": "error",
         "count": 0,
-        "duration_seconds": 1.2
-      },
-      {
-        "stage": "discovery",
-        "name": "Parker Meggitt",
-        "status": "completed",
-        "count": 0,
         "duration_seconds": 1.1
       },
       {
-        "stage": "discovery",
-        "name": "Pilatus",
+        "stage": "ats",
+        "name": "ATS provider: greenhouse",
         "status": "completed",
+        "count": 1200,
+        "duration_seconds": 43.0
+      },
+      {
+        "stage": "ats",
+        "name": "ATS provider: workday",
+        "status": "timeout",
         "count": 0,
-        "duration_seconds": 1.2
+        "duration_seconds": 80.4
       },
       {
         "stage": "ats",
-        "name": "ATS provider: smartrecruiters",
+        "name": "ATS provider: lever",
         "status": "completed",
-        "count": 1200,
-        "duration_seconds": 44.7
+        "count": 1177,
+        "duration_seconds": 9.3
       },
       {
         "stage": "ats",
-        "name": "ATS provider: successfactors",
+        "name": "ATS provider: ashby",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 46.8
-      },
-      {
-        "stage": "ats",
-        "name": "ATS provider: oracle",
-        "status": "completed",
-        "count": 1200,
-        "duration_seconds": 26.2
-      },
-      {
-        "stage": "ats",
-        "name": "ATS provider: icims",
-        "status": "completed",
-        "count": 1200,
-        "duration_seconds": 24.3
+        "duration_seconds": 13.7
       }
     ]
   },
   "errors": [
-    "Company discovery Liebherr: ScraperError: Could not recognize an ATS from 'https://careers.liebherr.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company()."
+    "Company discovery Liebherr: ScraperError: Could not recognize an ATS from 'https://careers.liebherr.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
+    "TIMEOUT ats / ATS provider: workday: exceeded 80s; other sources will continue"
   ],
   "notes": "Third-party jobs must be rechecked on the official employer page."
 }
