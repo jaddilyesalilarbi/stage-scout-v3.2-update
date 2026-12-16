@@ -1,29 +1,30 @@
 {
   "date": "2026-12-16",
-  "observed": 3847,
-  "matches": 517,
-  "new": 76,
-  "excluded_by_language": 134,
-  "excluded_by_summer": 957,
-  "excluded_outside_europe": 1441,
-  "location_unknown_or_mixed": 125,
+  "observed": 5050,
+  "matches": 723,
+  "new": 64,
+  "excluded_by_language": 308,
+  "excluded_by_summer": 1063,
+  "excluded_outside_europe": 1745,
+  "location_unknown_or_mixed": 162,
   "history_removed": {
     "language": 0,
     "summer": 0,
     "geography": 0
   },
   "source_counts": {
-    "ATS company watchlist": 82,
+    "ATS company watchlist": 85,
     "ATS dataset / icims": 1200,
     "ATS dataset / oracle": 1200,
     "ATS dataset / smartrecruiters": 1200,
-    "ATS direct": 119,
-    "JobSpy / indeed": 46
+    "ATS dataset / successfactors": 1200,
+    "ATS direct": 117,
+    "JobSpy / indeed": 48
   },
   "source_health": {
     "attempted": 29,
-    "completed": 26,
-    "timed_out": 1,
+    "completed": 27,
+    "timed_out": 0,
     "failed_or_error": 2,
     "skipped_budget": 0,
     "total_sources_planned": 29,
@@ -32,15 +33,15 @@
         "stage": "direct",
         "name": "Planet Labs",
         "status": "completed",
-        "count": 119,
-        "duration_seconds": 0.8
+        "count": 117,
+        "duration_seconds": 1.2
       },
       {
         "stage": "watchlist",
         "name": "Cardiawave",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2,
+        "duration_seconds": 1.5,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -55,7 +56,7 @@
         "name": "Carmat",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.6,
+        "duration_seconds": 1.3,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -70,7 +71,7 @@
         "name": "Cartier / Richemont engineering",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.0,
+        "duration_seconds": 1.4,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -85,7 +86,7 @@
         "name": "CEA",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1,
+        "duration_seconds": 1.3,
         "scan_info": {
           "outcome": "unsupported_url",
           "method": "directory",
@@ -102,7 +103,7 @@
         "name": "CEA Saclay",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2,
+        "duration_seconds": 1.5,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -116,13 +117,13 @@
         "stage": "watchlist",
         "name": "CERN",
         "status": "completed",
-        "count": 82,
-        "duration_seconds": 3.4,
+        "count": 85,
+        "duration_seconds": 4.1,
         "scan_info": {
           "outcome": "scanned",
           "method": "user_url",
           "resolved_url": "https://careers.smartrecruiters.com/CERN",
-          "raw_postings": 82,
+          "raw_postings": 85,
           "candidate_urls": [
             "https://careers.smartrecruiters.com/CERN"
           ],
@@ -134,7 +135,7 @@
         "name": "Chanel engineering / manufacturing",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.3,
+        "duration_seconds": 1.4,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -149,7 +150,7 @@
         "name": "CLEAN HORIZON",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.5,
+        "duration_seconds": 1.4,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -164,7 +165,7 @@
         "name": "ClearSpace",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.6,
+        "duration_seconds": 2.2,
         "scan_info": {
           "outcome": "scanned",
           "method": "directory",
@@ -182,7 +183,7 @@
         "name": "Clextral",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2,
+        "duration_seconds": 1.5,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -196,64 +197,64 @@
         "stage": "jobspy",
         "name": "mechanical engineering internship english @ Berlin",
         "status": "completed",
-        "count": 11,
-        "duration_seconds": 0.7
+        "count": 12,
+        "duration_seconds": 1.0
       },
       {
         "stage": "jobspy",
         "name": "master thesis mechanical english @ Germany",
         "status": "completed",
-        "count": 31,
-        "duration_seconds": 0.8
+        "count": 32,
+        "duration_seconds": 1.2
       },
       {
         "stage": "jobspy",
         "name": "mechanical engineering intern @ Vienna",
         "status": "completed",
         "count": 2,
-        "duration_seconds": 0.7
+        "duration_seconds": 0.9
       },
       {
         "stage": "jobspy",
         "name": "mechanical engineering internship @ Milan",
         "status": "completed",
         "count": 2,
-        "duration_seconds": 0.7
+        "duration_seconds": 0.9
       },
       {
         "stage": "jobspy",
         "name": "mechanical design intern @ Turin",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 0.6
+        "duration_seconds": 0.8
       },
       {
         "stage": "jobspy",
         "name": "aerospace internship @ Rome",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 0.6
+        "duration_seconds": 0.8
       },
       {
         "stage": "discovery",
         "name": "Parker Meggitt",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 1.3
       },
       {
         "stage": "discovery",
         "name": "Pilatus",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 2.3
+        "duration_seconds": 1.5
       },
       {
         "stage": "discovery",
         "name": "Primeo Energie",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 1.4
       },
       {
         "stage": "discovery",
@@ -267,63 +268,62 @@
         "name": "Richemont",
         "status": "error",
         "count": 0,
-        "duration_seconds": 7.1
+        "duration_seconds": 7.7
       },
       {
         "stage": "discovery",
         "name": "Rollomatic",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 1.3
       },
       {
         "stage": "discovery",
         "name": "Romande Energie",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 1.4
       },
       {
         "stage": "discovery",
         "name": "Saab",
         "status": "error",
         "count": 0,
-        "duration_seconds": 8.1
+        "duration_seconds": 9.1
       },
       {
         "stage": "ats",
         "name": "ATS provider: smartrecruiters",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 55.0
+        "duration_seconds": 73.5
       },
       {
         "stage": "ats",
         "name": "ATS provider: successfactors",
-        "status": "timeout",
-        "count": 0,
-        "duration_seconds": 80.2
+        "status": "completed",
+        "count": 1200,
+        "duration_seconds": 51.0
       },
       {
         "stage": "ats",
         "name": "ATS provider: oracle",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 31.7
+        "duration_seconds": 59.2
       },
       {
         "stage": "ats",
         "name": "ATS provider: icims",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 38.8
+        "duration_seconds": 37.3
       }
     ]
   },
   "errors": [
     "Company discovery Richemont: ScraperError: Workday gave up after 3 retries at offset=0: None",
-    "Company discovery Saab: ScraperError: Workday gave up after 3 retries at offset=300: None",
-    "TIMEOUT ats / ATS provider: successfactors: exceeded 80s; other sources will continue"
+    "Company discovery Saab: ScraperError: Workday gave up after 3 retries at offset=400: None"
   ],
   "notes": "Third-party jobs must be rechecked on the official employer page."
 }
