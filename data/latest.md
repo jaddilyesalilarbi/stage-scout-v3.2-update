@@ -1,755 +1,755 @@
-# Currently observed internships (287)
+# Currently observed internships (662)
 
-Generated: 2026-12-21. Scores are heuristic, not admission probabilities.
+Generated: 2026-12-22. Scores are heuristic, not admission probabilities.
 
-1. **67/100 - Harmattan AI - [Drone System Validation Engineer Intern](https://jobs.ashbyhq.com/harmattan-ai/facb5764-6287-4f20-beb9-1faf4acd4178)**
-   - Location: Lausanne | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: integration, structures, essais, industrie; priority company; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-2. **67/100 - Harmattan AI - [Drone System Validation Engineer Intern](https://jobs.ashbyhq.com/harmattan-ai/74931833-01b9-4787-ac03-141347db1408)**
-   - Location: Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: integration, structures, essais, industrie; priority company; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-3. **59/100 - Harmattan AI - [Mechatronics Engineer Intern - Automated UAV Calibration](https://jobs.ashbyhq.com/harmattan-ai/e797faf2-88d4-48ff-8a8d-917b50ed207e)**
-   - Location: Lausanne | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, industrie; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-4. **57/100 - QuantumDiamonds - [Product Development Intern (Optics and System Integration) (f/m/d)](https://jobs.ashbyhq.com/quantumdiamonds/45a5b62e-4148-4960-ba45-00f706465e1a)**
-   - Location: Munich HQ | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, industrialisation, thermique; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-5. **57/100 - Skydio - [Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)](https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a)**
-   - Location: Zurich, Switzerland | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., structures, essais, industrie; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-6. **57/100 - Destinus - [Structural Design Engineer](https://ch.indeed.com/viewjob?jk=d41640863818722e)**
-   - Location: Not provided | Language: en | Type: Stage (PDM not confirmed) | Source: JobSpy / indeed
-   - Why: design mec., integration, structures, essais; priority company
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-7. **57/100 - Rocket Factory Augsburg AG - [Intern(f/m/d) Avionics Hardware Development (Mechanical/Electronics)](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4826269101)**
-   - Location: Augsburg, Bavaria, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., integration, structures, essais; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-8. **56/100 - Harmattan AI - [RF Test & Validation Intern](https://jobs.ashbyhq.com/harmattan-ai/33575d3e-9dd9-4fe6-b58f-9e937a34a8fd)**
-   - Location: Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., structures, essais; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-9. **56/100 - Flora Food Group - [R&D CX Intern – CX Academy](https://www.florafoodgroup.com/careers/join-flora-food-group/8934878002?gh_jid=8934878002)**
-   - Location: Wageningen, Netherlands | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-10. **56/100 - Cambridge Consultants - [Mechanical/Biomedical Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995743101)**
-   - Location: United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-11. **55/100 - Rocket Factory Augsburg AG - [Intern (m/f/d) Launch Systems Engineering](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4841879101)**
-   - Location: Augsburg, Bavaria, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., integration, essais, industrialisation; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-12. **55/100 - Rocket Factory Augsburg AG - [Stage Assembly & Integration Technician (m/f/d)](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4829103101)**
-   - Location: Augsburg, Bavaria, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., integration, essais, industrialisation; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-13. **53/100 - Beyond Gravity Services AG - [Intern Process Engineering (all genders)](https://ch.indeed.com/viewjob?jk=601779d9acb7e34d)**
-   - Location: Not provided | Language: en | Type: Stage (PDM not confirmed) | Source: JobSpy / indeed
-   - Why: design mec., integration, essais, industrialisation; priority company
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-14. **53/100 - 120ft Factory AB - [Master's Thesis: Robotic Screw Driving](https://jobs.ashbyhq.com/120ft-factory/2a082eab-9699-4c10-9687-c469d0b415c1)**
-   - Location: Stockholm | Language: en | Type: Master thesis / PDM | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrie; explicit Master thesis
+1. **75/100 - Sumitomo SHI FW - [Masters thesis, Systems Engineering](https://eiox.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/470)**
+   - Location: Finland | Language: en | Type: Master thesis / PDM | Source: ATS dataset / oracle
+   - Why: design mec., integration, essais, industrialisation; explicit Master thesis; ~6 months; preferred location
    - Check: Confirm the opening on the employer's site
 
-15. **53/100 - Rocket Factory Augsburg AG - [Intern (m/f/d) Systems Engineering](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4953643101)**
-   - Location: Augsburg, Bavaria, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., integration, essais, industrie; preferred location
+2. **68/100 - Bosch Group - [Extracurricular Internship: Mechanical Development and Testing Engineer (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000161271710)**
+   - Location: Aveiro, pt | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, industrialisation; priority company
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-16. **53/100 - Hilti Group - [Intern or thesis student – Mechanical Engineer in Research & Development (m/f/x)](https://ch.indeed.com/viewjob?jk=f6a1d8e282984c85)**
-   - Location: Not provided | Language: en | Type: Stage (PDM not confirmed) | Source: JobSpy / indeed
+3. **66/100 - Bosch Group - [Internship in Modeling and Simulation of Heat Pump Systems](https://jobs.smartrecruiters.com/BoschGroup/744000155976242)**
+   - Location: Wernau (Neckar), BW, de | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, industrialisation, thermique; priority company; ~6 months
+   - Check: Several possible countries: confirm a European work location; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+4. **65/100 - Bosch Group - [Master Thesis: Minimizing Spatial Averaging Uncertainty in Heat Pump Sound Power Testing (ISO 3741)](https://jobs.smartrecruiters.com/BoschGroup/744000162248504)**
+   - Location: Tranås, Jönköpings län, se | Language: en | Type: Master thesis / PDM | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, industrialisation; explicit Master thesis; priority company
+   - Check: Confirm the opening on the employer's site
+
+5. **65/100 - CAPGEMINI SERVICE SAS - [Ingénieure / Ingénieur Mécanique - Mécatronique - Stage 1](https://careers.capgemini.com/job/Aix-en-Provence-Ing%C3%A9nieure-Ing%C3%A9nieur-M%C3%A9canique-M%C3%A9catronique-Stage-1/1463488333/)**
+   - Location: Aix-en-Provence, FR | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
    - Why: design mec., integration, essais; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-17. **53/100 - Picnic - [Intern - Business Analyst](https://jobs.picnic.app/nl/vacancies?gh_jid=1233127)**
-   - Location: Amsterdam, North Holland, Netherlands | Language: en | Type: Stage (PDM possible: confirm with EPFL) | Source: ATS dataset / greenhouse
-   - Why: design mec., industrialisation, industrie; ~6 months; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-18. **52/100 - Almetra - [Robotics Engineering Intern (m/f/d)](https://jobs.ashbyhq.com/almetra/3d357392-b8b0-4cb2-9c81-82c877f09014)**
-   - Location: Berlin | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
+6. **64/100 - Hutchinson - [STAGE - Etude du comportement mécanique et contrôle non destructif de pièces en composite H/F](https://fa-eocc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1007/job/9235)**
+   - Location: Châlette-sur-Loing, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures, essais, materiaux; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+7. **64/100 - Bosch Group - [Internship in Heat Pump System Testing and Development](https://jobs.smartrecruiters.com/BoschGroup/744000158491032)**
+   - Location: Wernau (Neckar), BW, de | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, industrialisation; priority company; ~6 months
+   - Check: Several possible countries: confirm a European work location; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+8. **63/100 - Hutchinson - [STAGE - Ingénieur(e) Matériaux Composites](https://fa-eocc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1007/job/8993)**
+   - Location: Châlette-sur-Loing, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures, materiaux; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+9. **63/100 - Bosch Group - [Internship in Production and Process Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000161820109)**
+   - Location: Tranås, Jönköpings län, se | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration, essais, industrialisation; priority company; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+10. **63/100 - ALTEN - [Stage Innovation : Ingénieur Génie Mécanique / Fabrication additive](https://jobs.smartrecruiters.com/alten/744000151645438)**
+   - Location: Toulouse, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration, thermique, materiaux; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+11. **62/100 - ALTEN - [Stage Innovation : Ingénieur Simulation / Optimisation](https://jobs.smartrecruiters.com/alten/744000164242869)**
+   - Location: Toulouse, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, industrie, thermique; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+12. **61/100 - Bosch Group - [Extracurricular Internship: Mechanical Design Engineer – eBike (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000167857200)**
+   - Location: Ovar, pt | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration, structures, essais; priority company
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+13. **61/100 - GTT - [Stagiaire Ingénieur Nouvelle méthodologie calcul thermomécanique pour système d’isolation cryogénique - 6 mois F/H](https://jobs.smartrecruiters.com/GTT/744000152220569)**
+   - Location: Saint-Rémy-lès-Chevreuse, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, thermique; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+14. **61/100 - BMW AG - [Master Thesis Residual Learning for Industrial-Scale CFD Surrogate Models (f/m/x)](https://jobs.bmwgroup.com/job/Munich-Master-Thesis-Residual-Learning-for-Industrial-Scale-CFD-Surrogate-Models-%28fmx%29-BY-80809/1460593233/)**
+   - Location: Munich, BY, DE, 80809 | Language: en | Type: Master thesis / PDM | Source: ATS dataset / successfactors
+   - Why: design mec., structures, thermique; explicit Master thesis; ~6 months
+   - Check: Confirm the opening on the employer's site
+
+15. **60/100 - Audemars Piguet - [Stagiaire Industrialisation](https://jobs.smartrecruiters.com/AudemarsPiguet/744000167816474)**
+   - Location: Le Brassus, VD, ch | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, industrialisation; priority company; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+16. **60/100 - Bosch Group - [Internship MEMS Sensor Characterization and Testing](https://jobs.smartrecruiters.com/BoschGroup/744000166901098)**
+   - Location: Kusterdingen, BW, de | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration, essais; priority company; ~6 months
+   - Check: Several possible countries: confirm a European work location; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+17. **60/100 - Bosch Group - [Mandatory Internship Model Based Systems Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000149868802)**
+   - Location: Wernau (Neckar), BW, de | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration; priority company; ~6 months
+   - Check: Several possible countries: confirm a European work location; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+18. **59/100 - Emerson - [Internship: RF Measurements and Simulations for SDR](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015589)**
+   - Location: DRESDEN, SACHSEN, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures, essais; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+19. **59/100 - ALTEN - [Stage Innovation : Ingénieur Intelligence Artificielle / Simulation](https://jobs.smartrecruiters.com/alten/744000164059229)**
+   - Location: Toulouse, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, thermique; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+20. **59/100 - Bosch Group - [Internship - Digitalization & AI for Wiper Blade Testing](https://jobs.smartrecruiters.com/BoschGroup/744000161264139)**
+   - Location: Tienen, Vlaanderen, be | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais, industrialisation; priority company; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+21. **59/100 - Sopra Steria - [Stage - Développeur/se d'applications de simulation C++/Qt - Défense & Sécurité - Toulon](https://jobs.smartrecruiters.com/SopraSteria1/744000157769738)**
+   - Location: Six-Fours-les-Plages, Provence-Alpes-Côte d'Azur, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
    - Why: design mec., structures, essais, industrialisation; ~6 months
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-19. **52/100 - Rocket Factory Augsburg AG - [Intern (m/f/d) 3D Printing/Additive Manufacturing](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4823887101)**
-   - Location: Augsburg, Bavaria, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: integration, essais, industrialisation, materiaux; preferred location
+22. **59/100 - CMI - [ARQUUS - Stage bac+5 - Essais et simulation numérique (H/F)](https://careers.johncockerill.com/job/Versailles-ARQUUS-Stage-bac%2B5-Essais-et-simulation-num%C3%A9rique-%28HF%29/1455286733/)**
+   - Location: Versailles, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, materiaux; ~6 months; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-20. **51/100 - Rocket Factory Augsburg AG - [Intern (m/f/d) Manufacturing Engineer](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4823793101)**
-   - Location: Augsburg, Bavaria, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., integration, essais, industrialisation; preferred location
+23. **59/100 - SBM Offshore Group - [Intern Mechanical Design Engineer - Development of a New Bogie for FPSO Weathervaning Systems](https://careers.sbmoffshore.com/job/Monaco-Intern-Mechanical-Design-Engineer-Development-of-a-New-Bogie-for-FPSO-Weathervaning-Systems/1374965857/)**
+   - Location: Monaco, MC | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., integration, structures, essais; ~6 months
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-21. **50/100 - Harmattan AI - [Internal Combustion Engine Engineer](https://jobs.ashbyhq.com/harmattan-ai/f557aec2-88de-4381-b78c-db37369931f3)**
-   - Location: Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrialisation; priority company; preferred location
+24. **57/100 - Technip Energies - [Internship –Developpement of tools and Process simulation for cooling technologies or Industrial Project – F/M](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16805)**
+   - Location: Nanterre, 92-Hauts-de-Seine, France | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: structures, industrialisation, industrie; ~6 months; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-22. **50/100 - Cambridge Consultants - [RF Systems Engineering Internship, Telecommunications (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989440101)**
-   - Location: United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., integration, essais; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-23. **50/100 - Cambridge Consultants - [Mechanical Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4971566101)**
-   - Location: United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., essais, industrialisation; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-24. **50/100 - Heron Power - [Intern, System Integration & Test Automation (Spring 2027)](https://jobs.ashbyhq.com/heron-power/7c3f30a6-f806-4bf5-a94c-cb4dece20cb2)**
-   - Location: Scotts Valley | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrialisation
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-25. **49/100 - Safran.AI - [Stage - Software Engineer (H/F)](https://jobs.lever.co/safran-ai/9faa1057-bcd0-48b9-af47-c0c23d16fb9f)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: essais; priority company; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-26. **49/100 - Neura Robotics - [Internship Robotics Training Engineering – Academy (human)](https://jobs.ashbyhq.com/neura-robotics-gmbh/72e526b5-00be-43eb-a29a-ee156461e8fd)**
-   - Location: Metzingen / Riederich | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., essais, industrie
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-27. **49/100 - Doctolib - [Software Engineering Intern - Fullstack (x/f/m) - Paris](https://jobs.ashbyhq.com/doctolib/89f0374d-48e3-4774-8a46-edfeb0657e8a)**
-   - Location: Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., structures, essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-28. **49/100 - Karl Lagerfeld - [PR and Communication Assistant - Stage](https://jobs.eu.lever.co/karllagerfeld/a5036ea0-d9ab-46db-b292-68216501f1d7)**
-   - Location: Paris (HQ), Île-de-France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., structures, essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-29. **48/100 - Zeromatter Technologies Inc - [Physics Simulation Research Engineering Intern](https://jobs.ashbyhq.com/zeromatter/332ad3bc-66e9-414d-8f39-d7ac31282380)**
-   - Location: Zeromatter Technologies HQ | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., structures, essais, industrie
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-30. **48/100 - Harmattan AI - [GNC Engineer Intern - Robust RL](https://jobs.ashbyhq.com/harmattan-ai/d6df2892-5045-47e6-ae96-851f5e613e5c)**
-   - Location: Lausanne | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., essais, industrie; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-31. **48/100 - Fiducial - [Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)](https://jobs.ashbyhq.com/Fiducial/46daea96-33d3-4b52-8e03-a91cc8119947)**
-   - Location: Delft | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrie; ~6 months
-   - Check: Check nationality / security / export-control eligibility; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-32. **48/100 - INERGIO Technology SA - [Internships/master projects](https://ch.indeed.com/viewjob?jk=64fbaa97e25d48f0)**
-   - Location: Not provided | Language: en | Type: Stage (PDM possible: confirm with EPFL) | Source: JobSpy / indeed
-   - Why: design mec., essais, industrie, materiaux; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-33. **48/100 - Mistral - [Applied Scientist  (Internship)](https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e)**
-   - Location: Paris; London | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., industrialisation, industrie; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-34. **48/100 - Rocket Factory Augsburg AG - [Intern (f/m/d) Simulation Engineer Mission Analysis](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4826227101)**
-   - Location: Augsburg, Bavaria, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: structures, essais, industrie; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-35. **48/100 - Odys - [Systems Engineering and Integration Intern](https://jobs.ashbyhq.com/odys-aviation/e8a1cc98-f655-45dc-850a-2460f1da6826)**
-   - Location: Long Beach CA | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrie
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-36. **47/100 - Harmattan AI - [Research Engineer Intern - Swarm Mission Planning](https://jobs.ashbyhq.com/harmattan-ai/da59ca32-d682-4797-9f55-97e772b1cb4b)**
-   - Location: Lausanne; Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais, industrie; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-37. **47/100 - Harmattan AI - [Research Engineer Intern - ISR Coverage](https://jobs.ashbyhq.com/harmattan-ai/a8d15c0f-c3b2-41ef-a370-353000e67c1a)**
-   - Location: Lausanne; Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais, industrie; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-38. **47/100 - Amazon.com - [Mechanical Engineer Intern, RIVR](https://ch.indeed.com/viewjob?jk=63d54494bf3309b4)**
-   - Location: Not provided | Language: en | Type: Stage (PDM not confirmed) | Source: JobSpy / indeed
-   - Why: design mec., integration, essais, industrie
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-39. **47/100 - Harmattan AI - [Computer Vision Intern - Monocular Depth Estimation](https://jobs.ashbyhq.com/harmattan-ai/db6b2596-66a5-4dff-b006-37fa3e79b284)**
-   - Location: Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais, industrie; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-40. **47/100 - Harmattan AI - [Manufacturing Operations Intern](https://jobs.ashbyhq.com/harmattan-ai/052f3d03-22ba-46af-915b-0f80bfc6fc71)**
-   - Location: Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: industrialisation; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-41. **47/100 - Harmattan AI - [Flight Control Intern - Stabilizing Unstable Aircraft](https://jobs.ashbyhq.com/harmattan-ai/f775e0cd-c055-453a-af8f-8bf7a6cbb6ca)**
-   - Location: Lausanne | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais, industrie; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-42. **46/100 - Trust Automation - [Manufacturing Engineering Internships- Industrial or Manufacturing](https://job-boards.greenhouse.io/trustautomation/jobs/8932466002)**
-   - Location: San Luis Obispo | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., integration, structures, essais
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-43. **46/100 - VÆRIDION - [Working Student Manufacturing Engineer (all genders)](https://jobs.ashbyhq.com/vaeridion/4f7ba9c7-09b5-4c0c-8f96-9da3db8649e6)**
-   - Location: EDMO Manufacturing & Testing Facility | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrialisation
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-44. **45/100 - Pelico - [Spontaneous Application – Internships & Apprenticeships](https://jobs.ashbyhq.com/Pelico/0625fb02-000a-408e-a7b8-e8099cefd027)**
-   - Location: Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., industrialisation; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-45. **45/100 - Harmattan AI - [C2 Optronic System Intern](https://jobs.ashbyhq.com/harmattan-ai/4b2e5c3d-a593-48be-9603-91133715746d)**
-   - Location: Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., essais; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-46. **45/100 - Doctolib - [Stage - Chargé de SEO/GEO (x/f/m) - mars 2027](https://jobs.ashbyhq.com/doctolib/14331380-6a82-44cd-aae5-0dad0ce5b71e)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-47. **45/100 - Harmattan AI - [Terrain Following and Collision Avoidance Intern](https://jobs.ashbyhq.com/harmattan-ai/19f037a0-a880-47be-8bc2-1e5fb2d637b4)**
-   - Location: Lausanne | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., industrie; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-48. **45/100 - Harmattan AI - [Inertial Navigation Engineer Intern](https://jobs.ashbyhq.com/harmattan-ai/e1341aa3-00bb-4c76-8f6a-6c20ec489c57)**
-   - Location: Lausanne | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., industrie; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-49. **45/100 - Neura Robotics - [Intern - System Testing](https://jobs.ashbyhq.com/neura-robotics-gmbh/2e7c60de-bdf4-487b-8e88-61c93a746f45)**
-   - Location: Metzingen / Riederich | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrie
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-50. **45/100 - Doctolib - [Stage - Coordinateur administratif & opérations événementielles (x/f/m) - janvier 2027](https://jobs.ashbyhq.com/doctolib/43aa413d-c4a3-4f77-bbe6-ef640db9f0ea)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-51. **45/100 - Alice & Bob - [Experimental Quantum Physics Intern M/F](https://jobs.lever.co/alice-bob/b6135aa8-d30a-403a-831f-2844b1b502e1)**
-   - Location: Aubervilliers | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
+25. **57/100 - TechnicAtome - [Stage Ingénieur - Dépouillement d'essais et optimisation de simulations numériques de fonctionnement générateur de vapeur (F/H)](https://jobs.smartrecruiters.com/TechnicAtome/744000167888269)**
+   - Location: Aix-en-Provence, Provence-Alpes-Côte d'Azur, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
    - Why: design mec., structures, essais, thermique; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-52. **45/100 - SEB - [SEB Tech Trainee Programme 2027-28: Full Stack Developer – Financial Crime Prevention - SEB, Stockholm](https://jobs.eu.lever.co/seb/7794dc6a-0c5d-4da5-9da3-42137fa12481)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., integration, structures; ~6 months
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-53. **45/100 - VÆRIDION - [Working Student Battery Testing (all genders)](https://jobs.ashbyhq.com/vaeridion/7766e960-9ddd-4af7-8619-aaa14c161a13)**
-   - Location: EDMO Manufacturing & Testing Facility | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrie
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-54. **45/100 - Bridge Neurotech, Inc. - [Hardware Engineering Intern](https://jobs.ashbyhq.com/bridgeneurotech/01c03769-b8eb-46c1-b668-469832b99c51)**
-   - Location: Redwood City | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrie; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-55. **45/100 - Doctolib - [Stage - SEO : Contenu & recherche IA (x/f/m) - mars 2027](https://jobs.ashbyhq.com/doctolib/850c7842-94d4-4033-9962-0e598f76d0b4)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., essais; ~6 months; preferred location
+26. **57/100 - Hutchinson - [STAGE - Ingénieur(e) Produits et Matériaux Composites](https://fa-eocc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1007/job/9276)**
+   - Location: Châlette-sur-Loing, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures, thermique, materiaux; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-56. **45/100 - Doctolib - [Stage - Social Media Manager (x/f/m) - mars 2027](https://jobs.ashbyhq.com/doctolib/4d728688-f3ce-446a-9164-d3d9f008abe8)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-57. **45/100 - The Exploration Company - [Internship - Radiation Testing of Electronic Components and Test Automation](https://jobs.ashbyhq.com/the-exploration-company/c0bd5a1e-0150-417f-9e83-afa9494d2357)**
-   - Location: Munich, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: integration, essais, industrie; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-58. **45/100 - WINAMAX - [STAGE - UX/UI Designer (H/F)](https://jobs.lever.co/winamax/f714e9a7-80e1-41c5-9e78-9d158f6a587d)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-59. **45/100 - VÆRIDION - [Intern Propulsion System Engineering (all genders)](https://jobs.ashbyhq.com/vaeridion/efbd9bb5-2dd2-46ef-a68e-ca9f8d9c37ab)**
-   - Location: Delft | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrie
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-60. **44/100 - Wayve - [Intern, FORGE](https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1)**
-   - Location: London, United Kingdom; Vancouver, Canada; Sunnyvale, California USA | Language: unknown | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, industrie; ~6 months; preferred location
-   - Check: Several possible countries: confirm a European work location; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-61. **44/100 - Lumentum Operations - [Manufacturing Technician Intern (12 months)](https://ch.indeed.com/viewjob?jk=75517c9d6588a29e)**
+27. **57/100 - Bosch - [Internship - Digitalization & AI for Wiper Blade Testing](https://be.indeed.com/viewjob?jk=201e12c7bca28045)**
    - Location: Not provided | Language: en | Type: Stage (PDM not confirmed) | Source: JobSpy / indeed
-   - Why: design mec., integration, structures, industrialisation
+   - Why: design mec., essais, industrialisation; priority company; ~6 months
    - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-62. **44/100 - SwissBorg - [Cybersecurity Intern](https://jobs.lever.co/swissborg/00a8d5ba-8822-46d9-9581-c7a387c925bb)**
-   - Location: Lausanne | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: structures, essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-63. **44/100 - SEB - [SEB Tech Trainee Programme 2027-28: Developer with AI Skills - SEB, Stockholm](https://jobs.eu.lever.co/seb/a1999747-c813-4e3b-bb5c-219fae84d38a)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., integration, essais; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-64. **44/100 - Hunter Douglas - Talent Programs - [R&D Intern - February 2027](https://job-boards.greenhouse.io/talentprograms/jobs/8159434003)**
-   - Location: Rotterdam, NL | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., structures, essais; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-65. **44/100 - Gojob - [Stage - Platform Engineer (basé à Aix-en-Provence) (H/F)](https://jobs.lever.co/gojob/103076b3-3c50-4e92-a5ef-3e70a8d85bbc)**
-   - Location: Aix-en-Provence | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., structures, essais; ~6 months
+28. **57/100 - Bosch - [Internship in the field of Lean Manufacturing](https://be.indeed.com/viewjob?jk=0c9ae4612b90bfd5)**
+   - Location: Not provided | Language: en | Type: Stage (PDM not confirmed) | Source: JobSpy / indeed
+   - Why: design mec., essais, industrialisation; priority company; ~6 months
    - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-66. **44/100 - Gojob - [Stage - Software Engineer (basé à Aix-en-Provence) (H/F)](https://jobs.lever.co/gojob/6e2801c7-e1dd-430c-8fac-6381caf7caa8)**
-   - Location: Aix-en-Provence | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., structures, essais; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-67. **44/100 - Kandou AI - [Advanced R&D - Internship - Communication System Modelling](https://jobs.ashbyhq.com/kandou-ai/eadb7910-6e02-45af-b78f-600363f3e8cf)**
-   - Location: Saint-Sulpice | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., structures, essais; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-68. **44/100 - Kandou AI - [Advanced R&D - Internship - Analog Design](https://jobs.ashbyhq.com/kandou-ai/f5e36d84-8555-4c94-b2f1-da0905a08f7b)**
-   - Location: Saint-Sulpice | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., structures, essais; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-69. **43/100 - Harmattan AI - [Geospatial Mapping Engineer Intern](https://jobs.ashbyhq.com/harmattan-ai/852d79f5-6e0c-40bc-85ca-ee8471ba77ce)**
-   - Location: Lausanne | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: essais, industrie; priority company; preferred location
+29. **57/100 - Rolex - [Stage : Optimiser la simulation micro-injection](https://www.carrieres-rolex.com/Rolex/job/Bienne-Stage-Optimiser-la-simulation-micro-injection-Bien/1458321474/)**
+   - Location: Bienne, Bienne, CH | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, essais, materiaux; ~6 months
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-70. **43/100 - Harmattan AI - [Early Talent – Internships & Apprenticeships](https://jobs.ashbyhq.com/harmattan-ai/d9b05bbb-9478-430a-a8f5-8349ab741e93)**
-   - Location: Paris; Lausanne | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: industrialisation, industrie; priority company; preferred location
+30. **57/100 - CLAAS KGaA mbH - [Stagiaire R&D Simulation Numérique et Analyse de Mesure H/F](https://recruiting.claas.com/job/Woippy-Stagiaire-R&D-Simulation-Num%C3%A9rique-et-Analyse-de-Mesure-HF-57140/1375390657/)**
+   - Location: Woippy, FR, 57140 | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, essais, materiaux; ~6 months
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-71. **43/100 - Dryft - [Talent & Growth Intern - Germany](https://jobs.ashbyhq.com/dryft/9ec28c47-92b7-48a0-8544-af41052d813e)**
-   - Location: Munich | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., industrialisation, industrie; ~6 months
+31. **56/100 - Bosch Group - [Internship in Project and Production Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000161819523)**
+   - Location: Tranås, Jönköpings län, se | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., industrialisation; priority company; ~6 months
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-72. **43/100 - Trace - [Robotics Engineering Intern — Hardware & Software](https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525)**
-   - Location: NYC | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, structures, essais
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-73. **43/100 - Cambridge Consultants - [Software Test Engineering Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995787101)**
-   - Location: United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., essais; preferred location
+32. **56/100 - Bosch Group - [Internship in the field of Lean Manufacturing](https://jobs.smartrecruiters.com/BoschGroup/744000159797987)**
+   - Location: Tienen, Vlaams Gewest, be | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., industrialisation; priority company; ~6 months
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-74. **43/100 - Limetax - [Member of Technical Staff (MTS) Intern (m/f/d)](https://jobs.ashbyhq.com/limetax/fa80a910-9fda-4296-856e-53e919dd43fa)**
-   - Location: Berlin (HQ) | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., essais, industrialisation; ~6 months
+33. **56/100 - Socomec - [Stage ingénieur mécanique F/H/X](https://iahxgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/229)**
+   - Location: Benfeld, Grand Est, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., essais; ~6 months; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-75. **42/100 - Vocca - [Care Operations Strategist - End-of-studies internship (€1.8K/month)](https://jobs.ashbyhq.com/vocca/02763f50-d6cd-4082-b379-21dc2ba39faf)**
-   - Location: Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec.; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-76. **42/100 - Safran.AI - [Stage - Research Scientist](https://jobs.lever.co/safran-ai/4af2f989-39ea-43cc-8cfe-10a9856cffc0)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-77. **42/100 - Safran.AI - [Stage - Data Analyst (H/F)](https://jobs.lever.co/safran-ai/c98cb767-d788-4278-b971-e5de8b8e0c0b)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; priority company; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-78. **42/100 - Astera Institute - [Robotics Systems Intern](https://jobs.ashbyhq.com/astera/59578b73-571f-462d-a3d2-5f19b1ee6ed8)**
-   - Location: Emeryville HQ | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, essais, industrie
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-79. **42/100 - Welcome to the Jungle - [R&D Intern - Fairness in Deep Learning - Paris](https://job-boards.greenhouse.io/artefactjobs/jobs/8870460002)**
-   - Location: 9th arrondissement of Paris, 75009, Paris, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec.; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-80. **42/100 - LinkedIn Job Wrapping - [R&D Intern - Fairness in Deep Learning - Paris](https://job-boards.greenhouse.io/artefactlinkedin/jobs/8870459002)**
-   - Location: 9th arrondissement of Paris, 75009, Paris, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec.; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-81. **42/100 - Agile Robots SE - [Full-Stack Developer Intern (m/f/d) Robotics Data Collection](https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/4986680101)**
-   - Location: Munich, Bavaria, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: structures, essais, industrie; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-82. **41/100 - Adaptyv - [Intern, Molecular Biology](https://jobs.ashbyhq.com/adaptyv/d2a62996-fca0-4caf-8db2-01e94e4ea888)**
-   - Location: Lausanne | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: integration; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-83. **41/100 - The Exploration Company - [Internship- Mission Analysis and Adaptation of Space Vehicles for Cryogenic In-Space Refueling (In-Orbit Cryo Systems)](https://jobs.ashbyhq.com/the-exploration-company/57ad3844-0bc2-4884-90c3-29893feb3995)**
-   - Location: Luxembourg | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, structures, industrie; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-84. **41/100 - Kickmaker - [Stage - Business developer (F/H)](https://jobs.lever.co/kickmaker/65b7ce0e-276f-49e9-a83e-0c59a4dd7304)**
-   - Location: Grenoble | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., integration, essais, industrialisation; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-85. **41/100 - Rocket Factory Augsburg AG - [Intern (f/m/d) Flight Termination System Test and Hardware](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073574101)**
-   - Location: Augsburg, Bavaria, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., integration, essais, industrie; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-86. **41/100 - The Exploration Company - [TPS Intern](https://jobs.ashbyhq.com/the-exploration-company/6cd683c0-a3c6-45d6-becb-61d27512bde2)**
-   - Location: Bordeaux, France | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
+34. **55/100 - Expleo - [Stage – Ingénieur Conception Mécatronique R/D H/F](https://iacfgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Expleo/job/984)**
+   - Location: 31000, Toulouse, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
    - Why: design mec., integration, structures, essais; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-87. **41/100 - Mistral - [AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b)**
-   - Location: Paris; Amsterdam; Linz; Munich; London | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., structures, industrialisation, thermique; preferred location
+35. **55/100 - Bosch Group - [Internship in Manufacturing Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000162249614)**
+   - Location: Tranås, Jönköpings län, se | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: integration, industrialisation; priority company; ~6 months
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-88. **41/100 - Mistral - [AI Scientist - Physics Models (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2)**
-   - Location: Paris; Amsterdam; Linz; Munich; London | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
+36. **55/100 - Sopra Steria - [Stage – Structuration et industrialisation de la gestion des modèles de simulation -  Aeroline - Toulouse](https://jobs.smartrecruiters.com/SopraSteria1/744000151619258)**
+   - Location: Colomiers, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, industrialisation
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+37. **55/100 - Artelia - [Stage PFE 6 mois Ingénieur / Ingénieure Mécanique Janvier 2027](https://jobs.smartrecruiters.com/Artelia/744000147846379)**
+   - Location: Le Mans, Pays de la Loire, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+38. **55/100 - TE Connectivity - [Stage - Ingénieur Manufacturing Engineering](https://careers.te.com/job/TOULOUSE-Stage-Ing%C3%A9nieur-Manufacturing-Engineering-31-31027/1459942200/)**
+   - Location: TOULOUSE, 31, FR, 31027 | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., essais, industrialisation; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+39. **55/100 - CLAAS KGaA mbH - [Stagiaire_Ingenieur.e - Analyse Mesures Champs - Performances - Défaillances mécaniques](https://recruiting.claas.com/job/Woippy-Stagiaire_Ingenieur_e-Analyse-Mesures-Champs-Performances-D%C3%A9faillances-m%C3%A9caniques-57140/1377616757/)**
+   - Location: Woippy, FR, 57140 | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, essais; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+40. **55/100 - Tenaris - [Stage /Tesi - Structural Steel Grades Charaterization](https://recruitment.tenaris.com/job/Dalmine-Stage-Tesi-Structural-Steel-Grades-Charaterization-Lomb/1455188000/)**
+   - Location: Dalmine, Lombardy, Italy | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
    - Why: design mec., structures, essais, industrialisation; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-89. **41/100 - The Exploration Company - [ECLSS V&V Engineer Intern](https://jobs.ashbyhq.com/the-exploration-company/ff522da9-87ba-4e4c-b6ee-7226c76583ba)**
-   - Location: Munich, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., integration, structures, essais; preferred location
+41. **54/100 - Eurofins - [Ingénieur.e Mécatronique en stage](https://jobs.smartrecruiters.com/eurofins/744000167114708)**
+   - Location: Saint-Étienne, Auvergne-Rhône-Alpes, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration, essais; ~6 months
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-90. **41/100 - 120ft Factory AB - [Master's Thesis: Robot Learning from Operational Data](https://jobs.ashbyhq.com/120ft-factory/f731de27-4454-4e41-a017-5e9718a0bb07)**
-   - Location: Stockholm | Language: en | Type: Master thesis / PDM | Source: ATS dataset / ashby
-   - Why: integration, industrie; explicit Master thesis
-   - Check: Confirm the opening on the employer's site
+42. **54/100 - Bosch Group - [Internship in Web App Development for Cloud-Based Manufacturing Tools](https://jobs.smartrecruiters.com/BoschGroup/744000166609019)**
+   - Location: Stuttgart, BW, de | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: essais, industrialisation; priority company; ~6 months
+   - Check: Several possible countries: confirm a European work location; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-91. **41/100 - Skydio - [Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)](https://jobs.ashbyhq.com/skydio/bdf927bf-8ec0-4bf4-9145-8211db836b6a)**
-   - Location: Zurich, Switzerland | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
+43. **54/100 - GTT - [Stagiaire Ingénieur - Fatigue thermique et soudure coque navire - 6 mois F/H](https://jobs.smartrecruiters.com/GTT/744000152217851)**
+   - Location: Saint-Rémy-lès-Chevreuse, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, thermique; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+44. **54/100 - Rolex - [Stage : Développer la simulation d'empilements de couches minces](https://www.carrieres-rolex.com/Rolex/job/Bienne-Stage-D%C3%A9velopper-la-simulation-d'empilements-de-couches-minces-Bien/1374989333/)**
+   - Location: Bienne, Bienne, CH | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, materiaux; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+45. **54/100 - WORLDLINE - [Stage - Cybersécurité - Exercices de simulation d'incident & IA/automatisation](https://jobs.worldline.com/job/Noyelles-Les-Seclin-Stage-Cybers%C3%A9curit%C3%A9-Exercices-de-simulation-d'incident-&-IAautomatisation-59/1379212557/)**
+   - Location: Noyelles Les Seclin, 59, FR | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, essais; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+46. **54/100 - COLAS DIGITAL SOLUTIONS GESTION - [Stage fin d'études: Modélisation thermique procédé d'enrobage F/H](https://colas.jobs.hr.cloud.sap/job/PARIS-Stage-fin-d'%C3%A9tudes-Mod%C3%A9lisation-thermique-proc%C3%A9d%C3%A9-d'enrobage-FH-75015/1376681457/)**
+   - Location: PARIS, FR, 75015 | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., thermique, materiaux; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+47. **53/100 - MEDIA PARTICIPATIONS - [Stage – Assistant.e Communication et Commercial – Label Cascades Audio – Ellipsanime Production](https://jobs.smartrecruiters.com/MEDIAPARTICIPATIONS/744000166433727)**
+   - Location: Paris, Région Île-de-France, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec.; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+48. **53/100 - Technip Energies - [Modules Transport & Installation Engineer - Naval/Structural Engineer Jr - Extra-Curricular Internship](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16031)**
+   - Location: Roma, Italy | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
    - Why: design mec., structures, essais, industrie; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-92. **41/100 - Kickmaker - [Stage - Chasseur de talents (F/H)](https://jobs.lever.co/kickmaker/cbb4e455-1d74-4825-a04e-34d3ad2f886e)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., integration, essais, industrialisation; preferred location
+49. **53/100 - Bosch Group - [AI Manufacturing Engineer  – CURRICULAR INTERNSHIP (m/f/d)](https://jobs.smartrecruiters.com/BoschGroup/744000157442289)**
+   - Location: Nonantola, Emilia-Romagna, it | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: integration, structures, essais, industrialisation; priority company
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-93. **41/100 - Bridge Neurotech, Inc. - [Neuroscience Research Intern (PhD)](https://jobs.ashbyhq.com/bridgeneurotech/132b90e6-ec6f-4d70-aeb1-42ce9d566f42)**
-   - Location: Redwood City | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., structures; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-94. **41/100 - Cambridge Consultants - [Product Design Engineering Internship - 6 or 12 months  (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981173101)**
-   - Location: United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., integration, essais, industrialisation; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-95. **41/100 - Rocket Factory Augsburg AG - [Intern (f/m/d) Avionics Production](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4826694101)**
-   - Location: Augsburg, Bavaria, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., essais, industrialisation, industrie; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-96. **40/100 - QuantumDiamonds - [Automation/Electrical Intern](https://jobs.ashbyhq.com/quantumdiamonds/34587868-b968-44f2-be7d-e1e7af1fc2df)**
-   - Location: Munich HQ | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., industrialisation; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-97. **40/100 - ScorePlay - [Forward Deployed Engineer - Intern (Paris)](https://jobs.ashbyhq.com/scoreplay/81ef88d4-1b0d-43bd-960e-01a9dbfa7834)**
-   - Location: Paris office | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-98. **40/100 - QuantumDiamonds - [Founders Associate Intern – CEO Office (f/m/d)](https://jobs.ashbyhq.com/quantumdiamonds/cf297027-99c2-4ca0-a9ea-915f95895325)**
-   - Location: Munich HQ | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., industrialisation; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-99. **40/100 - Flora Food Group - [R&D Intern - Regulatory Affairs](https://www.florafoodgroup.com/careers/join-flora-food-group/8887210002?gh_jid=8887210002)**
-   - Location: Wageningen, Netherlands | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-100. **40/100 - Flora Food Group - [R&D Intern – Cream Whipping Performance & Shelf-Life Stability](https://www.florafoodgroup.com/careers/join-flora-food-group/8932997002?gh_jid=8932997002)**
-   - Location: Wageningen, Netherlands | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-101. **40/100 - Flora Food Group - [R&D Intern- Process Technology](https://www.florafoodgroup.com/careers/join-flora-food-group/8932995002?gh_jid=8932995002)**
-   - Location: Wageningen, Netherlands | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-102. **40/100 - IDT - [Intern Node.js Full-stack Engineer](https://jobs.lever.co/idt/a4793ec1-5dbb-4452-8490-af38d1444c2d)**
-   - Location: Minsk | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., essais; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-103. **40/100 - Flora Food Group - [R&D Intern- Effect of Product Matrix and Flavor Properties on Flavor Release](https://www.florafoodgroup.com/careers/join-flora-food-group/8934886002?gh_jid=8934886002)**
-   - Location: Wageningen, Netherlands | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-104. **40/100 - Heetch - [Stage Bras droit du CEO – Seetch (groupe Heetch)](https://jobs.lever.co/heetch/5d305f27-3f42-4c70-9d1e-b6b8e733cf58)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-105. **40/100 - SEB - [SEB Tech Trainee Programme 2027-28: Data Engineer with GCP developer skills - SEB, Stockholm](https://jobs.eu.lever.co/seb/d5fafc8a-20b3-42b9-a1d8-cef3c0fefb9a)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., essais; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-106. **40/100 - Kaiko - [AI Business Operations Intern](https://jobs.eu.lever.co/kaiko/08c1f591-5bcc-4f1e-b2b6-dddf40a8bdf9)**
-   - Location: Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: essais; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-107. **40/100 - Mistral - [AI Scientist - (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/f7245b49-92a0-4111-bba1-343183de7d97)**
-   - Location: Paris; Zurich; Warsaw; London | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: industrialisation; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-108. **40/100 - Pictet - [Master's Thesis - AI & Automation for Customised Reporting (12 months contract)](https://ch.indeed.com/viewjob?jk=38c0b9a73b0d121c)**
-   - Location: Not provided | Language: en | Type: Master thesis / PDM | Source: JobSpy / indeed
-   - Why: design mec., essais; explicit Master thesis
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site
-
-109. **40/100 - Pictet - [Master's Thesis - AI Innovation Engineer Intern (12 months contract)](https://ch.indeed.com/viewjob?jk=96681cff60d5fd2d)**
-   - Location: Not provided | Language: en | Type: Master thesis / PDM | Source: JobSpy / indeed
-   - Why: design mec., essais; explicit Master thesis
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site
-
-110. **40/100 - Verkor - [Stage - Contrôleur / Contrôleuse de Gestion (H/F)](https://jobs.lever.co/verkor/959ae1ef-7c06-4fba-b80f-14dc31e5532d)**
-   - Location: Grenoble, Auvergne-Rhône-Alpes | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: industrialisation; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-111. **40/100 - Odyssey - [Research Internship](https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be)**
-   - Location: Palo Alto; Zurich; London | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: industrie; ~6 months; preferred location
-   - Check: Several possible countries: confirm a European work location; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-112. **40/100 - Fairmat - [Founder Associate Program](https://jobs.lever.co/Fairmat/238cb189-af4a-4c8c-8398-d8e6aad67b6f)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: materiaux; ~6 months; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-113. **39/100 - Keyrock - [DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d)**
-   - Location: London; Brussels; London OR Brussels | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-114. **39/100 - QuantumDiamonds - [Research Software Engineering Intern (f/m/d)](https://jobs.ashbyhq.com/quantumdiamonds/1807ec40-863a-4d89-90ff-d99f4a161323)**
-   - Location: Munich HQ | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, industrialisation; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-115. **39/100 - Keyrock - [Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels](https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33)**
-   - Location: Brussels; London; London OR Brussels | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-116. **39/100 - Keyrock - [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313)**
-   - Location: Brussels; London; London OR Brussels | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-117. **39/100 - Keyrock - [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1)**
-   - Location: London; London OR Brussels | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-118. **39/100 - Keyrock - [Innovation Quant Developer Intern (DeFi/Corporate Development) - London](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd)**
-   - Location: London; London OR Brussels | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: integration, essais; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-119. **39/100 - Keyrock - [Innovation Quant Developer Intern (DeFi/Corporate Development) - Brussels](https://jobs.ashbyhq.com/Keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7)**
-   - Location: Brussels; London; London OR Brussels | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: integration, essais; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-120. **39/100 - IDT - [Intern Flutter Engineer (Calling App, TMT)](https://jobs.lever.co/idt/86fa73a0-175c-497d-897b-53981ab699dc)**
-   - Location: Minsk | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: structures, essais; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-121. **39/100 - IDT - [Intern Android Developer](https://jobs.lever.co/idt/ad35f20d-ced1-4eab-8f07-5569de57eff3)**
-   - Location: Minsk | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: structures, essais; ~6 months
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-122. **39/100 - ICEYE - [ICEYE Intern Lab: Product Design](https://jobs.ashbyhq.com/iceye/68505c4a-7251-4f06-90d4-51da45c27cce)**
-   - Location: Espoo | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-123. **39/100 - Destinus - [Mechanical Engineer - Control Node](https://ch.indeed.com/viewjob?jk=65b735d163342661)**
+50. **53/100 - Medtronic - [NextGen Academy Intern: Field Support](https://nl.indeed.com/viewjob?jk=89f295a758fb3b94)**
    - Location: Not provided | Language: en | Type: Stage (PDM not confirmed) | Source: JobSpy / indeed
-   - Why: design mec., integration, essais, industrialisation; priority company
-   - Check: Location not identified: confirm the position is based in Europe; Check nationality / security / export-control eligibility; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+   - Why: design mec., integration, essais; ~6 months
+   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-124. **39/100 - The Exploration Company - [Software Intern- Mission Control Center](https://jobs.ashbyhq.com/the-exploration-company/bdb17a37-2330-4893-87ba-9ca342bb0748)**
-   - Location: Bordeaux, France | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., essais, industrie; preferred location
+51. **53/100 - Wabtec - [Manufacturing Engineer Intern (Mechanical)](https://jobs.smartrecruiters.com/wabtec/3743990012653106)**
+   - Location: Katy Wroclawskie, DS, pl | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration, industrialisation
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-125. **39/100 - Cambridge Consultants - [Industrial Design Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4970056101)**
-   - Location: United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
+52. **53/100 - Constellium - [Internship R&D - Evaluation of news processing routes for LPBF additive manufacturing](https://jobs.constellium.com/job/Voreppe-Internship-R&D-Evaluation-of-news-processing-routes-for-LPBF-additive-manufacturing-38341/1462577433/)**
+   - Location: Voreppe, FR, 38341 | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, essais, industrialisation
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+53. **52/100 - Ingérop - [STAGE INGENIEUR MECANIQUE ET METHODES](https://jobs.smartrecruiters.com/Ingrop/744000166147007)**
+   - Location: Mérignac, Nouvelle-Aquitaine, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+54. **52/100 - Bosch Group - [Smart Start Mechanical Design Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000160249358)**
+   - Location: Bursa, tr | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration; priority company
+   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+55. **52/100 - Texas Instruments - [Manufacturing Engineering Intern m/f/d](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015770)**
+   - Location: Freising, Bayern, Germany | Language: en | Type: Stage (PDM possible: confirm with EPFL) | Source: ATS dataset / oracle
+   - Why: design mec., integration, industrialisation; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+56. **52/100 - Sonion - [Internship Mechanical Engineering](https://nl.indeed.com/viewjob?jk=03b2e823ae24c6e9)**
+   - Location: Not provided | Language: en | Type: Stage (PDM not confirmed) | Source: JobSpy / indeed
+   - Why: design mec., essais, industrialisation; ~6 months
+   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+57. **52/100 - Constellium - [Internship R&D - Microstructure Engineering and Mechanical Performance of Aluminium Alloys](https://jobs.constellium.com/job/Voreppe-Internship-R&D-Microstructure-Engineering-and-Mechanical-Performance-of-Aluminium-Alloys-38341/1443402833/)**
+   - Location: Voreppe, FR, 38341 | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., integration, structures, industrie
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+58. **52/100 - Rolex - [Stagiaire en élaboration de matériaux composites (H/F)](https://www.carrieres-rolex.com/Forum26/job/Fribourg-Stagiaire-en-%C3%A9laboration-de-mat%C3%A9riaux-composites-%28HF%29-Frib/1442186633/)**
+   - Location: Fribourg, Fribourg, CH | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, thermique, materiaux
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+59. **51/100 - ALTEN - [Stage Innovation : Ingénieur Jumeau numérique / Validation / IA / NLP](https://jobs.smartrecruiters.com/alten/744000168478253)**
+   - Location: Sèvres, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+60. **51/100 - GTT - [Stagiaire Ingénieur Matériaux et Procédés - Benchmark matériaux - 6 mois F/H](https://jobs.smartrecruiters.com/GTT/744000166502879)**
+   - Location: Saint-Rémy-lès-Chevreuse, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, materiaux; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+61. **51/100 - AbbVie - [Stage Ingénieur·e en Qualification et Validation en Microbiologie CQ - 6 mois](https://jobs.smartrecruiters.com/abbvie/3743990017210730)**
+   - Location: Martillac, Nouvelle-Aquitaine, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: essais; priority company; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+62. **51/100 - Expleo - [Stage – Ingénieur en analyse mécanique H/F](https://iacfgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Expleo/job/603)**
+   - Location: 06400, Cannes, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures, essais; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+63. **51/100 - GHD - [Engineering Intern - Mechanical](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28956)**
+   - Location: Chester, Cheshire, United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures, essais; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+64. **51/100 - Bosch Group - [Academic Internship in Industrial Engineering and Management (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160893632)**
+   - Location: Braga, Braga, pt | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., industrialisation; priority company
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+65. **51/100 - Bosch Group - [Academic Internship in Management systems or Computing (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160895139)**
+   - Location: Braga, Braga, pt | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., industrialisation; priority company
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+66. **51/100 - NOV - [Intern / Graduate](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/45204)**
+   - Location: Schiedam, Zuid-Holland, Netherlands | Language: en | Type: Stage (PDM possible: confirm with EPFL) | Source: ATS dataset / oracle
+   - Why: design mec., structures; priority company; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+67. **51/100 - Ingérop - [STAGE DE FIN D'ÉTUDES - Comportement au séisme d'un écran de soutènement - Évaluation des poussées/butées dynamique d'un sol multicouche et réponse structurelle (F/H)](https://jobs.smartrecruiters.com/Ingrop/744000153222859)**
+   - Location: Rueil-Malmaison, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+68. **51/100 - ALTEN - [Stage Innovation : Ingénieur Véhicule Autonome / Validation](https://jobs.smartrecruiters.com/alten/744000151644458)**
+   - Location: Sèvres, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+69. **51/100 - UL Solutions - [Mechanical Laboratory Intern](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/9660)**
+   - Location: Cabiate, Como, Italy; Italy | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., integration, essais; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+70. **51/100 - SBM Offshore Group - [Internship - Mechanical Equipment Engineer](https://careers.sbmoffshore.com/job/Monaco-Internship-Mechanical-Equipment-Engineer/1377165357/)**
+   - Location: Monaco, MC | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., essais; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+71. **50/100 - The HEINEKEN Company - [Internship - Robotics Connected Brewery](https://nl.indeed.com/viewjob?jk=d858a99861760335)**
+   - Location: Not provided | Language: en | Type: Stage (PDM not confirmed) | Source: JobSpy / indeed
+   - Why: design mec., integration, structures, industrie; ~6 months
+   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+72. **50/100 - Bosch Group - [Extracurricular Internship: EMC Test engineer (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000167698280)**
+   - Location: Aveiro, pt | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais, industrialisation; priority company
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+73. **50/100 - Honeywell - [Mechanical Engineering Intern (m/f/d)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163336)**
+   - Location: Leicestershire, United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
    - Why: design mec., essais, industrialisation; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-126. **39/100 - Snowflake - [Software Engineer Intern - Berlin (2027)](https://jobs.ashbyhq.com/snowflake/ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8)**
-   - Location: DE-Berlin-Trion Building | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais; ~6 months
+74. **50/100 - RTE - [Stage - Prévision des programmes de production par simulation de marché (horizon S-1 à J-2) F/H](https://jobs.smartrecruiters.com/RTE1/744000165941085)**
+   - Location: Paris, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, thermique; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-127. **39/100 - Workwize - [Intern Product Engineer](https://job-boards.eu.greenhouse.io/workwize/jobs/4958238101)**
-   - Location: Amsterdam | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: structures, essais; ~6 months
+75. **50/100 - Bosch Group - [Extracurricular Internship: Eletronics Reliability Testing (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000164790809)**
+   - Location: Aveiro, pt | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais, industrialisation; priority company
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-128. **39/100 - Intelligent Technical Solutions - [Service Coordinator (International)](https://job-boards.greenhouse.io/its/jobs/7513661003)**
-   - Location: International | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: structures, essais; ~6 months
+76. **50/100 - ASSYSTEM - [Ingénieur Génie Civil – Steel Concrete Structure - STAGE - H/F](https://jobs.smartrecruiters.com/assystem/744000164315508)**
+   - Location: Lyon, Auvergne-Rhône-Alpes, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, thermique; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+77. **50/100 - Bosch Group - [Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion](https://jobs.smartrecruiters.com/BoschGroup/744000163872029)**
+   - Location: Bühl, BW, de | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, industrialisation; priority company; ~6 months
+   - Check: Several possible countries: confirm a European work location; Check nationality / security / export-control eligibility; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+78. **50/100 - Artelia - [Stage de fin d’études R&D - Construction durable : appliquée à la réglementation environnementale RE2020 et à la simulation énergétique](https://jobs.smartrecruiters.com/Artelia/744000163475039)**
+   - Location: Limonest, Auvergne-Rhône-Alpes, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, thermique
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+79. **50/100 - VDL Groep - [Internship Mechanical Engineering: Short Stroke Piezo](https://nl.indeed.com/viewjob?jk=33f87c5ff472d0c6)**
+   - Location: Not provided | Language: en | Type: Stage (PDM not confirmed) | Source: JobSpy / indeed
+   - Why: design mec., integration, structures, essais
    - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-129. **39/100 - Fairmat - [Stagiaire ingénieur R&D Materials (H/F)](https://jobs.lever.co/Fairmat/bf62f7dd-b4fb-4bb7-b7d4-8fee2a12a81f)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., thermique, materiaux; preferred location
+80. **50/100 - Egis Group - [Stagiaire Ingénieur Intégration et Validation ATM H/F](https://jobs.smartrecruiters.com/EgisGroup/744000161335144)**
+   - Location: Toulouse, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: essais, industrie; ~6 months; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-130. **39/100 - Palantir Technologies - [Software Engineer, Internship](https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602)**
-   - Location: London, United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: integration, structures, industrie; preferred location
+81. **50/100 - Hermès - [STAGE - Assistant Ingénieur Chef de Projet Nouveauté Accessoires de Mode  (H/F)](https://fa-eoic-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/24691)**
+   - Location: PANTIN, Île-de-France, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures, essais, industrialisation; ~6 months; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-131. **38/100 - The Exploration Company - [Intern- GNC](https://jobs.ashbyhq.com/the-exploration-company/f2896f11-11f5-4e70-95bf-ec991672bd66)**
-   - Location: Munich, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais, industrie; preferred location
+82. **50/100 - Sopra Steria - [Stage - Ingénieur(e) en Développement d’Agents IA pour la Création Industrialisée d’IHM - Spatial - Toulouse](https://jobs.smartrecruiters.com/SopraSteria1/744000158218769)**
+   - Location: Toulouse, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, industrialisation; ~6 months; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-132. **38/100 - Hunter Douglas - Talent Programs - [Digital R&D Intern - February 2027](https://job-boards.greenhouse.io/talentprograms/jobs/8159565003)**
-   - Location: Rotterdam, NL | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
+83. **50/100 - Michael Baker International - [Mechanical Engineering Intern](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309935)**
+   - Location: Baltimore, MD, United States | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., essais, industrie; preferred location
+   - Check: Several possible countries: confirm a European work location; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+84. **50/100 - Sopra Steria - [Stage – Modélisation et Simulation des Systèmes Aéronautique - Aeroline - Toulouse](https://jobs.smartrecruiters.com/SopraSteria1/744000150637480)**
+   - Location: Colomiers, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration, structures, essais
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+85. **50/100 - TE Connectivity - [Stage Ingénieur Laboratoire d'analyse](https://careers.te.com/job/TOULOUSE-Stage-Ing%C3%A9nieur-Laboratoire-d'analyse-31-31027/1457488400/)**
+   - Location: TOULOUSE, 31, FR, 31027 | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., integration, essais, materiaux; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+86. **50/100 - Rolex - [Stage : Valider la disponibilité des livrables d'industrialisation](https://www.carrieres-rolex.com/Rolex/job/Bienne-Stage-Valider-la-disponibilit%C3%A9-des-livrables-d'industrialisation-Bien/1458321274/)**
+   - Location: Bienne, Bienne, CH | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., essais, industrialisation; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+87. **50/100 - Voith GmbH - [Intern Material Testing (Salzgitter, Niedersachsen (DE))](https://jobs.voith.com/job/Salzgitter%2C-Niedersachsen-%28DE%29-Intern-Material-Testing/1391789533/)**
+   - Location: Salzgitter, Niedersachsen (DE) | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., essais, materiaux; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+88. **50/100 - Tenaris - [Stage /Tesi - Development of an industrial Cooling System for Hot-Rolled seamless Mechanical Pipes](https://recruitment.tenaris.com/job/Dalmine-Stage-Tesi-Development-of-an-industrial-Cooling-System-for-Hot-Rolled-seamless-Mechanical-Pipes-Lomb/1455186800/)**
+   - Location: Dalmine, Lombardy, Italy | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., industrialisation, materiaux; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+89. **50/100 - John Deere - [Stagiaire Ingénieur Industrialisation (F/H)](https://jobs.deere.com/eightfold/job/FLEURY-LES-AUBRAIS-CEDEX-Stagiaire-Ing%C3%A9nieur-Industrialisation-%28FH%29-Loir-45401/1453755200/)**
+   - Location: FLEURY LES AUBRAIS CEDEX, Loiret, FR, 45401 | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., essais, industrialisation; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+90. **49/100 - RTE - [Stage PFE - Ingénieur IT - Optimisation IA F/H](https://jobs.smartrecruiters.com/RTE1/744000167883798)**
+   - Location: Lyon, Auvergne-Rhône-Alpes, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+91. **49/100 - AbbVie - [Stagiaire USP - Stage en Bioproduction 6 mois](https://jobs.smartrecruiters.com/abbvie/3743990017502655)**
+   - Location: Bordeaux, Nouvelle-Aquitaine, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais; priority company; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+92. **49/100 - AbbVie - [Stagiaire USP - Stage en Bioproduction 6 mois](https://jobs.smartrecruiters.com/abbvie/3743990017502590)**
+   - Location: Martillac, Nouvelle-Aquitaine, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais; priority company; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+93. **49/100 - Emerson - [Internship: High-Performance Data Movement for 6G Wireless Systems](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014823)**
+   - Location: DRESDEN, SACHSEN, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures, essais; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+94. **49/100 - Bosch Group - [Internship in Industrial Engineering & Logistics](https://jobs.smartrecruiters.com/BoschGroup/744000162250009)**
+   - Location: Tranås, Jönköpings län, se | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., industrialisation; priority company; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+95. **49/100 - Socomec - [Stage ingénieur toolbox de prédimensionnement module de puissance F/H/X](https://iahxgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/284)**
+   - Location: Benfeld, Grand Est, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures, thermique; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+96. **49/100 - Sopra Steria - [Stage - Développeur(se) Java R&D pour un Centre de Mission - Spatial - Toulouse](https://jobs.smartrecruiters.com/SopraSteria1/744000152407215)**
+   - Location: Toulouse, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+97. **49/100 - ASSYSTEM - [Ingénieur Génie Civil – Dynamique Rapide – Impact Avion Stage - H/F](https://jobs.smartrecruiters.com/assystem/744000148961809)**
+   - Location: Lyon, Auvergne-Rhône-Alpes, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+98. **49/100 - Bosch Group - [Internship – International Production Planning REF295427G](https://jobs.smartrecruiters.com/BoschGroup/744000146902159)**
+   - Location: Solothurn/Zuchwil, SO, ch | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., industrialisation; priority company; ~6 months
+   - Check: Several possible countries: confirm a European work location; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+99. **49/100 - Ingérop - [STAGE - INGENIEUR STRUCTURE R&D (F/H)](https://jobs.smartrecruiters.com/Ingrop/744000032609193)**
+   - Location: Rueil-Malmaison, Île-de-France, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, materiaux; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+100. **49/100 - Bosch Group - [Stagiaire Ingénieur, Développement Software](https://jobs.smartrecruiters.com/BoschGroup/743999716387177)**
+   - Location: Vénissieux, Auvergne-Rhône-Alpes, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais; priority company; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+101. **49/100 - CMI - [ARQUUS - Stage Ingénieur  Bac +5](https://careers.johncockerill.com/job/Versailles-ARQUUS-Stage-Ing%C3%A9nieur-Bac-%2B5/1459755833/)**
+   - Location: Versailles, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., integration, essais; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+102. **49/100 - CMI - [ARQUUS - Stage bac+5 - Etude Microstructure mécanismes endommagement des aciers à blindage (H/F)](https://careers.johncockerill.com/job/Versailles-ARQUUS-Stage-bac%2B5-Etude-Microstructure-m%C3%A9canismes-endommagement-des-aciers-%C3%A0-blindage-%28HF%29/1455284433/)**
+   - Location: Versailles, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, materiaux; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+103. **49/100 - Canon Production Printing - [Bsc: Internship Mechanical Engineering - Development of a tensioning mechanism and calculation model](https://jobs.cpp.canon/job/DefaultSFJobLocation-Bsc-Internship-Mechanical-Engineering-%C2%A0Development-of-a-tensioning-mechanism-and-calculation-model/1466013833/)**
+   - Location: DefaultSFJobLocation, DefaultSFJobLocation | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., integration, essais, industrialisation
+   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+104. **48/100 - Bosch Group - [Academic Internship in Industrial Engineering/Economics/International Relations (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000168209124)**
+   - Location: Braga, Braga, pt | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec.; priority company
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+105. **48/100 - IRENA Employment - [Intern, Systemic Innovation](https://eexh.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/INT0143)**
+   - Location: Bonn, Germany | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: integration, structures, industrie; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+106. **48/100 - Expleo - [Stage - Ingénieur Matériaux & Procédés Aéronautique H/F](https://iacfgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Expleo/job/1031)**
+   - Location: 31000, Toulouse, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures, essais, industrialisation; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+107. **48/100 - Ingérop - [STAGE - CARACTERISATION DES MATERIAUX EXCAVES AU  TUNNELIER AVEC L’OBJECTIF DE REEMPLOI BAS CARBONE  EN TERRASSEMENT](https://jobs.smartrecruiters.com/Ingrop/744000153221850)**
+   - Location: Rueil-Malmaison, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, materiaux; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+108. **48/100 - Bosch Group - [Working Student Mechanical Field](https://jobs.smartrecruiters.com/BoschGroup/744000143555199)**
+   - Location: Blaj, Alba, ro | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec.; priority company
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+109. **48/100 - FORVIA Faurecia - [STAGIAIRE INGENIEUR(E) METHODOLOGIES SIMULATION MECANISMES ET IA H/F](https://careers.faurecia.com/job/CALIGNY-R&D-STAGIAIRE-INGENIEUR%28E%29-METHODOLOGIES-SIMULATION-MECANISMES-ET-IA-HF/1378271257/)**
+   - Location: CALIGNY R&D, FR | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, essais, materiaux
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+110. **48/100 - Fritz Egger GmbH & Co. OG - [Stagiaire Ingénieur maintenance mécanique H/F](https://careers.egger.com/job/Rambervillers-Stagiaire-Ing%C3%A9nieur-maintenance-m%C3%A9canique-HF/1374171755/)**
+   - Location: Rambervillers, FR | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec.; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+111. **48/100 - Aptar Group - [Stage Ingénieur Matériaux - Qualification de matériaux de substitution  pour une application valve](https://jobs.aptar.com/job/Le-Vaudreuil-Stage-Ing%C3%A9nieur-Mat%C3%A9riaux-Qualification-de-mat%C3%A9riaux-de-substitution-pour-une-application-valve-27-27100/1455871733/)**
+   - Location: Le Vaudreuil, 27, FR, 27100 | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., essais, thermique, materiaux
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+112. **47/100 - Bosch Group - [Extracurricular Internship: Industrialization Project Management (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000168509770)**
+   - Location: Aveiro, pt | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., industrialisation; priority company
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+113. **47/100 - Sopra Steria - [Stage - Développement d’agents IA pour la Vérification et Validation de logiciels critiques - Industrie - Toulouse](https://jobs.smartrecruiters.com/SopraSteria1/744000168486579)**
+   - Location: Toulouse, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+114. **47/100 - Angelini Pharma Spa - [Quality Validation & Change Intern](https://jobs.smartrecruiters.com/AngeliniPharmaSpa/744000168193535)**
+   - Location: Ancona, Marche, it | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+115. **47/100 - Continental Group Sector ContiTech - [(Mandatory-)Internship Projectmanagement Tech Center Hydrogen Technologies - REF3676U](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000167374269)**
+   - Location: Hamburg, Hamburg, de | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais, industrie; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+116. **47/100 - Technip Energies - [Stage -Ingénieur.e Calcul Structure - Création d'un guide d’étude pour la justification des structures dans le cadre des modifications en cours de Projet-F/H](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16602)**
+   - Location: Nanterre, 92-Hauts-de-Seine, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., industrie; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+117. **47/100 - TechnicAtome - [Stagiaire ingénieur - Etudes en instrumentation et capteurs F/H](https://jobs.smartrecruiters.com/TechnicAtome/744000165921830)**
+   - Location: Aix-en-Provence, Provence-Alpes-Côte d'Azur, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+118. **47/100 - Bosch Group - [eAxle System Validation Trainee](https://jobs.smartrecruiters.com/BoschGroup/744000164496469)**
+   - Location: Budapest, hu | Language: hu | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais; priority company
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+119. **47/100 - Honeywell - [Manufacturing Engineering Intern (m/f/d)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158935)**
+   - Location: Southend-On-Sea, Essex, United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., integration, industrialisation; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+120. **47/100 - Lesaffre - [Stage Qualification composé agro-alimentaire (6 mois)](https://jobs.smartrecruiters.com/Lesaffre/744000160257549)**
+   - Location: Marcq-en-Barœul, Hauts-de-France, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: essais; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+121. **47/100 - John Deere - [Stage méthodes industrialisation projet usinage](https://jobs.deere.com/eightfold/job/FLEURY-LES-AUBRAIS-CEDEX-Stage-m%C3%A9thodes-industrialisation-projet-usinage-Loir-45401/1459472900/)**
+   - Location: FLEURY LES AUBRAIS CEDEX, Loiret, FR, 45401 | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., industrialisation; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+122. **46/100 - GTT - [Stagiaire Ingénieur en architecture navale - Etude conceptuelle pour un méthanier à propulsion nucléaire - 4 à 6 mois F/H](https://jobs.smartrecruiters.com/GTT/744000167834649)**
+   - Location: Saint-Rémy-lès-Chevreuse, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., thermique; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+123. **46/100 - RTE - [Stage PFE Chargé d'études R&D - Modélisation de process F/H](https://jobs.smartrecruiters.com/RTE1/744000167720269)**
+   - Location: Paris La Défense, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+124. **46/100 - Hôpitaux Universitaires de Genève - [Stage Master - Conception d'un système de contrôle des routines et de pilotage visuel de la prévention - 80% à 100%](https://jobs.smartrecruiters.com/HUG/744000167620949)**
+   - Location: Genève, GE, ch | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+125. **46/100 - FIR e. V. an der RWTH Aachen - [Masters Thesis: Structured Project Management for ERP-Projects](https://jobs.smartrecruiters.com/FIREVAnDerRWTHAachen/744000167204565)**
+   - Location: Aachen, NRW, de | Language: en | Type: Master thesis / PDM | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration, industrialisation; explicit Master thesis
+   - Check: Confirm the opening on the employer's site
+
+126. **46/100 - Hôpitaux Universitaires de Genève - [Stage de Master - Contribution à la conception et à la mise en place d'une GED SharePoint - 80%](https://jobs.smartrecruiters.com/HUG/744000166940617)**
+   - Location: Genève, GE, ch | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+127. **46/100 - GTT - [Stagiaire Ingénieur Matériaux et Procédés - Approche réglementaire - 4 à 6 mois F/H](https://jobs.smartrecruiters.com/GTT/744000166502979)**
+   - Location: Saint-Rémy-lès-Chevreuse, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: structures, essais, materiaux; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+128. **46/100 - ALTEN - [Stage Innovation : Ingénieur Computer Vision / Deep Learning](https://jobs.smartrecruiters.com/alten/744000165936988)**
+   - Location: Toulouse, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+129. **46/100 - Lesaffre - [STAGE ASSISTANT(E) GRAPHISTE - 3 à 6 MOIS (H/F)](https://jobs.smartrecruiters.com/Lesaffre/744000165772899)**
+   - Location: Marcq-en-Barœul, Hauts-de-France, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+130. **46/100 - Artelia - [Stage de fin d'études - Ingénieur / Ingénieure modélisation en mécanique des fluides](https://jobs.smartrecruiters.com/Artelia/744000163150275)**
+   - Location: Poitiers, Nouvelle-Aquitaine, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, thermique
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+131. **46/100 - Natixis - [Internship - 6 months - SECM Structuring - F/M](https://ekez.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22434)**
+   - Location: Paris, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+132. **46/100 - Technip Energies - [Stage -Ingénieur électrique - Développement de notes de calculs standards pour le département électricité F/H](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16396)**
+   - Location: Nanterre, 92-Hauts-de-Seine, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: essais, industrie, thermique; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+133. **46/100 - Sopra Steria - [Stage - Ingénieur(e) Développement d’Applications pour la Surveillance de l’Espace - Spatial - Toulouse](https://jobs.smartrecruiters.com/SopraSteria1/744000157458269)**
+   - Location: Toulouse, Occitanie, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+134. **46/100 - Socomec - [Stage ingénieur supply chain F/H/X](https://iahxgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1001/job/304)**
+   - Location: Benfeld, Grand Est, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: design mec., structures; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+135. **46/100 - Artelia - [Stage PFE Ingénieur / Ingénieure Mécanique Janvier 2027](https://jobs.smartrecruiters.com/Artelia/744000154014770)**
+   - Location: Châtellerault, Nouvelle-Aquitaine, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+136. **46/100 - Picnic - [Intern - Business Analyst](https://nl.indeed.com/viewjob?jk=1b687f47a480c53b)**
+   - Location: Not provided | Language: en | Type: Stage (PDM possible: confirm with EPFL) | Source: JobSpy / indeed
+   - Why: design mec., industrialisation, industrie; ~6 months
+   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+137. **46/100 - Services Industriels de Genève - [Stage passerelle en mécanique](https://jobs.sig-ge.ch/job/Stage-passerelle-en-m%C3%A9canique/1466288033/)**
+   - Location: CH | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., structures, thermique
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+138. **46/100 - SICK - [Mandatory Internship: Validation of 2D/3D safety sensors (Waldkirch (near Freiburg), Waldkirch (near Freiburg), Waldkirch (near Freiburg), Waldkirch )](https://jobs.sick.com/job/Waldkirch-%28near-Freiburg%29-Mandatory-Internship-Validation-of-2D3D-safety-sensors-Wald-Waldkirch/1456455533/)**
+   - Location: Waldkirch (near Freiburg), Waldkirch (near Freiburg), Waldkirch (near Freiburg), Waldkirch | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: integration, essais; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+139. **46/100 - SBM Offshore Group - [Intern Structural Engineer - Automated 3D Modelling and Engineering Data Extraction](https://careers.sbmoffshore.com/job/Monaco-Intern-Structural-Engineer-Automated-3D-Modelling-and-Engineering-Data-Extraction/1374965657/)**
+   - Location: Monaco, MC | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: structures; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+140. **46/100 - Groupe Bel - [Internship - Development of Data Processing Methods for Structural and Microstructural Analysis (M/F](https://jobs.groupe-bel.com/job/Vendome-Internship-Development-of-Data-Processing-Methods-for-Structural-and-Microstructural-Analysis-%28MF-41100/1462457833/)**
+   - Location: Vendome, FR, 41100 | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: structures; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+141. **46/100 - Deutsches Zentrum für Luft- und Raumfahrt - [Intern (m/f/d) - Development of a Test Rig for Cryogenic Testing (Braunschweig)](https://jobs.dlr.de/job/Braunschweig-Intern-%28mfd%29-Development-of-a-Test-Rig-for-Cryogenic-Testing/1461218333/)**
+   - Location: Braunschweig | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / successfactors
+   - Why: design mec., integration, essais, industrialisation
+   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+142. **45/100 - Phoenix OCP - [Stage 6 mois - Chargé(e) Qualité, Qualification & Validation (H/F)](https://jobs.smartrecruiters.com/PhoenixOCP/744000168464842)**
+   - Location: Saint-Ouen-sur-Seine, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: essais, thermique; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+143. **45/100 - Sopra Steria - [Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis](https://jobs.smartrecruiters.com/SopraSteria1/744000167884187)**
+   - Location: Le Plessis-Robinson, IDF, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., structures, essais, industrie
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+144. **45/100 - Hutchinson - [STAGIAIRE INGENIEUR SIMULATION NUMERIQUE](https://fa-eocc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1007/job/9163)**
+   - Location: Châlette-sur-Loing, France | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: structures, essais; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+145. **45/100 - Lesaffre - [Stage : Assistant Qualité (H/F) - 4 à 6 mois](https://jobs.smartrecruiters.com/Lesaffre/744000167273175)**
+   - Location: Marcq-en-Barœul, Hauts-de-France, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais; ~6 months; preferred location
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+146. **45/100 - Salomon - [STAGE - Ingénieur Qualité Produit Footwear M/F/X, puis VIE 2 ans](https://jobs.smartrecruiters.com/Salomon/744000166709729)**
+   - Location: Annecy, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais, industrialisation, materiaux; ~6 months
+   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
+
+147. **45/100 - Red Bull - [Internship Manufacturing](https://jobs.smartrecruiters.com/RedBull/744000165742979)**
+   - Location: Elsbethen, Salzburg, at | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
    - Why: essais, industrialisation; ~6 months
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-133. **38/100 - Helsing - [AI Research Intern (PhD) – 3D Computer Vision](https://helsing.ai/jobs/4941957101?gh_jid=4941957101)**
-   - Location: Barcelona; Berlin; London; Munich; Paris | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: structures, essais, industrie; preferred location
+148. **45/100 - Mapei - [Internal Technical Advisor – Structural Waterproofing](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5399)**
+   - Location: Bilston, West Midlands, United Kingdom | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / oracle
+   - Why: structures, essais; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-134. **38/100 - Sereact - [Internship Teleoperation & Data Labeling](https://jobs.ashbyhq.com/sereact/6cdac4ee-0bbb-44f5-a846-c0dbe1ce345a)**
-   - Location: Stuttgart Schockenriedstr. 17 | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: essais, industrie; ~6 months
+149. **45/100 - Aumovio - [Internship – Manufacturing Technologies](https://jobs.smartrecruiters.com/aumovio/744000164329110)**
+   - Location: Regensburg, BY, de | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., integration, essais, industrialisation
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-135. **38/100 - Dexmate - [Research Intern, PhD (AI, Robotics)](https://jobs.ashbyhq.com/dexmate/9361af41-d1e4-4b27-be37-683685bf48dc)**
-   - Location: Fremont Office | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., essais, industrie
-   - Check: Location not identified: confirm the position is based in Europe; Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-136. **37/100 - Sereact - [R&D Intern – Humanoid Robotics & Physical AI](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8)**
-   - Location: Stuttgart Schockenriedstr. 17 | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: structures, essais, industrie
+150. **45/100 - SOCOTEC - [Stage Ingénieur Bâtiment - Diagnostics techniques et Pathologies du bâtiment](https://jobs.smartrecruiters.com/Socotec/744000164261619)**
+   - Location: LESQUIN, Hauts-de-France, fr | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / smartrecruiters
+   - Why: design mec., essais; ~6 months; preferred location
    - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
 
-137. **37/100 - Arago - [Software Engineer Intern](https://jobs.ashbyhq.com/arago/6b00541c-fdf2-4bfd-be7a-4ee74cc100c2)**
-   - Location: Paris Office | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec., structures; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-138. **37/100 - Theodo - [Responsable de la communication interne - CDI Paris - Theodo](https://jobs.lever.co/theodo/a20c1ea6-cb7a-4164-b63e-6513aa44996c)**
-   - Location: Paris | Language: fr | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec., structures; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-139. **37/100 - IVC - [Veterinary Internship - Equine](https://jobs.eu.lever.co/ivcevidensia/c5151011-b748-4afa-a38c-439f578149e3)**
-   - Location: Lichfield, Staffordshire, England | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-140. **37/100 - SEB - [SEB Tech Trainee Programme 2027-28: Site Reliability Engineer – Data & AI Platform - SEB, Stockholm](https://jobs.eu.lever.co/seb/bf64cf3c-e578-4465-b933-7f077010da26)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-141. **37/100 - SEB - [SEB Tech Trainee Programme 2027-28: Cloud Data Engineer - SEB, Stockholm](https://jobs.eu.lever.co/seb/ae73492a-ff68-43cf-8f29-8088527446f2)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-142. **37/100 - SEB - [SEB Tech Trainee Programme 2027-28: AI Engineer with passion of AIOps - SEB, Stockholm](https://jobs.eu.lever.co/seb/14a58170-781b-4a67-921a-fb45f596a288)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-143. **37/100 - SEB - [SEB Tech Trainee Programme 2027-28: Solution Developer - Payments - SEB, Stockholm](https://jobs.eu.lever.co/seb/9e121e6f-9ffd-447c-a6ba-636666d46e0d)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-144. **37/100 - SEB - [SEB Tech Trainee Programme 2027-28: AI Research Analyst - SEB, Stockholm](https://jobs.eu.lever.co/seb/6bb6f12e-d9ef-4a9b-9806-2cde4fee402d)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-145. **37/100 - SEB - [SEB Tech Trainee Programme 2027-28: Solution Developer - IT Asset Management - SEB, Stockholm](https://jobs.eu.lever.co/seb/ea7f2bc9-8ce0-4922-8faf-b41cf4b1be83)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-146. **37/100 - SEB - [SEB Tech Trainee Programme 2027-28: Junior Cloud Platform Engineer - SEB, Stockholm](https://jobs.eu.lever.co/seb/45249e94-5b38-43f2-8e01-9a3487c8ee67)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-147. **37/100 - SEB - [SEB Tech Trainee Programme 2027-28: Platform Engineer – AI - SEB, Stockholm](https://jobs.eu.lever.co/seb/990ff670-a7b8-4fba-99eb-9e3a2017de1f)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-148. **37/100 - Andercore - [Forward Deployed Intern](https://jobs.ashbyhq.com/andercore/1c400aca-d835-49f7-b11c-643b829d8b03)**
-   - Location: Berlin | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / ashby
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-149. **37/100 - SEB - [SEB Tech Trainee Programme 2027-28: Full stack developer - SEB, Stockholm](https://jobs.eu.lever.co/seb/1039d993-9555-4441-b58d-3f062e19fce9)**
-   - Location: Stockholm | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / lever
-   - Why: design mec.; ~6 months
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-150. **37/100 - Picnic - [Industrial Product Design Intern](https://jobs.picnic.app/nl/vacancies?gh_jid=8164047)**
-   - Location: Amsterdam, North Holland, Netherlands | Language: en | Type: Stage (PDM not confirmed) | Source: ATS dataset / greenhouse
-   - Why: design mec., structures; preferred location
-   - Check: Confirm the opening on the employer's site; EPFL thesis eligibility not confirmed
-
-... and 137 more offers in data/jobs.csv
+... and 512 more offers in data/jobs.csv
