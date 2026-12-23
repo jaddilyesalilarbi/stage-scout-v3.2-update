@@ -211611,8 +211611,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "b9486e768d3262c0b2",
-      "input_hash": "e8b5f6e749f1e00c3de952d42086fd41c5b65819c72e6cbc82fe3ae034a59d38",
-      "assessed_at": "2026-12-15T03:55:15.351675+00:00"
+      "input_hash": "04ade7ae6ae166b8dffcb3d48db5ec87df41b4f2e84b8992674b7318ef9b5c7d",
+      "assessed_at": "2026-12-23T15:02:07.651049+00:00"
     },
     "1883c1864032b4ebc7": {
       "rules_version": "missions-v1",
@@ -366304,15 +366304,15 @@
           "status": "compatible",
           "value": "6 mois",
           "evidence": [
-            "Un stage de 6 mois à partir de janvier 2025, rémunéré selon la législation en vigueur."
+            "Un stage de 6 mois à partir de janvier 2027, rémunéré selon la législation en vigueur."
           ],
           "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
         },
         "start_date": {
           "status": "unknown",
-          "value": "Un stage de 6 mois à partir de janvier 2025, rémunéré selon la législation en vigueur.",
+          "value": "Un stage de 6 mois à partir de janvier 2027, rémunéré selon la législation en vigueur.",
           "evidence": [
-            "Un stage de 6 mois à partir de janvier 2025, rémunéré selon la législation en vigueur."
+            "Un stage de 6 mois à partir de janvier 2027, rémunéré selon la législation en vigueur."
           ],
           "reason": "Début publié ; disponibilité du candidat à confirmer."
         },
@@ -366348,8 +366348,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "d9c14c1b0ff8cd1705",
-      "input_hash": "322507423394a099ea6da6c1fc5ce88c600560c6154e36f0cd313f94cdcf19b2",
-      "assessed_at": "2026-12-17T14:32:13.686304+00:00"
+      "input_hash": "e423e4690bf9ab07210ff5abbea265e639d47a08744cf1851668075d2f3d7b09",
+      "assessed_at": "2026-12-23T15:02:07.510505+00:00"
     },
     "2240ffe70d7df66281": {
       "rules_version": "missions-v1",
@@ -379160,9 +379160,8 @@
         "Accord académique EPFL et encadrement du PDM à confirmer.",
         "Durée : Durée structurée publiée ; comparaison à confirmer.",
         "Date de début : Information non précisée dans l'offre.",
-        "Langues : Information non précisée dans l'offre.",
-        "Formation : Information non précisée dans l'offre.",
-        "Éligibilité : Information non précisée dans l'offre."
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Éligibilité : Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
       ],
       "technical_categories": [
         "R&D / Product Development",
@@ -379172,19 +379171,19 @@
       ],
       "technical_score": 30,
       "technical_reasons": [
-        "Mission à pertinence mécanique limitée : You’ll also build the AI-powered systems that keep telling that story at scale.",
-        "Mission à pertinence mécanique limitée : You define the narrative, build the AI-powered systems that produce it, and see the results in the numbers.",
-        "Mission à pertinence mécanique limitée : Build content systems.** Design AI-powered pipelines (workflows, automations, prompt libraries) that turn recurring content into a machine that runs on its own."
+        "Mission à pertinence mécanique limitée : Then you build the AI systems that keep that story going at scale.",
+        "Mission à pertinence mécanique limitée : At **Homa**, we’re building games for billions of people to play, love, and come back to for years.",
+        "Mission à pertinence mécanique limitée : We want to create games that become part of people’s lives, and we’re building the technology and teams to make it happen."
       ],
       "mission_evidence": [
         "At **Homa**, we’re building games for billions of people to play, love, and come back to for years.",
         "We want to create games that become part of people’s lives, and we’re building the technology and teams to make it happen.",
         "It combines market insights, data, and AI to help us understand what players want, build better games, and find global hits faster.",
         "If that’s you, you’ll have the autonomy and support to make a real impact.",
-        "You’ll also build the AI-powered systems that keep telling that story at scale.",
-        "You define the narrative, build the AI-powered systems that produce it, and see the results in the numbers.",
-        "Fast-track your career.** You'll work where storytelling and generative AI meet, testing formats most content teams haven't tried yet.",
-        "Six months at Homa are worth years elsewhere, and our best-performing interns can be offered a full-time role at the end of the internship."
+        "Then you build the AI systems that keep that story going at scale.",
+        "You finish with AI-powered systems that keep our story running.",
+        "A launchpad for your career.** You work where storytelling and generative AI meet, testing formats most teams haven't tried.",
+        "Optimize.** Make sure Homa shows up where people look for us, including in AI search results."
       ],
       "constraints": {
         "duration": {
@@ -379203,9 +379202,11 @@
         },
         "languages": {
           "status": "unknown",
-          "value": "",
-          "evidence": [],
-          "reason": "Information non précisée dans l'offre."
+          "value": "en",
+          "evidence": [
+            "Sharp, concise writing in fluent English: you explain a complex strategy in a few sentences, to any audience."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
         },
         "location": {
           "status": "compatible",
@@ -379216,23 +379217,27 @@
           "reason": "Localisation en Europe."
         },
         "education": {
-          "status": "unknown",
-          "value": "",
-          "evidence": [],
-          "reason": "Information non précisée dans l'offre."
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "AI mastery.** You use AI every day and can show its impact on your activity: a workflow you automated, a tool you built, or a task you now do in a completely different way."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
         },
         "eligibility": {
           "status": "unknown",
-          "value": "",
-          "evidence": [],
-          "reason": "Information non précisée dans l'offre."
+          "value": "Availability for a full-time, 6-month internship with a convention de stage (internship agreement) from your school.",
+          "evidence": [
+            "Availability for a full-time, 6-month internship with a convention de stage (internship agreement) from your school."
+          ],
+          "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
         }
       },
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "c2e6deef9a8adce711",
-      "input_hash": "3ffd6851722a852b1175923766f7217447484d6fd7bf60ed2a4c3f8029da9401",
-      "assessed_at": "2026-12-20T13:38:33.629662+00:00"
+      "input_hash": "668d45b8927b233d4abf6a6e481964e9846ce0269b025c539ba118da6f6feba9",
+      "assessed_at": "2026-12-23T15:02:07.594775+00:00"
     },
     "a70a067e88c74836f9": {
       "rules_version": "missions-v1",
@@ -379580,8 +379585,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "c3c5d37eb7ee34348b",
-      "input_hash": "d0f1b451d83329028fde60c050acf5788a8bc1833cf21ac3e0f97d3a2a4d8960",
-      "assessed_at": "2026-12-20T13:38:33.896274+00:00"
+      "input_hash": "5507e75703145e93fcec2f0c796a278b8ef83ee403fb188886f4288c84ed5daf",
+      "assessed_at": "2026-12-23T15:02:07.734318+00:00"
     },
     "6a0b97ac8ba6d1df47": {
       "rules_version": "missions-v1",
@@ -388329,6 +388334,2989 @@
       "id": "d0197906ddcdd80f66",
       "input_hash": "a35bf3e36e9440033c306e6ee86a849c0d0d397f4980b7eb2f6922944c947a2d",
       "assessed_at": "2026-12-22T15:11:36.924976+00:00"
+    },
+    "397660fcdfeb13b251": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Robotics / Mechatronics",
+        "Materials / Processes"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : Electrical/Electronic and Mechanical Development:** Support the design, development, and testing of avionics hardware",
+        "Mission technique mécanique : Prototyping and Testing:** Design and validate prototype hardware, including 3D-printed parts, machined components, and prototype circuits",
+        "Mission technique mécanique : Systems Design:** Contribute to the design of electrical wiring harnesses, pneumatic systems, and mechatronic subsystems"
+      ],
+      "mission_evidence": [
+        "We specialize in building small launch vehicles designed to deploy satellites into Low Earth Orbit (LEO) and beyond.",
+        "Together with you, we aim to revolutionize space services and help improve life on Earth.",
+        "Our international and agile team is looking for support from a motivated person as a ..........................................",
+        "Electrical/Electronic and Mechanical Development:** Support the design, development, and testing of avionics hardware",
+        "Prototyping and Testing:** Design and validate prototype hardware, including 3D-printed parts, machined components, and prototype circuits",
+        "Engineering Documentation:** Prepare and maintain technical reports, schematics, and development documentation",
+        "Systems Design:** Contribute to the design of electrical wiring harnesses, pneumatic systems, and mechatronic subsystems",
+        "Lifecycle Management:** Assist in tracking avionics hardware from prototyping through testing to production"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Fluent in English (spoken and written), as all day-to-day activities are conducted in English"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "397660fcdfeb13b251",
+      "input_hash": "3a8acf537bdce8c0d9940dbe960a6df3257c621c5ed619100fd74a335574faef",
+      "assessed_at": "2026-12-23T15:02:07.280148+00:00"
+    },
+    "c4d0e5d5a53d1afd7e": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration"
+      ],
+      "technical_score": 78,
+      "technical_reasons": [
+        "Mission technique mécanique : Contribute to the development of launch systems from concept to manufacturing (end-to-end)",
+        "Mission technique mécanique : Integration, troubleshooting, and commissioning of mechanical, electrical, pneumatic and hydraulic systems (from the office and potentially on-site)",
+        "Mission à pertinence mécanique limitée : Join RFA and help build one of Europe's most efficient launch systems."
+      ],
+      "mission_evidence": [
+        "We specialize in building small launch vehicles designed to deploy satellites into Low Earth Orbit (LEO) and beyond.",
+        "Together with you, we aim to revolutionize space services and help improve life on Earth.",
+        "Do you enjoy working in a dedicated, dynamic, and international environment focused on high-performance engineering solutions in aerospace technology?",
+        "Contribute to the development of launch systems from concept to manufacturing (end-to-end)",
+        "Clearly document work packages and requirements, according to company standards",
+        "Design and analyze major subsystems of the launch site and vehicle interfaces (i.e.",
+        "Integration, troubleshooting, and commissioning of mechanical, electrical, pneumatic and hydraulic systems (from the office and potentially on-site)",
+        "Conduct hands-on testing, gather data, and analyze results"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Fluent in written and spoken English"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently enrolled in a Bachelor's or Master's program in Aerospace, Mechanical, Fluid Engineering, Civil Engineering, or a related field for the duration of the internship"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "c4d0e5d5a53d1afd7e",
+      "input_hash": "179b84c004404138563c715727f92bef95cf3c9df89ae6920c28b5745fcb9011",
+      "assessed_at": "2026-12-23T15:02:07.304168+00:00"
+    },
+    "932f85b045182ef1c5": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Formation : Mention de doctorat sans obligation exclusive établie.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Systems Integration",
+        "Energy / Thermal",
+        "Project Management"
+      ],
+      "technical_score": 82,
+      "technical_reasons": [
+        "Mission technique mécanique : Belief and heatmap modeling: work with priors and heatmaps built from different sources (past observations, models, operator input), and handle differences in resolution, uncertainty and freshness.",
+        "Mission à pertinence mécanique limitée : As an ISR Coverage Research Engineer Intern, you will work on how our autonomous systems decide where to fly and what to observe during surveillance missions.",
+        "Mission à pertinence mécanique limitée : Belief updating: update the map online as the sensor sees (or fails to see) things, and re-plan the pattern accordingly, including how learned beliefs are prioritized against exploration of uncertain areas."
+      ],
+      "mission_evidence": [
+        "As an ISR Coverage Research Engineer Intern, you will work on how our autonomous systems decide where to fly and what to observe during surveillance missions.",
+        "Working alongside our engineers, you will take ownership of a well-defined part of this work and see it through from analysis to a working result.",
+        "Belief and heatmap modeling: work with priors and heatmaps built from different sources (past observations, models, operator input), and handle differences in resolution, uncertainty and freshness.",
+        "Pattern generation: design coverage and search patterns (lawnmower, spiral, frontier-based, information-driven) that weigh high-probability regions without leaving the rest of the area blind.",
+        "Time-optimal planning: formulate and solve the trade-off between detection probability and mission time, under constraints such as endurance, sensor footprint, kinematics, altitude and no-fly or terrain restrictions.",
+        "Belief updating: update the map online as the sensor sees (or fails to see) things, and re-plan the pattern accordingly, including how learned beliefs are prioritized against exploration of uncertain areas.",
+        "Simulation and validation: build scenarios to benchmark planners against standard baselines, and measure detection rate, coverage, revisit time and time to first detection, comparing with flight data where available.",
+        "Analysis: investigate failure cases such as over-trusting a wrong prior, poor coverage of low-belief areas, oscillating re-plans or inefficient transit between zones, then propose and implement fixes."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "incompatible",
+          "value": "de, en, fr",
+          "evidence": [
+            "English required, [French / German] a plus."
+          ],
+          "reason": "Langue explicitement obligatoire exclue par le filtre de recherche configuré ; aucune compétence du candidat n'est supposée."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Lausanne",
+          "evidence": [
+            "Lausanne"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Doctorat mentionné",
+          "evidence": [
+            "or Ph.D."
+          ],
+          "reason": "Mention de doctorat sans obligation exclusive établie."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "incompatible",
+      "needs_human_review": true,
+      "id": "932f85b045182ef1c5",
+      "input_hash": "3ca05b04afd3f2829b6c2c76358661088968f03abe1a8e3a991f8a909400e441",
+      "assessed_at": "2026-12-23T15:02:07.363730+00:00"
+    },
+    "ec23019666e5f8e448": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Formation : Mention de doctorat sans obligation exclusive établie.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Quality",
+        "Project Management"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Simulation and validation: build and extend simulation scenarios to benchmark planners against baselines, and compare results with flight test data.",
+        "Mission à pertinence mécanique limitée : As a Swarm Mission Planning Research Engineer Intern, you will work on how fleets of autonomous drones are planned, guided and coordinated during a mission.",
+        "Mission à pertinence mécanique limitée : You will help improve how tasks are allocated across a swarm, how allocations are revised in real time when conditions change, and how each drone is guided to execute its part safely."
+      ],
+      "mission_evidence": [
+        "As a Swarm Mission Planning Research Engineer Intern, you will work on how fleets of autonomous drones are planned, guided and coordinated during a mission.",
+        "You will help improve how tasks are allocated across a swarm, how allocations are revised in real time when conditions change, and how each drone is guided to execute its part safely.",
+        "Working alongside our engineers, you will take ownership of a well-defined part of this work and see it through from analysis to a working result.",
+        "Dynamic allocation: design and evaluate algorithms that assign tasks and areas to drones across a swarm (auction-based, optimization-based, or learning-based), under constraints such as endurance, payload, timing and communication range.",
+        "Re-planning: make allocations robust to events such as drone loss, degraded links, new tasks or changing threats, and measure how quickly and how well the swarm reconverges on a good plan.",
+        "Guidance: develop and improve trajectory generation and guidance laws for individual drones and groups, including formation keeping, deconfliction, and collision and terrain avoidance.",
+        "Scalability: study how planning quality, compute cost and communication load evolve as the swarm grows from a handful of drones to hundreds, and favor decentralized or hierarchical approaches where they pay off.",
+        "Simulation and validation: build and extend simulation scenarios to benchmark planners against baselines, and compare results with flight test data."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "incompatible",
+          "value": "de, en, fr",
+          "evidence": [
+            "English required, [French / German] a plus."
+          ],
+          "reason": "Langue explicitement obligatoire exclue par le filtre de recherche configuré ; aucune compétence du candidat n'est supposée."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Lausanne",
+          "evidence": [
+            "Lausanne"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Doctorat mentionné",
+          "evidence": [
+            "or Ph.D."
+          ],
+          "reason": "Mention de doctorat sans obligation exclusive établie."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "incompatible",
+      "needs_human_review": true,
+      "id": "ec23019666e5f8e448",
+      "input_hash": "d091012d4a0f2a32fb96da8b1475eba9f4174e9ae93c8ccf0a88f803a0641adc",
+      "assessed_at": "2026-12-23T15:02:07.369409+00:00"
+    },
+    "e68a6e70258bd6828e": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Systems Integration",
+        "Automation / Control"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Le stage couvrira notamment les besoins suivants : Pilotage à distance d’instruments de laboratoire : développement d’une solution permettant de commander des équipements de mesure et de test.",
+        "Mission à pertinence mécanique limitée : Dans le cadre de l’amélioration continue de ses moyens et méthodes de validation, HEMERIA souhaite développer un ensemble d’outils logiciels à destination de ses équipes de tests et d’intégration.",
+        "Mission à pertinence mécanique limitée : L’objectif du stage est de concevoir et de développer des outils permettant d’automatiser certaines tâches de validation, de faciliter l’exploitation des résultats de test et d’améliorer l’efficacité des campagnes de validation des équipements spatiaux."
+      ],
+      "mission_evidence": [
+        "Dans le cadre de l’amélioration continue de ses moyens et méthodes de validation, HEMERIA souhaite développer un ensemble d’outils logiciels à destination de ses équipes de tests et d’intégration.",
+        "L’objectif du stage est de concevoir et de développer des outils permettant d’automatiser certaines tâches de validation, de faciliter l’exploitation des résultats de test et d’améliorer l’efficacité des campagnes de validation des équipements spatiaux.",
+        "Le stage couvrira notamment les besoins suivants : Pilotage à distance d’instruments de laboratoire : développement d’une solution permettant de commander des équipements de mesure et de test.",
+        "Analyse automatique de logs : exploitation des journaux de résultats de simulation afin de faciliter l’identification des anomalies.",
+        "Gestion des rapports de validation : automatisation de la génération et de l’analyse des rapports de validation.",
+        "Génération de télémétrie : développement d’un générateur de données de télémétrie permettant de préparer les tests en amont de leur exécution.",
+        "Analyse des besoins et spécification Prendre en main les outils et méthodes existants.",
+        "Recueillir et analyser les besoins des équipes de tests, d’intégration et de validation."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Toulouse, Occitanie, France",
+          "evidence": [
+            "Toulouse, Occitanie, France"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Étudiant(e) en dernière année d’école d’ingénieurs ou en Master, avec une spécialisation en informatique."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "e68a6e70258bd6828e",
+      "input_hash": "11d7835cc72cfc5c50666dbef51ab3babe040fefd9bb4603003ba32774a106a0",
+      "assessed_at": "2026-12-23T15:02:07.377157+00:00"
+    },
+    "326e023e68fded4220": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Automation / Control",
+        "Project Management"
+      ],
+      "technical_score": 82,
+      "technical_reasons": [
+        "Mission technique mécanique : Experience designing / operating fluid systems is ideal.",
+        "Mission à pertinence mécanique limitée : Trade-off architecture decisions and perform risk analysis (FMEA, FMECA, and FTA) for critical systems.",
+        "Mission à pertinence mécanique limitée : Join RFA and help build one of Europe's most efficient launch systems."
+      ],
+      "mission_evidence": [
+        "We specialize in building small launch vehicles designed to deploy satellites into Low Earth Orbit (LEO) and beyond.",
+        "Together with you, we aim to revolutionize space services and help improve life on Earth.",
+        "Our international and agile team is looking for support from a motivated person as a **Intern (m/f/d) Systems Engineering**.",
+        "Draft and manage piping and instrumentation diagrams (P&IDs) and power and signal diagrams (P&SDs) for vehicle and launch site.",
+        "Formulate and document requirements for launch vehicle and launch site systems.",
+        "Support verification and validation (V&V) activities and ensure end-to-end traceability of requirements.",
+        "Trade-off architecture decisions and perform risk analysis (FMEA, FMECA, and FTA) for critical systems.",
+        "Help maintain, and document internal software, and develop tools in Python."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Fluent English, oral and written."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently in Bachelors or Masters in Aerospace/Mechanical/Electrical Engineering or equivalent."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "326e023e68fded4220",
+      "input_hash": "326c99d08e783caaa765109e1105bdb30d68ad6f663e67e53b971dca8e4d7e42",
+      "assessed_at": "2026-12-23T15:02:07.394650+00:00"
+    },
+    "0ecbe50040ade690c4": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "explicit",
+      "pdm_label": "PDM / mémoire de master explicite",
+      "pdm_explicit": true,
+      "pdm_reason": "L'intitulé ou le texte de l'offre propose explicitement un mémoire / projet de master.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Automation / Control",
+        "Project Management"
+      ],
+      "technical_score": 74,
+      "technical_reasons": [
+        "Mission technique mécanique : a mechanical design background with SolidWorks and/or CATIA is a major plus.",
+        "Mission technique mécanique : Design, script and test workflows, automations and SolidWorks add-ins, leveraging LLM-assisted development.",
+        "Mission technique mécanique : Strong grasp of CAD data management (file structure, BOMs, revisions);"
+      ],
+      "mission_evidence": [
+        "Define and execute the PDM/PLM roadmap with engineering, IT and security stakeholders.",
+        "Define and enforce usage rules for naming, BOMs, revisions, lifecycle and configuration management.",
+        "Handle designers' requests and incidents across sites, and follow up with the vendor or integrator on escalations.",
+        "Design, script and test workflows, automations and SolidWorks add-ins, leveraging LLM-assisted development.",
+        "Onboard new joiners, run training sessions and coordinate the network of local key users.",
+        "Lead and grow the PDM/PLM team as the scope expands.",
+        "Strong grasp of CAD data management (file structure, BOMs, revisions);",
+        "a mechanical design background with SolidWorks and/or CATIA is a major plus."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Fluency in English required;"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris",
+          "evidence": [
+            "Paris"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Engineering degree or Master's degree (Bac+5)."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "0ecbe50040ade690c4",
+      "input_hash": "f9d5a5d1d84087de784ab6820ebcf71640e34a9ac36045ff997fc9759a2695db",
+      "assessed_at": "2026-12-23T15:02:07.412092+00:00"
+    },
+    "5f4ed80d010ea4dac4": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Materials / Processes",
+        "Supply Chain / Logistics"
+      ],
+      "technical_score": 98,
+      "technical_reasons": [
+        "Mission technique mécanique : This is your opportunity to be closely involved in the challenging development of prototypes and time- and cost-critical test campaigns.",
+        "Mission technique mécanique : Participate in design for manufacture (DFM) reviews with all stakeholders from peer designers to management",
+        "Mission technique mécanique : Prepare bill of materials (BOM) for input into the procurement process"
+      ],
+      "mission_evidence": [
+        "We specialize in building small launch vehicles designed to deploy satellites into Low Earth Orbit (LEO) and beyond.",
+        "Together with you, we aim to revolutionize space services and help improve life on Earth.",
+        "Our international and agile team is looking for support from a motivated person as a Stage Assembly & Integration Technician (f/m/d).",
+        "This is your opportunity to be closely involved in the challenging development of prototypes and time- and cost-critical test campaigns.",
+        "Assist the team in developing and maintaining engineering documentation through the life cycle of the vehicle",
+        "Participate in design for manufacture (DFM) reviews with all stakeholders from peer designers to management",
+        "Prepare bill of materials (BOM) for input into the procurement process",
+        "Assist with hands-on tasks such as assembly, integration and testing"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Excellent English communication skills, both written and spoken (all daily activities are conducted in English)"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently pursuing or recently completed a Bachelor's or Master's degree in Aerospace Engineering, Mechanical Engineering, or a STEM-related field"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "5f4ed80d010ea4dac4",
+      "input_hash": "e3bbc89e8e54c65dcf906208afb4ec76d97b747a1822a98cd2285477c81e605d",
+      "assessed_at": "2026-12-23T15:02:07.438439+00:00"
+    },
+    "90f691d9b3a9496d70": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Automation / Control"
+      ],
+      "technical_score": 98,
+      "technical_reasons": [
+        "Mission technique mécanique : If you want to see your circuits leave the screen and turn into real boards on the lab bench, from first schematic to soldered prototype to validated hardware, this internship takes you through the full electronics development cycle on products that go to customers.",
+        "Mission technique mécanique : Take part in hardware prototyping and validation for development projects, and help make sure each design revision is solid before it moves on.",
+        "Mission technique mécanique : Work with our engineers on embedded systems integration, where hardware and firmware meet."
+      ],
+      "mission_evidence": [
+        "If you want to see your circuits leave the screen and turn into real boards on the lab bench, from first schematic to soldered prototype to validated hardware, this internship takes you through the full electronics development cycle on products that go to customers.",
+        "Support the design, assembly and testing of electronic circuits and PCBs.",
+        "Take part in hardware prototyping and validation for development projects, and help make sure each design revision is solid before it moves on.",
+        "Work with microcontrollers, sensors, communication modules and power electronics, the building blocks of our motion control systems.",
+        "Troubleshoot and debug electronic components and systems, tracking down the root cause rather than just the symptom.",
+        "Carry out measurements and write test protocols and documentation, so that results are reproducible and useful to the whole team.",
+        "Work with our engineers on embedded systems integration, where hardware and firmware meet."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "We’re looking for a motivated Electronics Hardware Intern (ideally 6 months) to join our Hardware team in Schönaich (close to Stuttgart)."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Schönaich",
+          "evidence": [
+            "Schönaich"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Enrolled BSc/MSc student in Electronics, Electrical Engineering, Mechatronics or a related engineering program"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "90f691d9b3a9496d70",
+      "input_hash": "23f9260eb1776fb95b97e7f9746f32035e0e262592b2f964095ec6afc1dd240f",
+      "assessed_at": "2026-12-23T15:02:07.444939+00:00"
+    },
+    "1855a8d0040b848e74": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Materials / Processes",
+        "Supply Chain / Logistics"
+      ],
+      "technical_score": 78,
+      "technical_reasons": [
+        "Mission technique mécanique : Assist an experienced designer in developing practical design solutions from concept, through detail design to manufacturing drawings and prototyping",
+        "Mission technique mécanique : Prepare bill of materials (BOM) for input into the procurement process",
+        "Mission à pertinence mécanique limitée : Join RFA and help build one of Europe's most efficient launch systems."
+      ],
+      "mission_evidence": [
+        "We specialize in building small launch vehicles designed to deploy satellites into Low Earth Orbit (LEO) and beyond.",
+        "Together with you, we aim to revolutionize space services and help improve life on Earth.",
+        "Our international and agile team is searching for a motivated person to work as Intern (m/f/d) Development Engineer.",
+        "You enjoy working in a dedicated, dynamic and international environment that aims for high-performance engineering solutions in aerospace technology?",
+        "Assist an experienced designer in developing practical design solutions from concept, through detail design to manufacturing drawings and prototyping",
+        "Participate in design reviews with all stakeholders from peer designers to management",
+        "Prepare bill of materials (BOM) for input into the procurement process",
+        "Create technical documentation on existing and new designs"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "5-6 months",
+          "evidence": [
+            "Available for an internship duration of at least 5–6 months"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Excellent English communication skills, both written and spoken (all daily activities are conducted in English)"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently enrolled in a Bachelor's or Master's degree in Aerospace Engineering, Mechanical Engineering, or a related field"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "1855a8d0040b848e74",
+      "input_hash": "24a27553e59845aced40579a53d1f8d49c5c8beefaa09141eee37a34cb6c7ca8",
+      "assessed_at": "2026-12-23T15:02:07.461254+00:00"
+    },
+    "0e83b0c7a5eb89b79f": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Automation / Control",
+        "Quality"
+      ],
+      "technical_score": 82,
+      "technical_reasons": [
+        "Mission technique mécanique : Design and develop features, prototypes, proofs of concept or benchmarks that contribute to eBay’s next-generation distributed database platform.",
+        "Mission à pertinence mécanique limitée : Develop solutions using open-source and cloud-native technologies, with a focus on automation, code quality and system reliability.",
+        "Mission à pertinence mécanique limitée : Explore innovative approaches to engineering challenges, incorporate feedback and learn how large-scale distributed systems are tested, released and operated."
+      ],
+      "mission_evidence": [
+        "Join a team of passionate thinkers, innovators, and dreamers — and help us connect people and build communities to create economic opportunity for all.",
+        "eBay’s Cloud Databases and Storage organization builds and operates the petabyte-scale core data platform powering eBay’s database, storage, caching and media infrastructure.",
+        "Within this organization, the NuData team is developing eBay’s next-generation distributed database platform, supporting document, vector, graph, columnar and key-value stores across thousands of shards and multiple regions.",
+        "Our team combines a startup-like culture with the opportunity to solve large-scale infrastructure challenges and contribute to open-source technologies.",
+        "Throughout your internship, experienced engineers will mentor you as you develop your technical expertise in distributed systems, database engineering and large-scale infrastructure.",
+        "Design and develop features, prototypes, proofs of concept or benchmarks that contribute to eBay’s next-generation distributed database platform.",
+        "Apply academic knowledge, research and engineering principles to improve the scalability, performance, consistency and availability of our database and storage systems.",
+        "Collaborate with global engineering teams and mentors throughout the software development lifecycle, contributing to technical design, implementation, code reviews, testing and documentation."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months - full time - student status required - starting from January/February/March 2027**"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "6 months - full time - student status required - starting from January/February/March 2027**",
+          "evidence": [
+            "6 months - full time - student status required - starting from January/February/March 2027**"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently enrolled in a Master’s degree or in the final years of a Bachelor’s degree in Computer Science, Software Engineering or a related field."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "0e83b0c7a5eb89b79f",
+      "input_hash": "5f4bbf6aaa0366358085b8ba616bd2ec778635f4d1199708c1d35c48edfa0f93",
+      "assessed_at": "2026-12-23T15:02:07.478351+00:00"
+    },
+    "7f63efc76d4c5e6014": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Automation / Control",
+        "Quality",
+        "Project Management"
+      ],
+      "technical_score": 82,
+      "technical_reasons": [
+        "Mission technique mécanique : Design and develop features, tools, prototypes, proofs of concept or benchmarks that contribute to eBay’s Hadoop platform and the customer-facing tools built on it, working with the platform’s users to understand their requirements and turn them into use cases.",
+        "Mission à pertinence mécanique limitée : You’ll build it, implement it, and test it, with the potential to bring your work to production.",
+        "Mission à pertinence mécanique limitée : Throughout your internship, experienced engineers will mentor you as you develop your technical expertise in distributed systems, large-scale data processing and storage, and platform engineering."
+      ],
+      "mission_evidence": [
+        "Join a team of passionate thinkers, innovators, and dreamers — and help us connect people and build communities to create economic opportunity for all.",
+        "eBay’s Cloud Data Technologies organization builds and operates the data platforms behind almost every site-facing function at eBay, from databases and storage to search, analytics and real-time data.",
+        "Within this organization, the Hadoop Platform team builds and operates eBay’s petabyte-scale Hadoop platform: the shared foundation for batch data processing, storage and analytics that teams across the company rely on, from search and advertising to payments, risk and finance.",
+        "You’ll build it, implement it, and test it, with the potential to bring your work to production.",
+        "Throughout your internship, experienced engineers will mentor you as you develop your technical expertise in distributed systems, large-scale data processing and storage, and platform engineering.",
+        "Design and develop features, tools, prototypes, proofs of concept or benchmarks that contribute to eBay’s Hadoop platform and the customer-facing tools built on it, working with the platform’s users to understand their requirements and turn them into use cases.",
+        "Apply academic knowledge, research and engineering principles to improve the availability, scalability, performance and efficiency of our data processing and storage systems.",
+        "Help reduce manual work for the platform’s users and operators through automation, self-service and AI-assisted tooling, and learn how production issues are investigated and resolved alongside experienced engineers."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "6 months - full time - student status required - starting from January/February/March 2027**"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "6 months - full time - student status required - starting from January/February/March 2027**",
+          "evidence": [
+            "6 months - full time - student status required - starting from January/February/March 2027**"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently enrolled in a Master’s degree or equivalent experience or in the final years of a Bachelor’s degree in Computer Science, Software Engineering or a related field."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "7f63efc76d4c5e6014",
+      "input_hash": "fcfd5856f211125c3978ec5a73e8b679abb8e0337f0a30274e69acfad7f1d0d1",
+      "assessed_at": "2026-12-23T15:02:07.489527+00:00"
+    },
+    "43cfe99ee231f2e8e7": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Automation / Control",
+        "Energy / Thermal"
+      ],
+      "technical_score": 66,
+      "technical_reasons": [
+        "Mission technique mécanique : Transformers are essential in all electricity-related fields and applications, including power generation, transmission and distribution, oil, chemical and gas, industrial manufacturing, semiconductor and data centers, as well as building and transportation sectors.",
+        "Mission technique mécanique : Hitachi Energy Transformer Business Unit in Greater China operates across 55 cities, employs over 1,900 staff, and manages 5 transformer manufacturing plants.",
+        "Mission à pertinence mécanique limitée : Internally, we have targeted talent development programs for employees at different stages of their career development to build skills and competencies, foster training, support people to own career development, scale up organization for growth and execution."
+      ],
+      "mission_evidence": [
+        "Hitachi Energy Transformer Business Unit in Greater China operates across 55 cities, employs over 1,900 staff, and manages 5 transformer manufacturing plants.",
+        "Transformers are essential in all electricity-related fields and applications, including power generation, transmission and distribution, oil, chemical and gas, industrial manufacturing, semiconductor and data centers, as well as building and transportation sectors.",
+        "Internally, we have targeted talent development programs for employees at different stages of their career development to build skills and competencies, foster training, support people to own career development, scale up organization for growth and execution.",
+        "You will support the modernization of an internal digital learning and training management platform.",
+        "You will develop low-code applications using Microsoft Power Apps and Power Automate.",
+        "You will assist in building training management features, including course registration, QR code check-in, attendance tracking, and learning progress dashboards.",
+        "You will support SharePoint data integration and content management.",
+        "You will explore AI-powered learning assistants using Microsoft Copilot Studio."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "重庆市",
+          "evidence": [
+            "重庆市"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "43cfe99ee231f2e8e7",
+      "input_hash": "4bdde09784be8d013d513f21b23a06e66f832617c3265e3f2fe86e105a8a50f1",
+      "assessed_at": "2026-12-23T15:02:07.499887+00:00"
+    },
+    "8af0ce739f578a1a85": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production"
+      ],
+      "technical_score": 98,
+      "technical_reasons": [
+        "Mission technique mécanique : Work with engineers to design flight hardware",
+        "Mission technique mécanique : Demonstrated ability to personally design, build and test hardware",
+        "Mission technique mécanique : Perform component and system level testing of propulsion hardware"
+      ],
+      "mission_evidence": [
+        "We specialize in building small launch vehicles designed to deploy satellites into Low Earth Orbit (LEO) and beyond.",
+        "Together with you, we aim to revolutionize space services and help improve life on Earth.",
+        "Provide general support to our propulsion team to design, build, and test rocket propulsion systems",
+        "Investigate and troubleshoot development and production issues, and implement solutions",
+        "Work with engineers to design flight hardware",
+        "Perform component and system level testing of propulsion hardware",
+        "Own the design and development of equipment for test facilities and engine production",
+        "Learn every day from a team of experienced rocket propulsion engineers to build your knowledge and skills"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Fluent oral and written English (all day-to-day activities are performed in English)"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Ongoing bachelor or master's studies in mechanical engineering, aerospace engineering, or a similar discipline"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "8af0ce739f578a1a85",
+      "input_hash": "79a15a19f0d7dc5baece25d8944f7774836f381f68aef0dbc560bffe08e82283",
+      "assessed_at": "2026-12-23T15:02:07.535327+00:00"
+    },
+    "eb9a5fd33be6cb4023": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Mention de doctorat sans obligation exclusive établie.",
+        "Éligibilité : Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Quality"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Projects can involve developing simple costing tools to substantially more complicated models that aim to demonstrate the value of products and therapies to reimbursement agencies.",
+        "Mission à pertinence mécanique limitée : Health Economists at Costello Medical create economic models to guide resource allocation for healthcare providers and share insights with industry stakeholders through cost-effectiveness analyses or separate cost and benefit evaluations.",
+        "Mission à pertinence mécanique limitée : These models are typically built in Microsoft Excel (and occasionally R, or C++,) employing universal mathematical and statistical modelling techniques."
+      ],
+      "mission_evidence": [
+        "Benefits**: Statutory holiday allowance, flexible working hours and the chance to work from home 1 day per week, numerous internal training and mentoring opportunities and employer pension contributions",
+        "Projects can involve developing simple costing tools to substantially more complicated models that aim to demonstrate the value of products and therapies to reimbursement agencies.",
+        "Health Economists at Costello Medical create economic models to guide resource allocation for healthcare providers and share insights with industry stakeholders through cost-effectiveness analyses or separate cost and benefit evaluations.",
+        "These models are typically built in Microsoft Excel (and occasionally R, or C++,) employing universal mathematical and statistical modelling techniques.",
+        "The models developed by our Health Economists have real-world implications, aiming to improve the efficiency of healthcare systems by using robust methodological frameworks to inform decision-making that brings treatments to people who need them.",
+        "Conduct research and critically appraise medical and economic literature to inform project objectives",
+        "Develop high-quality, technically robust, and clinically valid models using Microsoft Excel or other relevant software",
+        "Interpret and analyse model results, producing accurate and comprehensive reports detailing methodologies and outcomes"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "This internship will last for 6 months"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "Start Date**: We are currently recruiting for start dates inFebruary and March 2027 , and you will be asked to state your availability on your application form.",
+          "evidence": [
+            "Start Date**: We are currently recruiting for start dates inFebruary and March 2027 , and you will be asked to state your availability on your application form."
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Cambridge, England, GB | London, England, GB | Manchester, England, GB | Bristol, England, GB",
+          "evidence": [
+            "Cambridge, England, GB | London, England, GB | Manchester, England, GB | Bristol, England, GB"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Doctorat mentionné",
+          "evidence": [
+            "Please note that we do not recommend completing the Health Economist Internship programme at the same time as studying, completing a dissertation or writing a PhD thesis due to the competing demands of your course and the role."
+          ],
+          "reason": "Mention de doctorat sans obligation exclusive établie."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "### Visa Sponsorship ; Please note that this role does not meet the eligibility criteria for visa sponsorship, and you will therefore need the right to work in the UK independently from the company. ; ### Student to Graduate Visa ; For current Student visa holders, in most cases you will be unable to join us in a permanent full-time position until you have submitted your graduate visa application. ; Please refer to [Immigration Rules - Immigration Rules: Appendix Student - Guidance - GOV.UK](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student) and [Graduate visa: Overview - GOV.UK](https://www.gov.uk/graduate-visa) for more details.",
+          "evidence": [
+            "### Visa Sponsorship",
+            "Please note that this role does not meet the eligibility criteria for visa sponsorship, and you will therefore need the right to work in the UK independently from the company.",
+            "### Student to Graduate Visa",
+            "For current Student visa holders, in most cases you will be unable to join us in a permanent full-time position until you have submitted your graduate visa application.",
+            "Please refer to [Immigration Rules - Immigration Rules: Appendix Student - Guidance - GOV.UK](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student) and [Graduate visa: Overview - GOV.UK](https://www.gov.uk/graduate-visa) for more details."
+          ],
+          "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "eb9a5fd33be6cb4023",
+      "input_hash": "a892ecd56e56ad27228235f9e859bc15dbe85840f1c8bc186d224b22cf671d51",
+      "assessed_at": "2026-12-23T15:02:07.562635+00:00"
+    },
+    "af948db60946c5490d": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Automation / Control",
+        "Energy / Thermal"
+      ],
+      "technical_score": 74,
+      "technical_reasons": [
+        "Mission technique mécanique : Transformers are essential in all electricity-related fields and applications, including power generation, transmission and distribution, oil, chemical and gas, industrial manufacturing, semiconductor and data centers, as well as building and transportation sectors.",
+        "Mission technique mécanique : Hitachi Energy Transformer Business Unit in Greater China operates across 55 cities, employs over 1,900 staff, and manages 5 transformer manufacturing plants.",
+        "Mission technique mécanique : Undergraduate student majoring in Mechanical Engineering, Electrical Engineering, Industrial Engineering, Information Management or related disciplines;"
+      ],
+      "mission_evidence": [
+        "Hitachi Energy Transformer Business Unit in Greater China operates across 55 cities, employs over 1,900 staff, and manages 5 transformer manufacturing plants.",
+        "Transformers are essential in all electricity-related fields and applications, including power generation, transmission and distribution, oil, chemical and gas, industrial manufacturing, semiconductor and data centers, as well as building and transportation sectors.",
+        "Internally, we have targeted talent development programs for employees at different stages of their career development to build skills and competencies, foster training, support people to own career development, scale up organization for growth and execution.",
+        "You will assist in completing equipment ledger entry and equipment document archiving for the factory.",
+        "You will assist in improving the Excel VBA-based spare parts management system.",
+        "You will assist in improving the maintenance work order system built on Forms, Power Automate and SharePoint.",
+        "You will assist in improving the Power BI-based analysis reports for maintenance work orders.",
+        "You will assist the maintenance team with daily work, including providing support for the Phase IV factory expansion project and floor maintenance."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Basic English reading and writing proficiency, able to read English system documents."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "重庆市",
+          "evidence": [
+            "重庆市"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "af948db60946c5490d",
+      "input_hash": "f553edc3b45e3f12caa39d9ebc5eb4e7668a0812e72b464ae33ca48d640e655c",
+      "assessed_at": "2026-12-23T15:02:07.575320+00:00"
+    },
+    "a8564b51fe7e299316": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Discipline exigée à vérifier avec le master mécanique EPFL.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Systems Integration",
+        "Energy / Thermal"
+      ],
+      "technical_score": 18,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : You will assist experienced professionals with ongoing projects and daily tasks, contributing to various stages of development or implementation.",
+        "Mission à pertinence mécanique limitée : You will conduct research, collect data, and analyze information to support team objectives and decision-making.",
+        "Mission à pertinence mécanique limitée : You will prepare reports, presentations, and other documentation as required."
+      ],
+      "mission_evidence": [
+        "You will assist experienced professionals with ongoing projects and daily tasks, contributing to various stages of development or implementation.",
+        "You will conduct research, collect data, and analyze information to support team objectives and decision-making.",
+        "You will prepare reports, presentations, and other documentation as required.",
+        "You will participate in team meetings, brainstorming sessions, and company events.",
+        "You will undertake administrative duties and support functions as needed to ensure smooth team operations.",
+        "Living Hitachi Energy's core values safety and integrity, which means taking responsibility for your own actions while caring for your colleagues and the business."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Excellent written and verbal communication skills in English."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "全国",
+          "evidence": [
+            "全国"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently enrolled in a Bachelor's or Master's degree program from an accredited institution in a relevant field (e.g., Engineering, Computer Science, Business, Marketing, Finance, Human Resources, etc.)."
+          ],
+          "reason": "Discipline exigée à vérifier avec le master mécanique EPFL."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "a8564b51fe7e299316",
+      "input_hash": "b57bedf316abd8d569fe9b90c2c05ecea920b48cf2f5920f3d35c3caeee091e0",
+      "assessed_at": "2026-12-23T15:02:07.580050+00:00"
+    },
+    "8b95c24d5f3f7d5c30": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Other"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : With a long history of operating and investing in the shipping industry, **Danaos** manages one of the largest independently owned fleet of modern, large-size containerships and bulk carriers.",
+        "Mission à pertinence mécanique limitée : Our dedication to innovation, safety, efficiency and environmental responsibility has helped us forge our reputation as the leading provider of containership management services in the world.",
+        "Mission à pertinence mécanique limitée : Danaos** has been widely recognized for its operational performance, technological innovation, high operational standards and commitment to sustainability."
+      ],
+      "mission_evidence": [
+        "With a long history of operating and investing in the shipping industry, **Danaos** manages one of the largest independently owned fleet of modern, large-size containerships and bulk carriers.",
+        "Our dedication to innovation, safety, efficiency and environmental responsibility has helped us forge our reputation as the leading provider of containership management services in the world.",
+        "Danaos** has been widely recognized for its operational performance, technological innovation, high operational standards and commitment to sustainability.",
+        "This recognition and technology to management, strong work ethic and sustainable development, the awards **Danaos** has received are the recognition of the innovations the company has developed in every aspect of its activity.",
+        "We constantly employ the highest operating standards on board to ensure an ethical, safe and pollution free environment for everyone - our people, the community and the marine life all over the world.",
+        "You will have the opportunity to be a part of Technical Department, where you will be assigned to a team and learn how to perform allocated duties.",
+        "Eagerness to learn and perform within a shipping company",
+        "All aspects of employment support and respect individuals and personnel processes are applied without any discrimination."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Excellent communication skills and fluency in English"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Piraeus, Attica, GR",
+          "evidence": [
+            "Piraeus, Attica, GR"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Eligibility to attend an internship program through a relative Bsc or Msc degree"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "8b95c24d5f3f7d5c30",
+      "input_hash": "c7f87531f513d61d37c15a5f91d14756bc74e37bbd553b07505eee5a928d6188",
+      "assessed_at": "2026-12-23T15:02:07.614902+00:00"
+    },
+    "80ad0c32de38d81d9c": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Robotics / Mechatronics",
+        "Automation / Control",
+        "Supply Chain / Logistics"
+      ],
+      "technical_score": 98,
+      "technical_reasons": [
+        "Mission technique mécanique : Inspect and test returned servo drives and actuators on the bench: reproduce the reported fault, narrow it down together with our hardware and firmware developers and write the failure report for the customer",
+        "Mission technique mécanique : Build and maintain test and demo setups: drives, motors and actuators with EtherCAT, PROFINET or EtherNet/IP controllers, used to reproduce customer problems and for customer trainings and trade fairs",
+        "Mission à pertinence mécanique limitée : Turn what the returns tell us into improvements: failure statistics for development and production, a test script in Python, a better checklist."
+      ],
+      "mission_evidence": [
+        "Run our returns (RMA) process from the customer’s request to the closed case: check serial numbers and warranty, arrange the return shipment with logistics, keep the customer informed and make sure every case ends with a clear result",
+        "Inspect and test returned servo drives and actuators on the bench: reproduce the reported fault, narrow it down together with our hardware and firmware developers and write the failure report for the customer",
+        "Build and maintain test and demo setups: drives, motors and actuators with EtherCAT, PROFINET or EtherNet/IP controllers, used to reproduce customer problems and for customer trainings and trade fairs",
+        "Support the team on technical tickets: firmware installation or commissioning",
+        "Turn what the returns tell us into improvements: failure statistics for development and production, a test script in Python, a better checklist."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 months",
+          "evidence": [
+            "We’re looking for a motivated Application Engineering Intern (ideally 6 months) to join our Application Engineering team in Schönaich (close to Stuttgart)."
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Schönaich",
+          "evidence": [
+            "Schönaich"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Enrolled student (BSc or MSc) in Electrical Engineering, Mechatronics, Automation, Robotics or a similar field, with an interest in drives and motion control"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "80ad0c32de38d81d9c",
+      "input_hash": "eb7c57050016b71962bef18005e13a0fa19887c9011aefb7857e8291bb4f2d63",
+      "assessed_at": "2026-12-23T15:02:07.631318+00:00"
+    },
+    "524ff4565e900126e9": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Automation / Control",
+        "Energy / Thermal"
+      ],
+      "technical_score": 52,
+      "technical_reasons": [
+        "Mission technique mécanique : You will participate in lab and field tests of monitoring prototypes, including data collection, analysis, and troubleshooting of system performance.",
+        "Mission à pertinence mécanique limitée : You will assist in developing online monitoring applications, focusing on breaker integration of gas monitoring.",
+        "Mission à pertinence mécanique limitée : You will support on-site installation and calibration of monitoring devices in industrial environments, ensuring compliance with safety and functional standards."
+      ],
+      "mission_evidence": [
+        "You will assist in developing online monitoring applications, focusing on breaker integration of gas monitoring.",
+        "You will participate in lab and field tests of monitoring prototypes, including data collection, analysis, and troubleshooting of system performance.",
+        "You will support on-site installation and calibration of monitoring devices in industrial environments, ensuring compliance with safety and functional standards.",
+        "You will prepare technical reports, schematics, and test summaries to document design iterations and project progress.",
+        "You will be responsible to ensure compliance with applicable external and internal regulations, procedures, and guidelines.",
+        "Living Hitachi Energy’s core values of safety and integrity, which means taking responsibility for your own actions while caring for your colleagues and the business.",
+        "Adaptability to test and lab environments."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "北京市",
+          "evidence": [
+            "北京市"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "You hold a Bachelor/Master’s degree in Electrical Engineering, Electronics, or a related field."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "524ff4565e900126e9",
+      "input_hash": "2260c5d1baef1539bde81b0079f2cb11fa15157b26f733edc941a4e6164cbd8b",
+      "assessed_at": "2026-12-23T15:02:07.656188+00:00"
+    },
+    "18d3d8e1185820ed22": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Systems Integration",
+        "Materials / Processes",
+        "Energy / Thermal"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : You will work in a multicultural environment that fosters learning and development, collaborate with mechanical on client-specific solutions.",
+        "Mission technique mécanique : You will engage with CAD tools to support design-related tasks and processes.",
+        "Mission technique mécanique : Basic understanding of mechanical engineering and 3D design."
+      ],
+      "mission_evidence": [
+        "You will support internal clients with technical advice across international teams and multiple sites also contribute to the implementation of a global traction transformer design tool.",
+        "You will work in a multicultural environment that fosters learning and development, collaborate with mechanical on client-specific solutions.",
+        "You will engage with CAD tools to support design-related tasks and processes.",
+        "You will develop and apply electrical design rules using Matlab and VBA, also enhance tool efficiency through programming and process optimization.",
+        "You will deliver well-documented implementations from initial contact to final solution.",
+        "Living Hitachi Energy’s core values of safety and integrity, which means taking responsibility for your own actions while caring for your colleagues and the business.",
+        "Basic understanding of mechanical engineering and 3D design."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "山西省·大同市",
+          "evidence": [
+            "山西省·大同市"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "You can currently studying Mechanical Engineering in a bachelor's or master's degree program."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "18d3d8e1185820ed22",
+      "input_hash": "34b6a612479566b9e26e198dd1bdfb114486b49880477d6c162ab27a3222b8b2",
+      "assessed_at": "2026-12-23T15:02:07.678339+00:00"
+    },
+    "9e2bc58affec1b219d": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Automation / Control"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : Dans le cadre de ses activités de développement de systèmes spatiaux, HEMERIA souhaite concevoir un banc de test polyvalent destiné à la validation de cartes électroniques en laboratoire.",
+        "Mission technique mécanique : L’objectif du stage est de développer un banc de test reposant sur une plateforme de type Arduino ou Raspberry Pi, associé à un outil de pilotage sur PC développé en Python.",
+        "Mission technique mécanique : Conception électronique du banc"
+      ],
+      "mission_evidence": [
+        "Dans le cadre de ses activités de développement de systèmes spatiaux, HEMERIA souhaite concevoir un banc de test polyvalent destiné à la validation de cartes électroniques en laboratoire.",
+        "L’objectif du stage est de développer un banc de test reposant sur une plateforme de type Arduino ou Raspberry Pi, associé à un outil de pilotage sur PC développé en Python.",
+        "Le banc devra répondre à trois fonctions principales : Génération de signaux discrets : générer des signaux logiques permettant de simuler les entrées d’une carte sous test ou de contrôler ses sorties.",
+        "Communication SPI : intégrer une interface de communication SPI en modes maître et esclave, permettant de dialoguer avec les composants ou circuits sous test.",
+        "Interface d’alimentation de laboratoire : permettre le raccordement d’une alimentation de laboratoire afin d’alimenter les cartes sous test et de mesurer les grandeurs électriques associées.",
+        "Rédaction du cahier des charges Définir les besoins fonctionnels et techniques du banc de test.",
+        "Définir les plages de tension et de courant d’alimentation. 2.",
+        "Conception électronique du banc"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Toulouse, Occitanie, France",
+          "evidence": [
+            "Toulouse, Occitanie, France"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Étudiant(e) en dernière année d’école d’ingénieurs ou en Master, avec une spécialisation en : Électronique ;"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "9e2bc58affec1b219d",
+      "input_hash": "1258c52bfdba8087bdb7391591fc6ab8593db711c8c88eb46b322a05d3bf5cc9",
+      "assessed_at": "2026-12-23T15:02:07.709493+00:00"
+    },
+    "0e4617246e568a03a0": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Automation / Control",
+        "Supply Chain / Logistics"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Dans le cadre de ses activités de développement de systèmes spatiaux, HEMERIA souhaite moderniser les outils et les données utilisés pour la conception de ses harnais électriques.",
+        "Mission à pertinence mécanique limitée : Analyser leur fonctionnement et leurs interactions avec le système d’information de l’entreprise.",
+        "Mission à pertinence mécanique limitée : L’objectif du stage est de mettre à jour ces outils afin d’améliorer leur maintenabilité, leur compatibilité avec le système d’information de l’entreprise et de remédier à l’obsolescence des données existantes."
+      ],
+      "mission_evidence": [
+        "Dans le cadre de ses activités de développement de systèmes spatiaux, HEMERIA souhaite moderniser les outils et les données utilisés pour la conception de ses harnais électriques.",
+        "L’objectif du stage est de mettre à jour ces outils afin d’améliorer leur maintenabilité, leur compatibilité avec le système d’information de l’entreprise et de remédier à l’obsolescence des données existantes.",
+        "Cette mission contribuera à renforcer la fiabilité des données techniques, à faciliter le travail des équipes de développement et à garantir une meilleure compatibilité avec les logiciels utilisés par l’entreprise.",
+        "Le ou la stagiaire sera accompagné(e) par un membre de l’équipe logiciel, qui lui apportera un support technique, et travaillera en collaboration avec un référent du bureau d’études harnais, expert des outils concernés.",
+        "Analyse des données et des outils existants",
+        "Réaliser un inventaire des données, bases de données et outils utilisés pour la conception des harnais spatiaux.",
+        "Analyser leur fonctionnement et leurs interactions avec le système d’information de l’entreprise.",
+        "Mise à jour et adaptation des outils Mettre à jour les bases de données, fichiers et outils existants."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Toulouse, Occitanie, France",
+          "evidence": [
+            "Toulouse, Occitanie, France"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Étudiant(e) en école d’ingénieurs ou en Master, avec une spécialisation en data science ou en statistiques."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "0e4617246e568a03a0",
+      "input_hash": "d0bdc26db01b8bbcdceaa9aecdbf690817010b329e48c821b9927238d3720412",
+      "assessed_at": "2026-12-23T15:02:07.715798+00:00"
+    },
+    "66756a5d37215b07a7": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Materials / Processes",
+        "Energy / Thermal",
+        "Quality",
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 50,
+      "technical_reasons": [
+        "Mission technique mécanique : You will support project managers to address various project issues, including monitoring material delivery, production and logistics progress.",
+        "Mission à pertinence mécanique limitée : You will learn the project documentation system and optimize document management with AI tools.",
+        "Mission à pertinence mécanique limitée : Hitachi Energy's Grid Integration business unit has delivered more than 4,000 projects over the last 15 years."
+      ],
+      "mission_evidence": [
+        "Hitachi Energy's Grid Integration business unit has delivered more than 4,000 projects over the last 15 years.",
+        "Our Grid Integration portfolio spans a wide range of transmission and substation applications, which facilitate reliable and efficient system integration of the future digital electric network with minimum environmental impact.",
+        "We incorporate the integrated systems, solutions and services of our business' DC and AC fields, including HVDC, Substations, FACTS, Grid and Power Quality solutions such as offshore wind connections, and Semiconductors.",
+        "You will follow project managers to learn the project management process and support project execution to ensure projects are delivered on budget and on time.",
+        "You will support project managers to address various project issues, including monitoring material delivery, production and logistics progress.",
+        "You will support project managers to track project quality issues and the deviation database, and take relevant follow-up actions.",
+        "You will learn the project documentation system and optimize document management with AI tools.",
+        "You will support the Marketing team and other departments to improve work efficiency by applying AI knowledge."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Proficient in English, both spoken and written."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "北京市",
+          "evidence": [
+            "北京市"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "66756a5d37215b07a7",
+      "input_hash": "a49e02714deeff4480b0edeb782c0744affd55f801458926b212e0aee61b947f",
+      "assessed_at": "2026-12-23T15:02:07.720654+00:00"
+    },
+    "6d9d09af36ff7d3c4d": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Systems Integration",
+        "Automation / Control",
+        "Project Management"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Support the design and implementation of international salary structures, job levels, compensation bands, and reward frameworks",
+        "Mission à pertinence mécanique limitée : Experience designing or implementing job architecture, salary bands, grading structures, or career frameworks is highly valuable",
+        "Mission à pertinence mécanique limitée : As Compensation & Benefits Specialist, you will join our HR team and support the development and management of our compensation and benefits strategy across the organization."
+      ],
+      "mission_evidence": [
+        "As Compensation & Benefits Specialist, you will join our HR team and support the development and management of our compensation and benefits strategy across the organization.",
+        "You will work across multiple countries and collaborate closely with HRBP, Finance, Payroll, Legal, and business leaders to ensure our compensation and benefits practices are competitive, consistent, compliant, and scalable.",
+        "You will play an important role in building and evolving compensation frameworks that support our growth, while taking into account different local market practices and regulatory requirements.",
+        "Our innovative technologies are designed to meet the unique demands of modern defense operations, delivering unparalleled speed, precision, and cost effectiveness.",
+        "Destinus partners with government agencies and defense organizations worldwide to provide advanced solutions for mission-critical operations, enabling a new era of efficiency and technological superiority.",
+        "Manage and continuously improve compensation and benefits programs across multiple countries",
+        "Support the design and implementation of international salary structures, job levels, compensation bands, and reward frameworks",
+        "Conduct salary benchmarking and market analysis across different geographies, using external compensation surveys and relevant market data"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Professional fluency in English"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Madrid, Community of Madrid, ES | Hengelo, Overijssel, NL | Katwijk aan Zee, South Holland, NL",
+          "evidence": [
+            "Madrid, Community of Madrid, ES | Hengelo, Overijssel, NL | Katwijk aan Zee, South Holland, NL"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "6d9d09af36ff7d3c4d",
+      "input_hash": "b5d4e8d9eaff1d4245bb4ab2a9f575f2a9b7efe6113067109f01fd67376bd417",
+      "assessed_at": "2026-12-23T15:02:07.762796+00:00"
+    },
+    "a88ef515a48aa85628": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Energy / Thermal"
+      ],
+      "technical_score": 66,
+      "technical_reasons": [
+        "Mission technique mécanique : Transformers are essential in all electricity-related fields and applications, including power generation, transmission and distribution, oil, chemical and gas, industrial manufacturing, semiconductor and data centers, as well as building and transportation sectors.",
+        "Mission technique mécanique : Hitachi Energy Transformer Business Unit in Greater China operates across 55 cities, employs over 1,900 staff, and manages 5 transformer manufacturing plants.",
+        "Mission à pertinence mécanique limitée : Internally, we have targeted talent development programs for employees at different stages of their career development to build skills and competencies, foster training, support people to own career development, scale up organization for growth and execution."
+      ],
+      "mission_evidence": [
+        "Hitachi Energy Transformer Business Unit in Greater China operates across 55 cities, employs over 1,900 staff, and manages 5 transformer manufacturing plants.",
+        "Transformers are essential in all electricity-related fields and applications, including power generation, transmission and distribution, oil, chemical and gas, industrial manufacturing, semiconductor and data centers, as well as building and transportation sectors.",
+        "Internally, we have targeted talent development programs for employees at different stages of their career development to build skills and competencies, foster training, support people to own career development, scale up organization for growth and execution.",
+        "You will finish the sorting and archiving of old design drawings.",
+        "You will assist in data statistics and sorting.",
+        "You will assist in completing the packing list and cable list.",
+        "Living Hitachi Energy's core values of safety and integrity, which means taking responsibility for your own actions while caring for your colleagues and the business."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Fluent English listening, speaking, reading and writing skills."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "重庆市",
+          "evidence": [
+            "重庆市"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "a88ef515a48aa85628",
+      "input_hash": "7e6f32ae35a65687c91542e7856bf57d9f27ff318894838c68de02b1b1ec663f",
+      "assessed_at": "2026-12-23T15:02:07.773136+00:00"
+    },
+    "fa048154541319a84b": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Automation / Control",
+        "Materials / Processes",
+        "Quality",
+        "Supply Chain / Logistics"
+      ],
+      "technical_score": 66,
+      "technical_reasons": [
+        "Mission technique mécanique : Inventory Management: Assist in setting up inventory management systems for components and materials, ensuring efficient supply chain operations as production scales up.",
+        "Mission à pertinence mécanique limitée : Support Production Setup: Assist in the establishment and optimization of new production structures, contributing to the development of efficient workflows and processes.",
+        "Mission à pertinence mécanique limitée : Documentation: Assist in creating and maintaining detailed records of newly developed production processes, test results, and quality checks to ensure compliance with regulatory and company standards."
+      ],
+      "mission_evidence": [
+        "We specialize in building small launch vehicles designed to deploy satellites into Low Earth Orbit (LEO) and beyond.",
+        "Together with you, we aim to revolutionize space services and help improve life on Earth.",
+        "Our international and agile team is looking for support from a motivated person as a ..........................................",
+        "Support Production Setup: Assist in the establishment and optimization of new production structures, contributing to the development of efficient workflows and processes.",
+        "Quality Assurance: Participate in the inspection and quality control processes to ensure that avionics products meet industry standards and specifications, with a focus on helping shape these new procedures.",
+        "Documentation: Assist in creating and maintaining detailed records of newly developed production processes, test results, and quality checks to ensure compliance with regulatory and company standards.",
+        "Technical Support: Provide support in troubleshooting and resolving technical issues during the initial phases of production setup, working closely with engineers and technicians.",
+        "Process Development: Contribute to the design and implementation of innovative production processes, influencing the development of efficient and scalable systems."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Fluent oral and written English skills (all day-to-day activities are performed in English)"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "fa048154541319a84b",
+      "input_hash": "dd28db64f214d3bfa97e8c7218e5db88445f96d3e2ba751b10c4cb7cff78bf6e",
+      "assessed_at": "2026-12-23T15:02:07.809429+00:00"
+    },
+    "9479d8c053369a0eb3": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Systems Integration",
+        "Energy / Thermal",
+        "Quality"
+      ],
+      "technical_score": 82,
+      "technical_reasons": [
+        "Mission technique mécanique : Help build, wire and commission test rigs for flight termination hardware",
+        "Mission technique mécanique : Support acceptance and qualification tests in the lab, and in environmental tests such as vibration and thermal",
+        "Mission technique mécanique : Take on a small project of your own, for example a test rig upgrade or a measurement setup"
+      ],
+      "mission_evidence": [
+        "We specialize in building small launch vehicles designed to deploy satellites into Low Earth Orbit (LEO) and beyond.",
+        "Together with you, we aim to revolutionize space services and help improve life on Earth.",
+        "Our FTS team develops, tests and operates this system for RFA ONE.",
+        "Help build, wire and commission test rigs for flight termination hardware",
+        "Support acceptance and qualification tests in the lab, and in environmental tests such as vibration and thermal",
+        "Write scripts to record and evaluate test data",
+        "Help write test procedures, checklists and test reports",
+        "Support RF measurements with a vector network analyser (VNA) on cables, antennas and the integrated vehicle"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "9479d8c053369a0eb3",
+      "input_hash": "7e2ce7e3094721474b43afa88c1bc84be2e64d7b66152975d28649f40be1a6cd",
+      "assessed_at": "2026-12-23T15:02:07.815323+00:00"
+    },
+    "5ec021e73d0e37bc7a": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Materials / Processes"
+      ],
+      "technical_score": 78,
+      "technical_reasons": [
+        "Mission technique mécanique : Design and development of hardware architecture and be responsible of production",
+        "Mission technique mécanique : Involvement in the production processes of avionics hardware for both testing and flight",
+        "Mission technique mécanique : Conduct technical meetings and collaborate with various departments such as the system engineering team for hardware requirements"
+      ],
+      "mission_evidence": [
+        "We specialize in building small launch vehicles designed to deploy satellites into Low Earth Orbit (LEO) and beyond.",
+        "Together with you, we aim to revolutionize space services and help improve life on Earth.",
+        "Our international and agile team is looking for support from a motivated person as a **Intern (m/f/d) Avionics EWIS Design.** Do you want to revolutionize space travel in New Space?",
+        "Design of Electrical Wiring Harnesses throughout the Vehicle and test equipment",
+        "Design and development of hardware architecture and be responsible of production",
+        "Management of Power System Diagrams",
+        "Management of Module Connection Configuration",
+        "Develop the most cost-and-time-effective test procedures"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Fluent oral and written English skills (all day-to-day activities are performed in English)"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "5ec021e73d0e37bc7a",
+      "input_hash": "facb88d3d84a124dec5f3dcf63509dde81a4dcaf50cd28c436d7e8f3faab0a10",
+      "assessed_at": "2026-12-23T15:02:07.821966+00:00"
+    },
+    "655e43b3f69596b46a": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Robotics / Mechatronics",
+        "Automation / Control",
+        "Project Management"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : Improve the PCB design of our signal emulation hardware",
+        "Mission technique mécanique : Mechanical Design**",
+        "Mission technique mécanique : Support the design and commissioning of mechanical test rigs for actuators"
+      ],
+      "mission_evidence": [
+        "We specialize in building small launch vehicles designed to deploy satellites into Low Earth Orbit (LEO) and beyond.",
+        "Together with you, we aim to revolutionize space services and help improve life on Earth.",
+        "Our international and agile team is looking for support from a motivated person as a **Intern (m/f/d) Avionics Test**.",
+        "Electrical Design**",
+        "Improve the PCB design of our signal emulation hardware",
+        "Bring up boards, troubleshoot issues, and characterize performance",
+        "Support the design and commissioning of electrical cabinets that power our test articles, emulate their inputs, and acquire data",
+        "Mechanical Design**"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "655e43b3f69596b46a",
+      "input_hash": "41b4613770d0e202aad6a8b91500916d07fc91075134c713c357b93ed7ade378",
+      "assessed_at": "2026-12-23T15:02:07.829200+00:00"
+    },
+    "2c4a79cecc21f9b435": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Robotics / Mechatronics",
+        "Quality",
+        "Supply Chain / Logistics"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : You’ll help design, build and optimize hardware systems around our quantum sensor technology.",
+        "Mission technique mécanique : As part of our Product Development team, you support multiple R&D projects and work with mechanical, electrical and optical engineers and physicists.",
+        "Mission technique mécanique : This 6-month internship is a mix of CAD design and hands-on work in a fast-paced deep-tech environment."
+      ],
+      "mission_evidence": [
+        "You’ll help design, build and optimize hardware systems around our quantum sensor technology.",
+        "As part of our Product Development team, you support multiple R&D projects and work with mechanical, electrical and optical engineers and physicists.",
+        "This 6-month internship is a mix of CAD design and hands-on work in a fast-paced deep-tech environment.",
+        "QuantumDiamonds (QD) is a novel equipment vendor from Germany which builds novel magnetic field imaging systems based on quantum sensors.",
+        "Nine of the world’s ten largest semiconductor manufacturers work with us, and our systems run in Europe, the US and Asia.",
+        "Help design, build and optimize hardware systems around our quantum sensor technology",
+        "Create CAD 3D models and 2D drawings for complex semiconductor inspection systems",
+        "Support procurement, test procedures and technical documentation"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently pursuing a Bachelor’s or Master’s degree in Mechatronics, Mechanical Engineering or a related field, or several years of hands-on experience as an engineering technician or CNC machinist"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "2c4a79cecc21f9b435",
+      "input_hash": "3cad6b03371fdeced373bff4507e660e0a24a36b9f7e62ac8c215c3c95c0920b",
+      "assessed_at": "2026-12-23T15:02:07.857462+00:00"
+    },
+    "268d35f75c501cd8c6": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Energy / Thermal",
+        "Project Management"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : A nod to the glamour and exuberance of decades past, the New York-based label takes its name from a melding of synonyms for “vintage” and “party.” Enlivened with “more-is-more” energy, Retrofête blurs the line between day and night, creating a life-of-the-party aesthetic within each design.",
+        "Mission à pertinence mécanique limitée : Assisting showroom models with dressing and coordinating looks during appointments.",
+        "Mission à pertinence mécanique limitée : Retrofête is seeking enthusiastic, proactive, and detail-oriented interns to support our wholesale team in our Paris showroom during the upcoming Market Week."
+      ],
+      "mission_evidence": [
+        "A nod to the glamour and exuberance of decades past, the New York-based label takes its name from a melding of synonyms for “vintage” and “party.” Enlivened with “more-is-more” energy, Retrofête blurs the line between day and night, creating a life-of-the-party aesthetic within each design.",
+        "Retrofête is seeking enthusiastic, proactive, and detail-oriented interns to support our wholesale team in our Paris showroom during the upcoming Market Week.",
+        "Support sales appointments with international buyers, specialty boutiques, and major retailers.",
+        "Gain insight into seasonal collections, visual merchandising, and the buying process.",
+        "Assisting with showroom setup, organization, and breakdown.",
+        "Preparing and maintaining collections for buyer appointments.",
+        "Merchandising, steaming, and organizing samples throughout market.",
+        "Welcoming buyers and assisting with client hospitality."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Fluency in English;"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris, Île-de-France, FR",
+          "evidence": [
+            "Paris, Île-de-France, FR"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "268d35f75c501cd8c6",
+      "input_hash": "1ddc9ee45878bd5d5d6bd194fee296bd68c2d581770034839347fb34e6ae9704",
+      "assessed_at": "2026-12-23T15:02:07.862355+00:00"
+    },
+    "6bf728e8d2aa7d9968": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production",
+        "Systems Integration",
+        "Automation / Control"
+      ],
+      "technical_score": 30,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : We do not build anything in this exercise, and we will not use your answer in production.",
+        "Mission à pertinence mécanique limitée : Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them.",
+        "Mission à pertinence mécanique limitée : We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization."
+      ],
+      "mission_evidence": [
+        "Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through them.",
+        "We love to use state of the art engineering methods all over the place, in software development, tech operations but you will find them also in non-tech areas through the whole organization.",
+        "You’ll be joining a team of experienced entrepreneurs who run a bootstrapped and profitable global company.",
+        "Open mind to listen, learn, share knowledge, and contribute to the growth of others and the organization.",
+        "Strong ownership and accountability for tasks, projects, products, and initiatives, proactively seeking support when needed.",
+        "Ability to think strategically and contribute to the development and execution of effective strategies.",
+        "Scalable mindset, with the ability to identify, design, and improve scalable solutions and processes.",
+        "Proactively identifying and acting on opportunities for personal, team, and organizational growth."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "PL | ES | LV | BR | PT | RS",
+          "evidence": [
+            "PL | ES | LV | BR | PT | RS"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "6bf728e8d2aa7d9968",
+      "input_hash": "32a59d97f3da8d997be5b3eeda77fda267466a0a385f8cee97f0de6b79c5327d",
+      "assessed_at": "2026-12-23T15:02:07.892115+00:00"
+    },
+    "f6a939fe8a0040b63d": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Mechanical Design",
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Materials / Processes",
+        "Energy / Thermal",
+        "Quality",
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 78,
+      "technical_reasons": [
+        "Mission technique mécanique : Contribute to the Front-End Engineering Design (FEED) study for Thermulon’s first commercial scale plant",
+        "Mission technique mécanique : Support the scale-up of Thermulon’s innovative chemical processes from laboratory by planning and conducting laboratory experiments and trials",
+        "Mission à pertinence mécanique limitée : Collaborate with the tolling plant team to optimize product and process and troubleshoot issues"
+      ],
+      "mission_evidence": [
+        "Your focus will be on supporting lab process development, scale-up projects, assisting in tolling plant projects, and contributing to FEED activities for our first commercial scale plant.",
+        "Support the scale-up of Thermulon’s innovative chemical processes from laboratory by planning and conducting laboratory experiments and trials",
+        "Collaborate with the tolling plant team to optimize product and process and troubleshoot issues",
+        "Assist in data collection, analysis, and reporting for tolling trials and scale-up experiments",
+        "Contribute to the Front-End Engineering Design (FEED) study for Thermulon’s first commercial scale plant",
+        "Develop or improve process simulations and cost models deploying appropriate software and tools, including AI",
+        "Maintain a strong commitment to safety, sustainability, and quality.",
+        "Gain experience working on a project through its full lifecycle, from concept development to implementation and delivery."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "incompatible",
+          "value": "12 months",
+          "evidence": [
+            "Duration: 12 Months"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "London, England, GB",
+          "evidence": [
+            "London, England, GB"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "incompatible",
+      "needs_human_review": true,
+      "id": "f6a939fe8a0040b63d",
+      "input_hash": "c61892a94ce4fe5e247a8f2a84025a68771f7e74ec5407e1996db86596e11874",
+      "assessed_at": "2026-12-23T15:02:07.912423+00:00"
     }
   },
   "rules_version": "missions-v1",
