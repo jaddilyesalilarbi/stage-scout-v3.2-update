@@ -1,31 +1,29 @@
 {
-  "date": "2026-12-28",
-  "observed": 3878,
-  "matches": 692,
-  "new": 41,
-  "excluded_by_language": 352,
-  "excluded_by_summer": 632,
-  "excluded_outside_europe": 1181,
-  "location_unknown_or_mixed": 189,
+  "date": "2026-12-29",
+  "observed": 3151,
+  "matches": 137,
+  "new": 7,
+  "excluded_by_language": 1546,
+  "excluded_by_summer": 107,
+  "excluded_outside_europe": 673,
+  "location_unknown_or_mixed": 79,
   "history_removed": {
     "language": 0,
     "summer": 0,
     "geography": 0
   },
   "source_counts": {
-    "ATS company discovery": 28,
-    "ATS company watchlist": 14,
-    "ATS dataset / oracle": 1200,
-    "ATS dataset / smartrecruiters": 1200,
-    "ATS dataset / successfactors": 1200,
-    "ATS direct": 121,
-    "JobSpy / indeed": 115
+    "ATS dataset / personio": 1200,
+    "ATS dataset / softgarden": 566,
+    "ATS dataset / workable": 1200,
+    "ATS direct": 119,
+    "JobSpy / indeed": 66
   },
   "source_health": {
     "attempted": 29,
-    "completed": 24,
-    "timed_out": 0,
-    "failed_or_error": 5,
+    "completed": 25,
+    "timed_out": 1,
+    "failed_or_error": 3,
     "skipped_budget": 0,
     "total_sources_planned": 29,
     "sources": [
@@ -33,27 +31,12 @@
         "stage": "direct",
         "name": "Planet Labs",
         "status": "completed",
-        "count": 121,
-        "duration_seconds": 0.8
+        "count": 119,
+        "duration_seconds": 1.1
       },
       {
         "stage": "watchlist",
-        "name": "McPhy",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.5,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Mecachrome",
+        "name": "Nanosurf",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.3,
@@ -68,44 +51,27 @@
       },
       {
         "stage": "watchlist",
-        "name": "METTLER TOLEDO",
+        "name": "Naval Group",
         "status": "completed",
-        "count": 11,
-        "duration_seconds": 17.5,
-        "scan_info": {
-          "outcome": "scanned",
-          "method": "user_url",
-          "resolved_url": "https://mt.avature.net",
-          "raw_postings": 11,
-          "candidate_urls": [
-            "https://mt.avature.net"
-          ],
-          "message": "Page ATS publique parcourue"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Michelin",
-        "status": "error",
         "count": 0,
-        "duration_seconds": 7.5,
+        "duration_seconds": 1.3,
         "scan_info": {
-          "outcome": "error",
+          "outcome": "unsupported_url",
           "method": "directory",
-          "resolved_url": "https://michelinhr.wd3.myworkdayjobs.com/michelin",
+          "resolved_url": "",
           "raw_postings": 0,
           "candidate_urls": [
-            "https://michelinhr.wd3.myworkdayjobs.com/michelin"
+            "https://dcns-recrute.talent-soft.com"
           ],
-          "message": "ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=0: None"
+          "message": "Connecteur ATS indisponible pour cette URL: Could not recognize an ATS from 'https://dcns-recrute.talent-soft.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 i"
         }
       },
       {
         "stage": "watchlist",
-        "name": "Mikajaki",
+        "name": "NEO2",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.0,
+        "duration_seconds": 1.3,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -117,24 +83,52 @@
       },
       {
         "stage": "watchlist",
-        "name": "Mikron",
+        "name": "Newcleo",
         "status": "completed",
-        "count": 3,
-        "duration_seconds": 34.1,
+        "count": 0,
+        "duration_seconds": 1.3,
         "scan_info": {
-          "outcome": "scanned",
+          "outcome": "not_found",
           "method": "directory",
-          "resolved_url": "https://recruiting.paylocity.com/Recruiting/Jobs/All/bbccfd42-1e31-4028-9eae-6012cebdd33c",
-          "raw_postings": 3,
-          "candidate_urls": [
-            "https://recruiting.paylocity.com/Recruiting/Jobs/All/bbccfd42-1e31-4028-9eae-6012cebdd33c"
-          ],
-          "message": "Page ATS publique parcourue"
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
         }
       },
       {
         "stage": "watchlist",
-        "name": "MindMaze",
+        "name": "Niryo",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.3,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Novartis Engineering / Technical R&D",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.3,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "ONERA",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.2,
@@ -149,10 +143,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "MobyFly",
+        "name": "OPmobility / Plastic Omnium",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1,
+        "duration_seconds": 1.2,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -164,10 +158,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "Moon Surgical",
+        "name": "Orano",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.0,
+        "duration_seconds": 1.3,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -179,10 +173,10 @@
       },
       {
         "stage": "watchlist",
-        "name": "NAAREA",
+        "name": "Parker Hannifin",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1,
+        "duration_seconds": 1.3,
         "scan_info": {
           "outcome": "not_found",
           "method": "directory",
@@ -194,138 +188,137 @@
       },
       {
         "stage": "jobspy",
-        "name": "stage ing\u00e9nieur industrialisation @ France",
+        "name": "structural engineering internship @ Basel",
         "status": "completed",
-        "count": 35,
-        "duration_seconds": 1.1
-      },
-      {
-        "stage": "jobspy",
-        "name": "PFE ing\u00e9nieur m\u00e9canique @ France",
-        "status": "completed",
-        "count": 33,
+        "count": 3,
         "duration_seconds": 0.9
       },
       {
         "stage": "jobspy",
-        "name": "mechanical engineering intern @ Switzerland",
-        "status": "completed",
-        "count": 33,
-        "duration_seconds": 0.9
-      },
-      {
-        "stage": "jobspy",
-        "name": "master thesis mechanical engineering @ Lausanne",
-        "status": "completed",
-        "count": 2,
-        "duration_seconds": 0.7
-      },
-      {
-        "stage": "jobspy",
-        "name": "systems engineering internship @ Geneva",
+        "name": "mechatronics internship @ Neuchatel",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 0.6
-      },
-      {
-        "stage": "jobspy",
-        "name": "mechanical design intern @ Zurich",
-        "status": "completed",
-        "count": 12,
         "duration_seconds": 0.8
       },
       {
-        "stage": "discovery",
-        "name": "Dornier",
+        "stage": "jobspy",
+        "name": "engineering master thesis @ Switzerland",
         "status": "completed",
-        "count": 28,
-        "duration_seconds": 4.0
-      },
-      {
-        "stage": "discovery",
-        "name": "OHB",
-        "status": "error",
-        "count": 0,
+        "count": 27,
         "duration_seconds": 1.0
       },
       {
+        "stage": "jobspy",
+        "name": "mechanical internship @ Bern",
+        "status": "completed",
+        "count": 1,
+        "duration_seconds": 0.8
+      },
+      {
+        "stage": "jobspy",
+        "name": "mechanical design internship @ Eindhoven",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 0.8
+      },
+      {
+        "stage": "jobspy",
+        "name": "mechanical engineering internship @ Delft",
+        "status": "completed",
+        "count": 35,
+        "duration_seconds": 1.2
+      },
+      {
         "stage": "discovery",
-        "name": "Beyond Gravity",
+        "name": "Siemens Energy",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.3
+      },
+      {
+        "stage": "discovery",
+        "name": "GE Vernova",
+        "status": "error",
+        "count": 0,
+        "duration_seconds": 6.3
+      },
+      {
+        "stage": "discovery",
+        "name": "Northvolt",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.2
       },
       {
         "stage": "discovery",
-        "name": "Sonceboz",
+        "name": "Airbus Defence and Space",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 1.3
       },
       {
         "stage": "discovery",
-        "name": "Wandercraft",
+        "name": "Safran",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.2
+        "duration_seconds": 1.7
       },
       {
         "stage": "discovery",
-        "name": "Lilium",
+        "name": "Safran Landing Systems",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 1.3
       },
       {
         "stage": "discovery",
-        "name": "Joby Aviation",
+        "name": "CEA",
         "status": "error",
         "count": 0,
-        "duration_seconds": 5.7
+        "duration_seconds": 1.3
       },
       {
         "stage": "discovery",
-        "name": "Alstom",
+        "name": "ABB",
         "status": "error",
         "count": 0,
-        "duration_seconds": 1.0
+        "duration_seconds": 1.3
       },
       {
         "stage": "ats",
-        "name": "ATS provider: smartrecruiters",
+        "name": "ATS provider: workable",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 39.0
+        "duration_seconds": 7.7
       },
       {
         "stage": "ats",
-        "name": "ATS provider: successfactors",
+        "name": "ATS provider: personio",
         "status": "completed",
         "count": 1200,
-        "duration_seconds": 55.6
+        "duration_seconds": 9.2
       },
       {
         "stage": "ats",
-        "name": "ATS provider: oracle",
+        "name": "ATS provider: softgarden",
         "status": "completed",
-        "count": 1200,
-        "duration_seconds": 60.6
+        "count": 566,
+        "duration_seconds": 8.5
       },
       {
         "stage": "ats",
-        "name": "ATS provider: icims",
-        "status": "error",
+        "name": "ATS provider: eures",
+        "status": "timeout",
         "count": 0,
-        "duration_seconds": 0.7
+        "duration_seconds": 80.2
       }
     ]
   },
   "errors": [
-    "Watchlist Michelin: ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=0: None",
-    "Company discovery OHB: ScraperError: Could not recognize an ATS from 'https://career-ohb.csod.com/ux/ats/careersite/1/home?c=career-ohb'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
-    "Company discovery Joby Aviation: RetryExhaustedError: iCIMSScraper('jobyaviation'): GET https://careers-jobyaviation.icims.com/jobs/search failed after 3 attempts: [Errno -2] Name or service not known",
-    "Company discovery Alstom: ScraperError: Could not recognize an ATS from 'https://jobsearch.alstom.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
-    "ATS source sweep icims: ManifestError: Source icims is not present in manifest"
+    "Company discovery GE Vernova: ScraperError: Workday gave up after 3 retries at offset=0: None",
+    "Company discovery CEA: ScraperError: Could not recognize an ATS from 'https://cea-recrute.talent-soft.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
+    "Company discovery ABB: ScraperError: Could not recognize an ATS from 'https://careers.abb'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
+    "TIMEOUT ats / ATS provider: eures: exceeded 80s; other sources will continue"
   ],
   "notes": "Third-party jobs must be rechecked on the official employer page."
 }
