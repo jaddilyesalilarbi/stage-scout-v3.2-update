@@ -198911,8 +198911,8 @@
       "constraint_status": "unknown",
       "needs_human_review": true,
       "id": "4f1ec166843ce8d937",
-      "input_hash": "a7bcb40c29596db417437a3ebb9659ae0210ebd711cf12a0fdeda4a30fd90840",
-      "assessed_at": "2026-11-12T16:06:55.650327+00:00"
+      "input_hash": "7e01c9a5fed9502da63217a706c9eb777fa16de32f482b973f3ffe53a0fabb37",
+      "assessed_at": "2026-12-30T15:23:09.937203+00:00"
     },
     "fdef43860efb2dbac9": {
       "rules_version": "missions-v1",
@@ -372141,8 +372141,8 @@
       "constraint_status": "incompatible",
       "needs_human_review": true,
       "id": "73a84bd9cd1a7e8675",
-      "input_hash": "9ef56b07344eb6c6421d0ad0616ee442c753b48a9ec6d2923774a6c78eba59b0",
-      "assessed_at": "2026-12-18T14:09:13.022396+00:00"
+      "input_hash": "6cd9fb3f8c449f8fa866ef3388c2c3190755f82a285bad3e6726f45f2d621fe6",
+      "assessed_at": "2026-12-30T15:23:09.926327+00:00"
     },
     "ecb384c31332e24931": {
       "rules_version": "missions-v1",
@@ -392372,8 +392372,8 @@
       "constraint_status": "incompatible",
       "needs_human_review": true,
       "id": "ca0ac0cd33bad3bab6",
-      "input_hash": "c7cfc1cddd8aa5709cf02be4c4ad873b85bc841a286937536db5fafa862064c0",
-      "assessed_at": "2026-12-24T15:00:35.767642+00:00"
+      "input_hash": "229d2386c2482dc246f45d58d75f1c222656112952baec0f4b8d01dcb9b06f23",
+      "assessed_at": "2026-12-30T15:23:09.567812+00:00"
     },
     "4e9e1596c7580ca55b": {
       "rules_version": "missions-v1",
@@ -406793,6 +406793,762 @@
       "id": "54148a721a6f8fcb11",
       "input_hash": "85cd2d3ebc26349e4935e60f5407992ef7de64755a0502681c1f30cfe0708ab3",
       "assessed_at": "2026-12-29T15:55:35.309330+00:00"
+    },
+    "492acab734e077d9aa": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "medium",
+      "pdm_label": "Potentiel PDM à préciser",
+      "pdm_explicit": false,
+      "pdm_reason": "Une mission technique de conception ou d'étude est identifiée ; autonomie, question de recherche et livrable académique restent à préciser.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Testing / Validation",
+        "Manufacturing / Production"
+      ],
+      "technical_score": 44,
+      "technical_reasons": [
+        "Mission technique mécanique : In this role you’ll perform repairs and maintenance on our production equipment, both electrical and mechanical.",
+        "Mission à pertinence mécanique limitée : We have everything in one place—from product development, production, marketing and sales (and everything in between and around).",
+        "Mission à pertinence mécanique limitée : Most of your time will be spent troubleshooting and/or maintaining."
+      ],
+      "mission_evidence": [
+        "In this role you’ll perform repairs and maintenance on our production equipment, both electrical and mechanical.",
+        "Most of your time will be spent troubleshooting and/or maintaining.",
+        "You’ll work in the Preparation, Processing, and Packing departments at our plant.",
+        "### **“****We keep testing, tinkering, and trying again.",
+        "An interesting and rewarding internship where you’ll learn a lot, develop yourself, and graduate;",
+        "We have everything in one place—from product development, production, marketing and sales (and everything in between and around)."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "492acab734e077d9aa",
+      "input_hash": "b3afcc3392396f124315f00ff552a9fc91f0c91cdcb668fa5b7af001b0169ace",
+      "assessed_at": "2026-12-30T15:23:09.401342+00:00"
+    },
+    "c9942fee9d2c07e362": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : You’ll support the planning and running of our own events and our presence at external events.",
+        "Mission à pertinence mécanique limitée : Support planning and retro-planning for Qonto-owned events and external Italian events, from first idea to follow-up.",
+        "Mission à pertinence mécanique limitée : Coordinate suppliers and internal teams (finance, procurement, design, legal) and keep our Notion event pages up to date."
+      ],
+      "mission_evidence": [
+        "You’ll support the planning and running of our own events and our presence at external events.",
+        "Support planning and retro-planning for Qonto-owned events and external Italian events, from first idea to follow-up.",
+        "Coordinate suppliers and internal teams (finance, procurement, design, legal) and keep our Notion event pages up to date.",
+        "Track expenses in the budget file and help with admin in tools like Coupa.",
+        "Check printed assets with design and brand so everything is on brand.",
+        "Bring your own ideas for events and booths, and help track attendance, leads and attendee feedback.",
+        "Very organized: you like having a process and breaking work into clear steps.",
+        "Learn to build an event from zero: attendees, hosts, logistics, everything."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6-12 months",
+          "evidence": [
+            "Event Intern, Italy** (Milan, hybrid, 6-12 months, full-time)"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en, it",
+          "evidence": [
+            "You are fluent in Italian and English."
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Milan, Italy",
+          "evidence": [
+            "Milan, Italy"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "A master’s student doing an internship for academic credit, available full-time (40h/week) for at least 6 months, preferably 10-12."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "c9942fee9d2c07e362",
+      "input_hash": "4d33d2cec51435d49cdadc9d189b380133e7e636af223fbae236c3dcf0a31062",
+      "assessed_at": "2026-12-30T15:23:09.486380+00:00"
+    },
+    "60deab25aee59f4a35": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+      ],
+      "technical_categories": [
+        "Other"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Dans le cadre de votre stage, vous participez aux missions suivantes :",
+        "Mission à pertinence mécanique limitée : Suivi des campagnes digitales Meta",
+        "Mission à pertinence mécanique limitée : Réalisation et envoi de newsletters"
+      ],
+      "mission_evidence": [
+        "Dans le cadre de votre stage, vous participez aux missions suivantes :",
+        "Suivi des campagnes digitales Meta",
+        "Réalisation et envoi de newsletters"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 mois",
+          "evidence": [
+            "Durée : 6 mois (avec convention de stage obligatoire), stage à temps complet (35h/semaine)"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "Début : février 2027",
+          "evidence": [
+            "Début : février 2027"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Europe, France, Paris",
+          "evidence": [
+            "Europe, France, Paris"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "Durée : 6 mois (avec convention de stage obligatoire), stage à temps complet (35h/semaine)",
+          "evidence": [
+            "Durée : 6 mois (avec convention de stage obligatoire), stage à temps complet (35h/semaine)"
+          ],
+          "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "60deab25aee59f4a35",
+      "input_hash": "7ca650178c62d529be3c155c9385c70222cb51810c726127626124f7a3bff719",
+      "assessed_at": "2026-12-30T15:23:09.499330+00:00"
+    },
+    "f210a8680fe16f536b": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Date de début : Début publié ; disponibilité du candidat à confirmer.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+      ],
+      "technical_categories": [
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Dans le cadre de votre stage, vous accompagnez la création et l’adaptation de visuels pour les différents supports de communication digitale des réseaux Sony Music France et labels, et participez à la conception visuelle de présentations internes ou externes à travers les missions suivantes :",
+        "Mission à pertinence mécanique limitée : Concevoir et décliner des visuels statiques pour les réseaux sociaux des labels et de Sony Music France (jour de sortie, jeux-concours, certifications, nominations des artistes aux prix …)",
+        "Mission à pertinence mécanique limitée : Coordination avec le.la community manager**"
+      ],
+      "mission_evidence": [
+        "Dans le cadre de votre stage, vous accompagnez la création et l’adaptation de visuels pour les différents supports de communication digitale des réseaux Sony Music France et labels, et participez à la conception visuelle de présentations internes ou externes à travers les missions suivantes :",
+        "Concevoir et décliner des visuels statiques pour les réseaux sociaux des labels et de Sony Music France (jour de sortie, jeux-concours, certifications, nominations des artistes aux prix …)",
+        "Coordination avec le.la community manager**",
+        "Assurer la livraison des éléments graphiques dans les délais requis pour respecter le planning éditorial",
+        "Conception de présentations**",
+        "Réaliser et mettre en forme des présentations à destination d’interlocuteurs internes (direction, équipes label) ou externes (marques, partenaires)",
+        "Veiller à la cohérence graphique et à la lisibilité des supports"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 mois",
+          "evidence": [
+            "Durée : 6 mois minimum (avec convention de stage obligatoire), stage à temps complet uniquement (35h/semaine)"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "Début : janvier 2027",
+          "evidence": [
+            "Début : janvier 2027"
+          ],
+          "reason": "Début publié ; disponibilité du candidat à confirmer."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Europe, France, Paris",
+          "evidence": [
+            "Europe, France, Paris"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "Durée : 6 mois minimum (avec convention de stage obligatoire), stage à temps complet uniquement (35h/semaine)",
+          "evidence": [
+            "Durée : 6 mois minimum (avec convention de stage obligatoire), stage à temps complet uniquement (35h/semaine)"
+          ],
+          "reason": "Condition d'éligibilité publiée ; nationalité, autorisation ou convention du candidat à vérifier."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "f210a8680fe16f536b",
+      "input_hash": "b26513337f71e1a0fd770c2d6dbe9dcb5031adafe2f02f86049ed1125cf6bea5",
+      "assessed_at": "2026-12-30T15:23:09.508904+00:00"
+    },
+    "d47f13cd4253cd65a0": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Langues exigées publiées ; compétences linguistiques du candidat inconnues.",
+        "Formation : Discipline exigée à vérifier avec le master mécanique EPFL.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Systems Integration",
+        "Automation / Control",
+        "Quality"
+      ],
+      "technical_score": 12,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Propulsés par des talents exceptionnels et WPP Open, notre plateforme de marketing agentique, nous déployons l’IA à grande échelle pour aider nos clients à naviguer dans un monde en pleines mutations et à optimiser leurs investissements marketing.",
+        "Mission à pertinence mécanique limitée : WPP Media est le collectif média global de WPP.",
+        "Mission à pertinence mécanique limitée : Dans un monde où les médias sont omniprésents nous regroupons la meilleure plateforme, les meilleurs talents et les meilleurs partenaires pour développer les solutions les plus innovantes, offrant une croissance inégalée à nos clients."
+      ],
+      "mission_evidence": [
+        "Propulsés par des talents exceptionnels et WPP Open, notre plateforme de marketing agentique, nous déployons l’IA à grande échelle pour aider nos clients à naviguer dans un monde en pleines mutations et à optimiser leurs investissements marketing.",
+        "WPP Media est le collectif média global de WPP.",
+        "Dans un monde où les médias sont omniprésents nous regroupons la meilleure plateforme, les meilleurs talents et les meilleurs partenaires pour développer les solutions les plus innovantes, offrant une croissance inégalée à nos clients.",
+        "Être **Extraordinaire** en favorisant un leadership collectif qui inspire une créativité véritablement transformationnelle.",
+        "Diriger avec **Optimisme** en stimulant activement la croissance et le développement pour mobiliser l'ensemble de notre organisation.",
+        "Au sein de WPP Media, l'équipe Consulting de l'entité Data Tech & Analytics (DTA) intègre la data et les technologies de pointe au cœur des stratégies médias de nos agences, avec une expertise forte sur l'intelligence artificielle et la data collaboration.",
+        "Vous intervenez en support sur le pilotage de projets data pour des marques majeures (assurance, grande consommation, restauration rapide).",
+        "Vous bénéficierez d'un encadrement de proximité pour développer rapidement vos compétences et votre autonomie."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "compatible",
+          "value": "6 mois",
+          "evidence": [
+            "À la recherche d'un stage d'une durée de 6 mois (5 mois minimum)"
+          ],
+          "reason": "Durée comparée à l'intervalle souhaité fourni dans le profil ; ce n'est pas une restriction administrative."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "en",
+          "evidence": [
+            "Anglais courant (niveau B2 / C1) à l'oral comme à l'écrit, indispensable pour évoluer au sein d'un écosystème international et intervenir sur des réunions et documentations en anglais"
+          ],
+          "reason": "Langues exigées publiées ; compétences linguistiques du candidat inconnues."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "Paris, France",
+          "evidence": [
+            "Paris, France"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Étudiant(e) en formation supérieure de niveau Bac+4 ou Bac+5, en école de commerce, université ou filière spécialisée en marketing, digital ou data"
+          ],
+          "reason": "Discipline exigée à vérifier avec le master mécanique EPFL."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "d47f13cd4253cd65a0",
+      "input_hash": "da14c681a63c6b2416d1bd424a2471fbfe74b712e59421a487b639725cf1a747",
+      "assessed_at": "2026-12-30T15:23:09.538291+00:00"
+    },
+    "88af6cc1ed678e6b9a": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Robotics / Mechatronics",
+        "Automation / Control",
+        "Energy / Thermal"
+      ],
+      "technical_score": 82,
+      "technical_reasons": [
+        "Mission technique mécanique : Model HV-architecture concepts and relevant components, such as battery packs, inverters, motors, converters and auxiliary loads, incorporating relevant inputs from LV network.",
+        "Mission technique mécanique : Currently pursuing a Bachelor’s or Master’s degree in Automotive Engineering, Electrical Engineering, Mechatronics, Systems & Control or a related technical field",
+        "Mission à pertinence mécanique limitée : Conduct a benchmark study of available simulation software to identify the best fit for our modeling requirements"
+      ],
+      "mission_evidence": [
+        "As an intern, you will be responsible for recruiting new students for DAF and act as the primary point of contact for both the organization and the students in regards to internships.",
+        "Conduct a benchmark study of available simulation software to identify the best fit for our modeling requirements",
+        "Define, gather and calculate relevant parameters from datasheets and test data",
+        "Define simulation assumptions, model limitations and verification methodology to ensure model credibility and traceability",
+        "Model HV-architecture concepts and relevant components, such as battery packs, inverters, motors, converters and auxiliary loads, incorporating relevant inputs from LV network.",
+        "The model shall output relevant powertrain signals in nominal and fault scenarios, preferable modular and structured blocks to ensure components are easily swapped between different vehicle variants",
+        "Validate and calibrate the model using empirical test data and real-world drive cycles from physical trucks",
+        "Simulate critical real-life scenarios, including vehicle power-up/power-down sequences, nominal driving, fast charging, and emergency events"
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Currently pursuing a Bachelor’s or Master’s degree in Automotive Engineering, Electrical Engineering, Mechatronics, Systems & Control or a related technical field"
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "88af6cc1ed678e6b9a",
+      "input_hash": "5964476c8335da9b688e7f9cec600cc0409488ff9f6ac6a4d9c93dbd2dcde8b0",
+      "assessed_at": "2026-12-30T15:23:09.636134+00:00"
+    },
+    "6cbe597dedced4d203": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Automation / Control",
+        "Materials / Processes"
+      ],
+      "technical_score": 80,
+      "technical_reasons": [
+        "Mission technique mécanique : Topics include Machine Learning, trading / market mechanics, C++, statistics, and our research process for signal generation",
+        "Mission technique mécanique : Recent hires include students from fields such as Electrical Engineering, Statistics, Physics, Neuroscience, Materials Science, Operations Research, and more.",
+        "Mission à pertinence mécanique limitée : We build predictive models from big data and develop algorithms to automatically execute trades in dozens of financial exchanges around the world."
+      ],
+      "mission_evidence": [
+        "Jump Trading Group is committed to world class research.",
+        "We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets.",
+        "At Jump, research outcomes drive more than superior risk adjusted returns.",
+        "We build predictive models from big data and develop algorithms to automatically execute trades in dozens of financial exchanges around the world.",
+        "At Jump you will have the opportunity to contribute in a blend of three roles – quant researcher / data scientist, trader, and software developer – based on your incoming skills and background, interest and curiosity, and the new skills and industry knowledge that you will learn at Jump.",
+        "As an M1/M2 research intern, you’ll first undertake an intensive research project, during which time you’ll work closely with a mentor from one of our trading teams.",
+        "Possible research topics are varied and can be tailored to suit specific interests or academic requirements.",
+        "The training consists of in-house courses and trading simulation developed and delivered by our own experienced researchers, traders, and developers."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "compatible",
+          "value": "London; Paris",
+          "evidence": [
+            "London; Paris"
+          ],
+          "reason": "Localisation en Europe."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "6cbe597dedced4d203",
+      "input_hash": "76f65763829f2acfcd9468e651d6dc87fda25335024b71c5e77443943bf1b982",
+      "assessed_at": "2026-12-30T15:23:09.708081+00:00"
+    },
+    "81cf06e26a953f8ed4": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "low",
+      "pdm_label": "Faible potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions décrites relèvent surtout de l'exécution, du suivi ou du support, sans démarche de conception / investigation établie.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Localisation ambiguë ou non reconnue.",
+        "Formation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "Automation / Control",
+        "Energy / Thermal",
+        "Supply Chain / Logistics",
+        "Project Management"
+      ],
+      "technical_score": 18,
+      "technical_reasons": [
+        "Mission à pertinence mécanique limitée : Penta is a leading corporate affairs advisory firm that helps organizations predict what matters and shape outcomes.",
+        "Mission à pertinence mécanique limitée : Our clients include many of the world's most influential organizations across technology, financial services, energy, healthcare, and other sectors, including over 25% of the Fortune 100.",
+        "Mission à pertinence mécanique limitée : As a Media Intelligence Intern, you will support Penta’s Intelligence division across both our proprietary insights and real-time monitoring services, helping global clients understand stakeholder sentiment, media coverage, and emerging risks."
+      ],
+      "mission_evidence": [
+        "Penta is a leading corporate affairs advisory firm that helps organizations predict what matters and shape outcomes.",
+        "Our clients include many of the world's most influential organizations across technology, financial services, energy, healthcare, and other sectors, including over 25% of the Fortune 100.",
+        "As a Media Intelligence Intern, you will support Penta’s Intelligence division across both our proprietary insights and real-time monitoring services, helping global clients understand stakeholder sentiment, media coverage, and emerging risks.",
+        "You will work with large volumes of news, media, and proprietary data to produce both real-time outputs and longer-form analysis, contributing to alerts, briefings, and client and industry facing reports on reputation, topic trends, and stakeholder views.",
+        "Your work will involve tracking developments as they unfold, identifying key drivers behind trends, creating visualizations, and translating data into clear, actionable insights.",
+        "Working alongside our analysts, you will use industry-leading media aggregation and analytics tools to monitor coverage in real time while building structured analyses.",
+        "You will support the delivery of alerts, briefings, and reports, helping clients respond to media developments as they happen while also contributing to deeper insights that inform planning, strategy, and decision-making.",
+        "This role is ideal for an ambitious and analytically minded early-career professional interested in media analysis, business intelligence, and stakeholder insights, and offers training, mentorship, and professional development within a fast-paced and dynamic team."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "5-7 months mentioned",
+          "evidence": [
+            "5-7 months mentioned"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "Washington, D.C, New York City, and Remote",
+          "evidence": [
+            "Washington, D.C, New York City, and Remote"
+          ],
+          "reason": "Localisation ambiguë ou non reconnue."
+        },
+        "education": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "81cf06e26a953f8ed4",
+      "input_hash": "03b9f457d1c7641c19f241960e6823c08519a070489b74b5fde78dbd58d8b5bb",
+      "assessed_at": "2026-12-30T15:23:09.725316+00:00"
+    },
+    "2528c1e5e09c4611f1": {
+      "rules_version": "missions-v1",
+      "pdm_potential": "high",
+      "pdm_label": "Fort potentiel PDM",
+      "pdm_explicit": false,
+      "pdm_reason": "Les missions associent conception ou investigation à une démarche de modélisation, comparaison ou validation technique.",
+      "pdm_confidence": "high",
+      "missing_information": [
+        "Accord académique EPFL et encadrement du PDM à confirmer.",
+        "Durée : Durée structurée publiée ; comparaison à confirmer.",
+        "Date de début : Information non précisée dans l'offre.",
+        "Langues : Information non précisée dans l'offre.",
+        "Localisation : Information non précisée dans l'offre.",
+        "Éligibilité : Information non précisée dans l'offre."
+      ],
+      "technical_categories": [
+        "R&D / Product Development",
+        "Simulation / CAE",
+        "Testing / Validation",
+        "Automation / Control",
+        "Energy / Thermal"
+      ],
+      "technical_score": 100,
+      "technical_reasons": [
+        "Mission technique mécanique : Assist in the development and validation of electrochemical, thermal, and degradation models of lithium-ion batteries.",
+        "Mission technique mécanique : Explore emerging methods such as machine learning and Physics-Informed Neural Networks (PINNs) for battery modeling.",
+        "Mission technique mécanique : Exposure to battery modeling, electrochemistry, or BMS concepts."
+      ],
+      "mission_evidence": [
+        "BatAI, a product of EApps Global, is revolutionizing battery performance management with smart, data-driven analytics.",
+        "Founded in October 2024, BatAI builds on EApps Technologies’ decade-long expertise in IT consulting and product innovation.",
+        "Assist in the development and validation of electrochemical, thermal, and degradation models of lithium-ion batteries.",
+        "Implement and test numerical solvers and reduced-order models under the guidance of senior engineers.",
+        "Work with Python, SQL, and engineering simulation tools to process and analyze data.",
+        "Support model validation using experimental datasets from cross-functional teams.",
+        "Document workflows, maintain version control, and contribute to collaborative modeling efforts.",
+        "Explore emerging methods such as machine learning and Physics-Informed Neural Networks (PINNs) for battery modeling."
+      ],
+      "constraints": {
+        "duration": {
+          "status": "unknown",
+          "value": "Not specified",
+          "evidence": [
+            "Not specified"
+          ],
+          "reason": "Durée structurée publiée ; comparaison à confirmer."
+        },
+        "start_date": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "languages": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "location": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        },
+        "education": {
+          "status": "compatible",
+          "value": "Master / ingénieur",
+          "evidence": [
+            "Pursuing or recently completed a Master’s or PhD in chemical engineering, mechanical engineering, materials science, applied physics, or related fields."
+          ],
+          "reason": "Niveau master / ingénieur compatible avec le master EPFL du profil."
+        },
+        "eligibility": {
+          "status": "unknown",
+          "value": "",
+          "evidence": [],
+          "reason": "Information non précisée dans l'offre."
+        }
+      },
+      "constraint_status": "unknown",
+      "needs_human_review": true,
+      "id": "2528c1e5e09c4611f1",
+      "input_hash": "5901d965dc49687e3d63833fc49e430365692a008d04ef201b6ec2afd523a033",
+      "assessed_at": "2026-12-30T15:23:09.830781+00:00"
     }
   },
   "rules_version": "missions-v1",
