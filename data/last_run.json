@@ -1,29 +1,30 @@
 {
-  "date": "2026-12-31",
-  "observed": 3834,
-  "matches": 631,
-  "new": 10,
-  "excluded_by_language": 390,
-  "excluded_by_summer": 595,
-  "excluded_outside_europe": 1336,
-  "location_unknown_or_mixed": 133,
+  "date": "2027-01-01",
+  "observed": 4295,
+  "matches": 468,
+  "new": 354,
+  "excluded_by_language": 2139,
+  "excluded_by_summer": 114,
+  "excluded_outside_europe": 662,
+  "location_unknown_or_mixed": 89,
   "history_removed": {
     "language": 0,
     "summer": 0,
     "geography": 0
   },
   "source_counts": {
-    "ATS dataset / oracle": 1200,
-    "ATS dataset / smartrecruiters": 1200,
-    "ATS dataset / successfactors": 1200,
-    "ATS direct": 114,
-    "JobSpy / indeed": 120
+    "ATS dataset / eures": 1200,
+    "ATS dataset / personio": 1200,
+    "ATS dataset / softgarden": 570,
+    "ATS dataset / workable": 1200,
+    "ATS direct": 113,
+    "JobSpy / indeed": 12
   },
   "source_health": {
     "attempted": 29,
-    "completed": 23,
+    "completed": 24,
     "timed_out": 0,
-    "failed_or_error": 6,
+    "failed_or_error": 5,
     "skipped_budget": 0,
     "total_sources_planned": 29,
     "sources": [
@@ -31,12 +32,27 @@
         "stage": "direct",
         "name": "Planet Labs",
         "status": "completed",
-        "count": 114,
-        "duration_seconds": 1.0
+        "count": 113,
+        "duration_seconds": 0.8
       },
       {
         "stage": "watchlist",
-        "name": "Rea Diagnostics SA",
+        "name": "Rossignol",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.2,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "RUAG",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.1,
@@ -51,279 +67,262 @@
       },
       {
         "stage": "watchlist",
-        "name": "Renault Group",
+        "name": "Saab Bofors Dynamics Switzerland Ltd.",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.1,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Safran",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.9,
+        "scan_info": {
+          "outcome": "scanned",
+          "method": "directory",
+          "resolved_url": "https://safransed.bamboohr.com/careers",
+          "raw_postings": 0,
+          "candidate_urls": [
+            "https://safransed.bamboohr.com/careers"
+          ],
+          "message": "Page ATS publique parcourue"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Safran Aircraft Engines",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.0,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Safran Electronics & Defense",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.0,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Safran Landing Systems",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.0,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Safran Nacelles",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.0,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Safran Seats",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 1.0,
+        "scan_info": {
+          "outcome": "not_found",
+          "method": "directory",
+          "resolved_url": "",
+          "raw_postings": 0,
+          "candidate_urls": [],
+          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+        }
+      },
+      {
+        "stage": "watchlist",
+        "name": "Saft",
         "status": "error",
         "count": 0,
-        "duration_seconds": 7.6,
+        "duration_seconds": 5.0,
         "scan_info": {
           "outcome": "error",
-          "method": "directory",
-          "resolved_url": "https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers",
+          "method": "user_url",
+          "resolved_url": "https://careers-saft.icims.com",
           "raw_postings": 0,
           "candidate_urls": [
-            "https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers"
+            "https://careers-saft.icims.com"
           ],
-          "message": "ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=40: None"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Richemont International SA",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.0,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Rieter",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.1,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "RigiTech",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.1,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Robocath",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.1,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Roche Diagnostics",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.1,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Rolex",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.0,
-        "scan_info": {
-          "outcome": "unsupported_url",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [
-            "https://carriere-rolex.com",
-            "https://www.carrieres-rolex.com"
-          ],
-          "message": "Connecteur ATS indisponible pour cette URL: Could not recognize an ATS from 'https://www.carrieres-rolex.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Rollomatic SA",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.0,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
-        }
-      },
-      {
-        "stage": "watchlist",
-        "name": "Romande Energie SA",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.1,
-        "scan_info": {
-          "outcome": "not_found",
-          "method": "directory",
-          "resolved_url": "",
-          "raw_postings": 0,
-          "candidate_urls": [],
-          "message": "Aucune URL ATS correspondant exactement \u00e0 cette entreprise dans l'annuaire"
+          "message": "ATS fetch error: RetryExhaustedError: iCIMSScraper('saft'): GET https://careers-saft.icims.com/jobs/search failed after 3 attempts: [Errno -2] Name or service not known"
         }
       },
       {
         "stage": "jobspy",
-        "name": "aerospace engineering intern @ Bristol",
+        "name": "mechanical engineering intern @ Vienna",
         "status": "completed",
-        "count": 7,
+        "count": 2,
         "duration_seconds": 0.7
       },
       {
         "stage": "jobspy",
-        "name": "mechanical engineering internship @ Oxford",
+        "name": "mechanical engineering internship @ Milan",
         "status": "completed",
-        "count": 15,
-        "duration_seconds": 0.8
+        "count": 1,
+        "duration_seconds": 0.7
       },
       {
         "stage": "jobspy",
-        "name": "engineering internship @ Dublin",
-        "status": "completed",
-        "count": 35,
-        "duration_seconds": 1.0
-      },
-      {
-        "stage": "jobspy",
-        "name": "mechanical design intern @ Munich",
-        "status": "completed",
-        "count": 22,
-        "duration_seconds": 0.8
-      },
-      {
-        "stage": "jobspy",
-        "name": "mechanical engineering internship english @ Berlin",
-        "status": "completed",
-        "count": 10,
-        "duration_seconds": 0.8
-      },
-      {
-        "stage": "jobspy",
-        "name": "master thesis mechanical english @ Germany",
-        "status": "completed",
-        "count": 31,
-        "duration_seconds": 0.8
-      },
-      {
-        "stage": "discovery",
-        "name": "GE Vernova",
-        "status": "error",
-        "count": 0,
-        "duration_seconds": 6.1
-      },
-      {
-        "stage": "discovery",
-        "name": "Northvolt",
+        "name": "mechanical design intern @ Turin",
         "status": "completed",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 0.6
+      },
+      {
+        "stage": "jobspy",
+        "name": "aerospace internship @ Rome",
+        "status": "completed",
+        "count": 0,
+        "duration_seconds": 0.6
+      },
+      {
+        "stage": "jobspy",
+        "name": "mechanical engineering internship @ Barcelona",
+        "status": "completed",
+        "count": 8,
+        "duration_seconds": 0.8
+      },
+      {
+        "stage": "jobspy",
+        "name": "mechanical intern @ Stockholm",
+        "status": "completed",
+        "count": 1,
+        "duration_seconds": 0.6
       },
       {
         "stage": "discovery",
-        "name": "Airbus Defence and Space",
+        "name": "Primeo Energie",
         "status": "completed",
         "count": 0,
         "duration_seconds": 1.0
       },
       {
         "stage": "discovery",
-        "name": "Safran",
+        "name": "Rea Diagnostics",
         "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.4
-      },
-      {
-        "stage": "discovery",
-        "name": "Safran Landing Systems",
-        "status": "completed",
-        "count": 0,
-        "duration_seconds": 1.1
-      },
-      {
-        "stage": "discovery",
-        "name": "CEA",
-        "status": "error",
-        "count": 0,
-        "duration_seconds": 1.0
-      },
-      {
-        "stage": "discovery",
-        "name": "ABB",
-        "status": "error",
         "count": 0,
         "duration_seconds": 1.2
       },
       {
         "stage": "discovery",
-        "name": "VAT Group",
+        "name": "Richemont",
         "status": "error",
         "count": 0,
-        "duration_seconds": 1.1
+        "duration_seconds": 7.6
       },
       {
-        "stage": "ats",
-        "name": "ATS provider: smartrecruiters",
+        "stage": "discovery",
+        "name": "Rollomatic",
         "status": "completed",
-        "count": 1200,
-        "duration_seconds": 51.6
+        "count": 0,
+        "duration_seconds": 1.0
       },
       {
-        "stage": "ats",
-        "name": "ATS provider: successfactors",
+        "stage": "discovery",
+        "name": "Romande Energie",
         "status": "completed",
-        "count": 1200,
-        "duration_seconds": 39.6
+        "count": 0,
+        "duration_seconds": 1.2
       },
       {
-        "stage": "ats",
-        "name": "ATS provider: oracle",
-        "status": "completed",
-        "count": 1200,
-        "duration_seconds": 44.1
-      },
-      {
-        "stage": "ats",
-        "name": "ATS provider: icims",
+        "stage": "discovery",
+        "name": "Saab",
         "status": "error",
         "count": 0,
-        "duration_seconds": 0.6
+        "duration_seconds": 9.1
+      },
+      {
+        "stage": "discovery",
+        "name": "Rolls-Royce",
+        "status": "error",
+        "count": 0,
+        "duration_seconds": 7.6
+      },
+      {
+        "stage": "discovery",
+        "name": "Schaeffler",
+        "status": "error",
+        "count": 0,
+        "duration_seconds": 1.0
+      },
+      {
+        "stage": "ats",
+        "name": "ATS provider: workable",
+        "status": "completed",
+        "count": 1200,
+        "duration_seconds": 9.7
+      },
+      {
+        "stage": "ats",
+        "name": "ATS provider: personio",
+        "status": "completed",
+        "count": 1200,
+        "duration_seconds": 7.5
+      },
+      {
+        "stage": "ats",
+        "name": "ATS provider: softgarden",
+        "status": "completed",
+        "count": 570,
+        "duration_seconds": 6.6
+      },
+      {
+        "stage": "ats",
+        "name": "ATS provider: eures",
+        "status": "completed",
+        "count": 1200,
+        "duration_seconds": 79.7
       }
     ]
   },
   "errors": [
-    "Watchlist Renault Group: ATS fetch error: ScraperError: Workday gave up after 3 retries at offset=40: None",
-    "Company discovery GE Vernova: ScraperError: Workday gave up after 3 retries at offset=0: None",
-    "Company discovery CEA: ScraperError: Could not recognize an ATS from 'https://cea-recrute.talent-soft.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
-    "Company discovery ABB: ScraperError: Could not recognize an ATS from 'https://careers.abb'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
-    "Company discovery VAT Group: ScraperError: Could not recognize an ATS from 'https://careers.vatvalve.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company().",
-    "ATS source sweep icims: ManifestError: Source icims is not present in manifest"
+    "Watchlist Saft: ATS fetch error: RetryExhaustedError: iCIMSScraper('saft'): GET https://careers-saft.icims.com/jobs/search failed after 3 attempts: [Errno -2] Name or service not known",
+    "Company discovery Richemont: ScraperError: Workday gave up after 3 retries at offset=0: None",
+    "Company discovery Saab: ScraperError: Workday gave up after 3 retries at offset=240: None",
+    "Company discovery Rolls-Royce: ScraperError: Workday gave up after 3 retries at offset=0: None",
+    "Company discovery Schaeffler: ScraperError: Could not recognize an ATS from 'https://jobs.schaeffler.com'. Custom-domain careers sites can't be resolved from the URL alone \u2014 if you know the platform, use get_scraper(ats, slug), or look the company up with find_company()."
   ],
   "notes": "Third-party jobs must be rechecked on the official employer page."
 }
